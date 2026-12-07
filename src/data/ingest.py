@@ -1,41 +1,37 @@
 import csv
 import os
-from dotenv import load_dotenv
-from qdrant_client import QdrantClient
-from qdrant_client.models import Distance, PointStruct, VectorParams
-from sentence_transformers import SentenceTransformer
+from pathlib import Path
 import re
 import uuid
+import yaml
+from dotenv import load_dotenv
+from qdrant_client import QdrantClient
+from qdrant_client.models import Distance, PointStruct, VectorParams, PayloadSchemaType
+from sentence_transformers import SentenceTransformer
 
-CSV_FOLDER = "data/raw/*.csv"
-COLLECTION_NAME = "vgc_champions"
-POKE_PASTE_COLS = "Pokepaste"
-NAME_COLS = "Full Name"
-EVENT_DESCRIPTION_COLS = "Team Description"
-HEADER_ROW_INDEX_CSV = 2
-
-EMBED_BATCH_SIZE = 32
-UPSERT_BATCH_SIZE = 128
-
+DEFAULT_CONFIG_PATH = Path("configs/ragn_config.yaml")
 ID_NAMESPACE = uuid.NAMESPACE_DNS
 
-# Load .env
-load_dotenv()
+def load_rag_config(config_path: Path = DEFAULT_CONFIG_PATH) -> dict:
+    """Load RAG, embedding, and chunking configuration from YAML."""
+    with open(config_path, "r", encoding="utf-8") as f:
+        return yaml.safe_load(f)
 
 def get_qdrant_client() -> QdrantClient:
     """Get a Qdrant client using environment variables for URL and API key."""
+    load_dotenv()
     url = os.getenv("QDRANT_URL")
     api_key = os.getenv("QDRANT_API_KEY")
     if not url:
         raise ValueError("Missing QDRANT_URL environment variable.")
     return QdrantClient(url=url, api_key=api_key)
 
+def get_embedding_model(config: dict) -> SentenceTransformer:
+    """Initialize the embedding model from ragn_config.yaml."""
+    emb_cfg = config["embedding"]
+    return SentenceTransformer(emb_cfg["model_name"], truncate_dim=emb_cfg.get("truncate_dim"))
 
-def get_embedding_model() -> SentenceTransformer:
-    """Get the sentence transformer model for embeddings."""
-    return SentenceTransformer("Qwen/Qwen3-Embedding-0.6B", truncate_dim=512)
-
-def make_point_id(source_file : str, row_index : int, chunk_type : str, slot_index : int) -> str:
+def make_point_id(source_file: str, row_index: int, chunk_type: str, slot_index: int) -> str:
     """Generate a unique point ID for Qdrant based on source file, row index, chunk type, and slot index."""
     base_id = f"{source_file}:{row_index}:{chunk_type}:{slot_index}"
     return str(uuid.uuid5(ID_NAMESPACE, base_id))
@@ -81,7 +77,7 @@ def _parse_pokemon_block(block: str) -> dict:
     }
 
 
-def chunk_teams(poke_paste_json, meta):
+def chunk_teams(poke_paste_json: dict, meta: dict) -> list[dict]:
     """Creates one full team chunk + individual pokemon chunks."""
     chunks = []
 
@@ -100,12 +96,9 @@ def chunk_teams(poke_paste_json, meta):
     normalized_paste = raw_paste.replace("\r\n", "\n").strip()
     raw_blocks = [b.strip() for b in re.split(r"\n\s*\n", normalized_paste) if b.strip()]
 
-    parsed_mons = []
-    for block in raw_blocks:
-        parsed = _parse_pokemon_block(block)
-        if parsed.get("species"):
-            parsed_mons.append(parsed)
-
+    parsed_mons = [
+        parsed for block in raw_blocks if (parsed := _parse_pokemon_block(block)).get("species")
+    ]
     if not parsed_mons:
         return chunks
 
@@ -122,6 +115,7 @@ def chunk_teams(poke_paste_json, meta):
         "text": full_team_text,
         "payload": {
             **base_meta,
+            "doc_type": "pokepaste",
             "chunk_type": "full_team",
             "title": title,
             "author": author,
@@ -131,7 +125,7 @@ def chunk_teams(poke_paste_json, meta):
         },
     })
 
-    for idx, mon in enumerate(parsed_mons):
+    for mon in parsed_mons:
         mon_text_lines = []
         if title:
             mon_text_lines.append(f"Team: {title}")
@@ -145,6 +139,7 @@ def chunk_teams(poke_paste_json, meta):
             "text": "\n".join(mon_text_lines),
             "payload": {
                 **base_meta,
+                "doc_type": "pokepaste",
                 "chunk_type": "pokemon",
                 "title": title,
                 "author": author,
@@ -164,4 +159,5 @@ def chunk_teams(poke_paste_json, meta):
 
 
 if __name__ == "__main__":
-    print("Running ingestion script...")
+    config = load_rag_config()
+    print(f"Loaded config for collection: {config['vector_db']['collection_name']}")
