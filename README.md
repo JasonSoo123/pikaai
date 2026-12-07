@@ -100,7 +100,7 @@ pikaai/
 │   ├── __init__.py
 │   ├── data/
 │   │   ├── __init__.py
-│   │   └── ingestion.py          # Fetch/parse PokéAPI data and chunk it
+│   │   └── ingest.py          # Fetch/parse PokéAPI data and chunk it
 │   ├── rag/
 │   │   ├── __init__.py
 │   │   ├── retriever.py          # Vector search and document retrieval
