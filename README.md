@@ -91,8 +91,7 @@ pikaai/
 │   └── ragn_config.yaml          # Vector DB & embedding config template
 ├── data/
 │   ├── raw/                      # Raw PokéAPI JSON dumps or text documentation
-│   ├── processed/                # Chunked and cleaned documents for embedding
-│   └── vector_db/                # Local vector database storage (Chroma/FAISS)
+│   ├── training/                 # Training data for LoRA
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb # Data exploration and analysis
 │   └── 02_rag_retrieval_test.ipynb # RAG retrieval testing and evaluation
@@ -109,6 +108,8 @@ pikaai/
 │   │   └── train_lora.py         # LoRA fine-tuning script
 │   └── inference/
 │       └── chat_bot.py           # Main chatbot integrating LoRA + RAG
+├── tests/                        # Unit tests
+│   ├── test_ingest.py
 ├── requirements.txt              # Python dependencies
 └── README.md                     # This file
 ```
