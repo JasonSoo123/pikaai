@@ -1,8 +1,11 @@
 import csv
+import requests
+import glob
 import os
 from pathlib import Path
 import re
 import uuid
+from streamlit import json
 import yaml
 from dotenv import load_dotenv
 from qdrant_client import QdrantClient
@@ -10,6 +13,8 @@ from qdrant_client.models import Distance, PointStruct, VectorParams, PayloadSch
 from sentence_transformers import SentenceTransformer
 
 DEFAULT_CONFIG_PATH = Path("configs/ragn_config.yaml")
+INGESTED_FILES_PATH = Path("data/ingested_files.json")
+
 ID_NAMESPACE = uuid.NAMESPACE_DNS
 
 def load_rag_config(config_path: Path = DEFAULT_CONFIG_PATH) -> dict:
@@ -186,23 +191,115 @@ def ensure_collection(client: QdrantClient, config: dict) -> None:
             ),
         )
 
-def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer) -> None:
+def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of Pokepaste data into Qdrant."""
     print("Ingesting Pokepaste data into Qdrant...")
+    csv_files = sorted(glob.glob(config["ingestion"]["pokepastes"]["csv_glob"]))
+    if not csv_files:
+        print("No Pokepaste CSV files found. Skipping ingestion.")
+        return
+    
+    raw_state = (
+        INGESTED_FILES_PATH.read_text(encoding='utf-8').strip()
+        if INGESTED_FILES_PATH.exists()
+        else ""
+    )
+    
+    ingested_files = set(json.loads(raw_state)) if raw_state else set()
+    total_upserted = 0
+    
+    with requests.Session() as session:
+        for file_path in csv_files:
+            if Path(file_path).name in ingested_files:
+                print(f"Skipping already ingested file: {file_path}")
+                continue
+            
+            file_records: list[dict] = []
+            
+            with open(file_path, newline='', encoding='utf-8-sig') as csvfile:
+                for _ in range(config["ingestion"]["pokepastes"]["header_row_index"]):
+                    next(csvfile, None)
+                
+                reader = csv.DictReader(csvfile)
+                for row_index, row in enumerate(reader):
+                    url = (row.get(config["ingestion"]["pokepastes"]["columns"]["pokepaste"]) or "").strip()
+                    if not url:
+                        continue
+                    json_url = f"{url}/json"
+                    try:
+                        response = session.get(json_url, timeout=10)
+                        response.raise_for_status()
+                        poke_paste_json = response.json()
+                    except (requests.RequestException, ValueError) as exc:
+                        print(f"[{Path(file_path).name} row {row_index}] Failed '{json_url}': {exc}")
+                        continue
+                    meta = {"source_file": Path(file_path).name,
+                            "player_name": (row.get(config["ingestion"]["pokepastes"]["columns"]["full_name"]) or "").strip() or None,
+                            "team_description": (row.get(config["ingestion"]["pokepastes"]["columns"]["team_description"]) or "").strip() or None,
+                        }
+                    chunks = chunk_teams(poke_paste_json, meta)
+                    for slot_index, chunk in enumerate(chunks):
+                        point_id = make_point_id(
+                            source_file=meta["source_file"],
+                            row_index=row_index,
+                            chunk_type=chunk["payload"]["chunk_type"],
+                            slot_index=slot_index,
+                        )
+                        file_records.append({
+                            "id": point_id,
+                            "text": chunk["text"],
+                            "payload": chunk["payload"],
+                        })
+                        
+                if not file_records:
+                    print(f"No valid records found in file: {file_path}. not marking as ingested.")
+                    continue
+                
+                embeddings = model.encode(
+                    [record["text"] for record in file_records],
+                    batch_size = config["embedding"]["batch_size"],
+                    normalize_embeddings=config["embedding"].get("normalize_embeddings", True),
+                    show_progress_bar=True,
+                )
+                
+                points = [
+                    PointStruct(
+                        id=record["id"],
+                        vector=vec.tolist(),
+                        payload=record["payload"],
+                    )
+                    for record, vec in zip(file_records, embeddings)
+                ]
+                
+                for start in range(0, len(points), config["vector_db"]["upsert_batch_size"]):
+                    batch = points[start:start + config["vector_db"]["upsert_batch_size"]]
+                    client.upsert(
+                        collection_name=config["vector_db"]["collection_name"],
+                        points=batch,
+                    )
+                
+                ingested_files.add(Path(file_path).name)
+                INGESTED_FILES_PATH.parent.mkdir(parents=True, exist_ok=True)
+                INGESTED_FILES_PATH.write_text(json.dumps(sorted(ingested_files), indent=2), encoding='utf-8')
+                total_upserted += len(points)
+                print(f"Successfully ingested {len(points)} points from file: {Path(file_path).name}")
+    
+    print(f"Done. Total new chunks upserted: {total_upserted}.")
+                    
 
-def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer) -> None:
+def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of rulebook data into Qdrant."""
     print("Ingesting rulebook data into Qdrant...")
 
-def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer) -> None:
+def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of tournament data into Qdrant."""
     print("Ingesting tournament data into Qdrant...")
 
-def run_ingest_all(client: QdrantClient, model: SentenceTransformer) -> None:
+def run_ingest_all(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of all data sources into Qdrant."""
-    run_ingest_pokepaste(client, model)
-    run_ingest_rulebooks(client, model)
-    run_ingest_tournaments(client, model)
-    
+    run_ingest_pokepaste(client, model, config)
+    run_ingest_rulebooks(client, model, config)
+    run_ingest_tournaments(client, model, config)
+
 if __name__ == "__main__":
     print("Ingesting data into Qdrant...")
