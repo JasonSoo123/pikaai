@@ -157,7 +157,52 @@ def chunk_teams(poke_paste_json: dict, meta: dict) -> list[dict]:
 
     return chunks
 
+def ensure_payload_indexes(client: QdrantClient, config: dict) -> None:
+    """Create keyword payload indexes if they do not already exist."""
+    vdb_cfg = config["vector_db"]
+    collection_name = vdb_cfg["collection_name"]
+    existing_indexes = client.get_payload_indexes(collection_name=collection_name)
+    for field in vdb_cfg.get("payload_indexes", []):
+        if field not in existing_indexes:
+            print(f"Creating payload index for field '{field}' in collection '{collection_name}'...")
+            client.create_payload_index(collection_name=collection_name,
+                                        field_name=field, field_schema=PayloadSchemaType.KEYWORD,
+            )
 
+def ensure_collection(client: QdrantClient, config: dict) -> None:
+    """Ensure the Qdrant collection exists with the specified vector parameters."""
+    vdb_cfg = config["vector_db"]
+    collection_name = vdb_cfg["collection_name"]
+    distance_name = vdb_cfg.get("distance", "Cosine").upper()
+    vector_size = config["embedding"]["truncate_dim"]
+    
+    if not client.collection_exists(collection_name=collection_name):
+        print(f"Creating Qdrant collection '{collection_name}' with vector size {vector_size} and distance '{distance_name}'...")
+        client.create_collection(
+            collection_name=collection_name,
+            vectors_config=VectorParams(
+                size=vector_size,
+                distance=Distance[distance_name],
+            ),
+        )
+
+def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer) -> None:
+    """Run the ingestion of Pokepaste data into Qdrant."""
+    print("Ingesting Pokepaste data into Qdrant...")
+
+def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer) -> None:
+    """Run the ingestion of rulebook data into Qdrant."""
+    print("Ingesting rulebook data into Qdrant...")
+
+def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer) -> None:
+    """Run the ingestion of tournament data into Qdrant."""
+    print("Ingesting tournament data into Qdrant...")
+
+def run_ingest_all(client: QdrantClient, model: SentenceTransformer) -> None:
+    """Run the ingestion of all data sources into Qdrant."""
+    run_ingest_pokepaste(client, model)
+    run_ingest_rulebooks(client, model)
+    run_ingest_tournaments(client, model)
+    
 if __name__ == "__main__":
-    config = load_rag_config()
-    print(f"Loaded config for collection: {config['vector_db']['collection_name']}")
+    print("Ingesting data into Qdrant...")
