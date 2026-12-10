@@ -8,6 +8,7 @@ vector_db:
     - "chunk_type"
     - "format"
     - "species"
+    - "event"
 
 embedding:
   model_name: "Qwen/Qwen3-Embedding-0.6B"

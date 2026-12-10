@@ -1,4 +1,6 @@
 import csv
+import json
+import argparse
 import requests
 import glob
 import os
@@ -166,12 +168,14 @@ def ensure_payload_indexes(client: QdrantClient, config: dict) -> None:
     """Create keyword payload indexes if they do not already exist."""
     vdb_cfg = config["vector_db"]
     collection_name = vdb_cfg["collection_name"]
-    existing_indexes = client.get_payload_indexes(collection_name=collection_name)
+    existing_indexes = client.get_collection(collection_name=collection_name).payload_schema or {}
     for field in vdb_cfg.get("payload_indexes", []):
         if field not in existing_indexes:
             print(f"Creating payload index for field '{field}' in collection '{collection_name}'...")
-            client.create_payload_index(collection_name=collection_name,
-                                        field_name=field, field_schema=PayloadSchemaType.KEYWORD,
+            client.create_payload_index(
+                collection_name=collection_name,
+                field_name=field,
+                field_schema=PayloadSchemaType.KEYWORD,
             )
 
 def ensure_collection(client: QdrantClient, config: dict) -> None:
@@ -304,6 +308,80 @@ def run_ingest_all(client: QdrantClient, model: SentenceTransformer, config: dic
     run_ingest_pokepaste(client, model, config)
     run_ingest_rulebooks(client, model, config)
     run_ingest_tournaments(client, model, config)
+    run_ingest_strategy_guides(client, model, config)
+
+
+def parse_args() -> argparse.Namespace:
+    """Parse CLI arguments for selecting ingestion targets."""
+    parser = argparse.ArgumentParser(
+        description="Ingest VGC RAG data sources into Qdrant."
+    )
+    parser.add_argument(
+        "--config",
+        type=Path,
+        default=DEFAULT_CONFIG_PATH,
+        help=f"Path to YAML config file (default: {DEFAULT_CONFIG_PATH}).",
+    )
+
+    source_group = parser.add_mutually_exclusive_group()
+    source_group.add_argument(
+        "-p",
+        "--pokepaste",
+        action="store_const",
+        const="pokepaste",
+        dest="source",
+        help="Ingest Pokepaste CSV data.",
+    )
+    source_group.add_argument(
+        "-r",
+        "--rules",
+        action="store_const",
+        const="rules",
+        dest="source",
+        help="Ingest rulebook data.",
+    )
+    source_group.add_argument(
+        "-t",
+        "--tournaments",
+        action="store_const",
+        const="tournaments",
+        dest="source",
+        help="Ingest tournament data.",
+    )
+    source_group.add_argument(
+        "-s",
+        "--strategy",
+        action="store_const",
+        const="strategy",
+        dest="source",
+        help="Ingest strategy guide data.",
+    )
+
+    parser.set_defaults(source="all")
+    return parser.parse_args()
+
+def main() -> None:
+    args = parse_args()
+    config = load_rag_config(args.config)
+    client = get_qdrant_client()
+    model = get_embedding_model(config)
+
+    ensure_collection(client, config)
+    ensure_payload_indexes(client, config)
+
+    dispatch = {
+        "pokepaste": run_ingest_pokepaste,
+        "rules": run_ingest_rulebooks,
+        "tournaments": run_ingest_tournaments,
+        "strategy": run_ingest_strategy_guides,
+        "all": run_ingest_all,
+    }
+
+    dispatch[args.source](client, model, config)
 
 if __name__ == "__main__":
     print("Ingesting data into Qdrant...")
+    main()
+    
+    
+    

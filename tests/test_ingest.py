@@ -1,13 +1,18 @@
-import json
+import requests
 from src.data.ingest import _parse_pokemon_block, chunk_teams
 
-SAMPLE_JSON = r"""{"author":"VGCPastes","notes":"Format: gen9championsvgc2026regmc","paste":"Froslass (F) @ Froslassite  \r\nAbility: Cursed Body  \r\nLevel: 50  \r\nEVs: 15 HP / 8 Def / 9 SpA / 2 SpD / 32 Spe  \r\nTimid Nature  \r\n- Blizzard  \r\n- Shadow Ball  \r\n- Aurora Veil  \r\n- Protect  \r\n\r\nMilotic @ Leftovers  \r\nAbility: Competitive  \r\nLevel: 50  \r\nEVs: 29 HP / 30 Def / 7 Spe  \r\nModest Nature  \r\n- Scald  \r\n- Hypnosis  \r\n- Coil  \r\n- Protect  \r\n\r\nRillaboom @ Life Orb  \r\nAbility: Grassy Surge  \r\nLevel: 50  \r\nEVs: 32 HP / 2 Atk / 32 SpD  \r\nAdamant Nature  \r\n- Wood Hammer  \r\n- Low Kick  \r\n- Grassy Glide  \r\n- Fake Out  \r\n\r\nKingambit @ Black Glasses  \r\nAbility: Defiant  \r\nLevel: 50  \r\nEVs: 27 HP / 32 Atk / 7 SpD  \r\nAdamant Nature  \r\n- Kowtow Cleave  \r\n- Sucker Punch  \r\n- Swords Dance  \r\n- Protect  \r\n\r\nSalamence @ Salamencite  \r\nAbility: Moxie  \r\nLevel: 50  \r\nEVs: 2 HP / 32 SpA / 32 Spe  \r\nModest Nature  \r\n- Hyper Voice  \r\n- Flamethrower  \r\n- Tailwind  \r\n- Protect  \r\n\r\nSneasler @ Focus Sash  \r\nAbility: Poison Touch  \r\nLevel: 50  \r\nEVs: 2 HP / 32 Atk / 32 Spe  \r\nAdamant Nature  \r\n- Poison Jab  \r\n- Close Combat  \r\n- Rock Slide  \r\n- Fake Out  \r\n\r\n","title":"paperrr748's Salamence Froslass Team C8PTLS1X3C"}"""
-
-
 def test_chunk_teams_sample_json():
-    data = json.loads(SAMPLE_JSON)
-    meta = {"source_file": "sample.csv", "row_index": 0}
-    chunks = chunk_teams(data, meta)
+    with requests.Session() as session:
+        json_url = "https://pokepast.es/9d40e2fb846322b9/json"
+        try:
+            response = session.get(json_url, timeout=10)
+            response.raise_for_status()
+            data = response.json()
+        except (requests.RequestException, ValueError) as exc:
+            print(f"Error fetching or parsing JSON from {json_url}: {exc}")
+                                    
+        meta = {"source_file": "sample.csv", "row_index": 0}
+        chunks = chunk_teams(data, meta)
 
     assert len(chunks) == 7
 
