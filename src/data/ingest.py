@@ -294,6 +294,10 @@ def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer, confi
 def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of tournament data into Qdrant."""
     print("Ingesting tournament data into Qdrant...")
+    
+def run_ingest_strategy_guides(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
+    """Run the ingestion of strategy guide data into Qdrant."""
+    print("Ingesting strategy guide data into Qdrant...")
 
 def run_ingest_all(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of all data sources into Qdrant."""
