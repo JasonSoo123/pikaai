@@ -163,6 +163,16 @@ def chunk_teams(poke_paste_json: dict, meta: dict) -> list[dict]:
 
     return chunks
 
+def extract_rules(html_content: str) -> str:
+    """Extract the rulebook text from HTML content."""
+    # Placeholder implementation; actual extraction logic will depend on the HTML structure.
+    return html_content
+    
+def chunk_rules(rules: str, meta: dict) -> list[dict]:
+    """Chunk the rulebook text into smaller pieces for ingestion."""
+    chunks = []
+    return chunks
+
 def ensure_payload_indexes(client: QdrantClient, config: dict) -> None:
     """Create keyword payload indexes if they do not already exist."""
     vdb_cfg = config["vector_db"]
