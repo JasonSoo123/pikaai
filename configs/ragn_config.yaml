@@ -25,6 +25,7 @@ ingestion:
       pokepaste: "Pokepaste"
       full_name: "Full Name"
       team_description: "Team Description"
+      event: "Tournament / Event"
 
   # Add these later as you build the other ingesters:
   # rulebooks:

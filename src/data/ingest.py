@@ -7,7 +7,6 @@ import os
 from pathlib import Path
 import re
 import uuid
-from streamlit import json
 import yaml
 from dotenv import load_dotenv
 from qdrant_client import QdrantClient
@@ -219,10 +218,17 @@ def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer, confi
                 continue
             
             file_records: list[dict] = []
-            
+            print(f"Processing Pokepaste CSV file: {file_path}")
             with open(file_path, newline='', encoding='utf-8-sig') as csvfile:
-                for _ in range(config["ingestion"]["pokepastes"]["header_row_index"]):
-                    next(csvfile, None)
+                raw_reader = csv.reader(csvfile)
+                header_rows = [
+                    next(raw_reader, [])
+                    for _ in range(config["ingestion"]["pokepastes"]["header_row_index"])
+                ]
+
+                cell = header_rows[0][1] if len(header_rows) > 0 and len(header_rows[0]) > 1 else ""
+                csv_format = cell.split("(", 1)[1].split(")", 1)[0].strip() if "(" in cell and ")" in cell else None
+                format_slug = re.sub(r"\s+", "_", csv_format.lower()) if csv_format else None
                 
                 reader = csv.DictReader(csvfile)
                 for row_index, row in enumerate(reader):
@@ -237,9 +243,15 @@ def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer, confi
                     except (requests.RequestException, ValueError) as exc:
                         print(f"[{Path(file_path).name} row {row_index}] Failed '{json_url}': {exc}")
                         continue
+                    
+                    raw_event = (row.get(config["ingestion"]["pokepastes"]["columns"]["event"]) or "").strip()
+                    event_slug = re.sub(r"\s+", "_", raw_event.lower()) if raw_event else None
+                    
                     meta = {"source_file": Path(file_path).name,
                             "player_name": (row.get(config["ingestion"]["pokepastes"]["columns"]["full_name"]) or "").strip() or None,
                             "team_description": (row.get(config["ingestion"]["pokepastes"]["columns"]["team_description"]) or "").strip() or None,
+                            "event": event_slug,
+                            "format" : format_slug,
                         }
                     chunks = chunk_teams(poke_paste_json, meta)
                     for slot_index, chunk in enumerate(chunks):
