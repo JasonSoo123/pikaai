@@ -12,6 +12,8 @@ from dotenv import load_dotenv
 from qdrant_client import QdrantClient
 from qdrant_client.models import Distance, PointStruct, VectorParams, PayloadSchemaType
 from sentence_transformers import SentenceTransformer
+from bs4 import BeautifulSoup
+from typing import Optional, List, Dict, Any
 
 DEFAULT_CONFIG_PATH = Path("configs/ragn_config.yaml")
 INGESTED_FILES_PATH = Path("data/ingested_files.json")
@@ -163,14 +165,591 @@ def chunk_teams(poke_paste_json: dict, meta: dict) -> list[dict]:
 
     return chunks
 
-def extract_rules(html_content: str) -> str:
-    """Extract the rulebook text from HTML content."""
-    # Placeholder implementation; actual extraction logic will depend on the HTML structure.
-    return html_content
-    
-def chunk_rules(rules: str, meta: dict) -> list[dict]:
-    """Chunk the rulebook text into smaller pieces for ingestion."""
+def _normalize_format(format_str: str) -> str:
+    """Normalize format string to lowercase snake_case with champions_ prefix for regulations.
+
+    Maps regulation formats (e.g., "M-A", "Regulation M-A", "regulation_m_a")
+    to Pokepaste convention: "champions_m_a", "champions_m_b", "champions_m_c", "champions_m_d".
+    Avoids double-prefixing if already champions_...
+    """
+    normalized = re.sub(r"\s+", "_", format_str.strip().lower())
+    # Also normalize dashes to underscores for regulation format matching
+    normalized = normalized.replace("-", "_")
+
+    # If already has champions_ prefix, return as-is
+    if normalized.startswith("champions_"):
+        return normalized
+
+    # Map regulation formats to champions_ prefix
+    regulation_mapping = {
+        "regulation_m_a": "champions_m-a",
+        "regulation_m_b": "champions_m-b",
+        "regulation_m_c": "champions_m-c",
+        "regulation_m_d": "champions_m-d",
+        "m_a": "champions_m-a",
+        "m_b": "champions_m-b",
+        "m_c": "champions_m-c",
+        "m_d": "champions_m-d",
+    }
+
+    return regulation_mapping.get(normalized, normalized)
+
+
+def _fetch_with_playwright_fallback(url: str, session: requests.Session, timeout: int = 30) -> str:
+    """Fetch URL with Playwright as fallback for JavaScript-rendered content."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return ""
+
+    try:
+        with sync_playwright() as p:
+            browser = p.chromium.launch(headless=True)
+            page = browser.new_page()
+            page.goto(url, wait_until="networkidle", timeout=timeout * 1000)
+            content = page.content()
+            browser.close()
+            return content
+    except Exception as e:
+        print(f"Playwright fallback failed for {url}: {e}")
+        return ""
+
+
+def _fetch_html(url: str, session: requests.Session, timeout: int = 30) -> str:
+    """Fetch HTML content with Playwright fallback if needed."""
+    try:
+        response = session.get(url, timeout=timeout)
+        response.raise_for_status()
+        html = response.text
+
+        # Check if the response contains the regulation content
+        # If not, try Playwright fallback
+        if "Regulation window" not in html and "What Changed" not in html:
+            print(f"Initial fetch may not have full content for {url}, trying Playwright fallback...")
+            playwright_html = _fetch_with_playwright_fallback(url, session, timeout)
+            if playwright_html and ("Regulation window" in playwright_html or "What Changed" in playwright_html):
+                return playwright_html
+
+        return html
+    except requests.RequestException as e:
+        print(f"HTTP fetch failed for {url}: {e}")
+        # Try Playwright as last resort
+        return _fetch_with_playwright_fallback(url, session, timeout)
+
+
+def _extract_regulation_window(soup: BeautifulSoup) -> Optional[str]:
+    """Extract regulation window from the stats grid."""
+    # Find the div containing exactly "Regulation window" - its next sibling has the value
+    for elem in soup.find_all('div'):
+        text = elem.get_text(strip=True)
+        if text == "Regulation window":
+            # The value is in the next sibling div
+            next_sib = elem.find_next_sibling('div')
+            if next_sib:
+                return next_sib.get_text(strip=True)
+    return None
+
+
+def _extract_stats(soup: BeautifulSoup) -> Dict[str, Optional[str]]:
+    """Extract Pokemon legal, Mega Evolutions, Held items legal, Events in the record counts."""
+    stats = {
+        "pokemon_legal": None,
+        "mega_evolutions": None,
+        "held_items_legal": None,
+        "events_in_record": None,
+    }
+
+    # Find the stats grid - each stat is in a pair of divs: label and value
+    for elem in soup.find_all('div'):
+        text = elem.get_text(strip=True)
+        if text == "Pokémon legal":
+            next_sib = elem.find_next_sibling('div')
+            if next_sib:
+                stats["pokemon_legal"] = next_sib.get_text(strip=True)
+        elif text == "Mega Evolutions":
+            next_sib = elem.find_next_sibling('div')
+            if next_sib:
+                stats["mega_evolutions"] = next_sib.get_text(strip=True)
+        elif text == "Held items legal":
+            next_sib = elem.find_next_sibling('div')
+            if next_sib:
+                stats["held_items_legal"] = next_sib.get_text(strip=True)
+        elif text == "Events in the record":
+            next_sib = elem.find_next_sibling('div')
+            if next_sib:
+                stats["events_in_record"] = next_sib.get_text(strip=True)
+
+    return stats
+
+
+def _extract_what_changed(soup: BeautifulSoup) -> Dict[str, List[str]]:
+    """Extract 'What Changed' section data from the HTML structure.
+
+    The structure is:
+    - h2: "What Changed from Regulation X"
+    - p: summary text
+    - div: category (span with title + div or ul with items containing <a> tags)
+    """
+    result = {
+        "new_pokemon": [],
+        "new_mega_pokemon": [],
+        "new_items": [],
+        "other_changes": [],
+    }
+
+    # Find the "What Changed" heading
+    for heading in soup.find_all(['h1', 'h2', 'h3', 'h4']):
+        if 'what changed' in heading.get_text(strip=True).lower():
+            # Process siblings
+            for sibling in heading.find_next_siblings():
+                if sibling.name in ['h1', 'h2', 'h3', 'h4']:
+                    break
+                if sibling.name == 'div':
+                    # Each div has a span (category) and div or ul (items)
+                    span = sibling.find('span')
+                    items_elem = sibling.find('div') or sibling.find('ul')
+                    if span and items_elem:
+                        category = span.get_text(strip=True)
+                        links = items_elem.find_all('a')
+
+                        if 'new pokémon' in category.lower() or 'new pokemon' in category.lower():
+                            # Extract Pokemon names from links, strip "No. NUMBER" and "New" suffix
+                            for link in links:
+                                name = link.get_text(strip=True)
+                                # Remove "No. NUMBER" suffix (optionally followed by "New" at end)
+                                # Use non-capturing group (?:New)? to avoid Python regex quirk with New?$
+                                name = re.sub(r'\s*No\.\s*\d+(?:New)?$', '', name)
+                                # Remove "New" suffix/prefix (in case regex didn't catch it)
+                                name = name.removesuffix('New').removeprefix('New').strip()
+                                if name:
+                                    result["new_pokemon"].append(name)
+                        elif 'mega evolution' in category.lower():
+                            # Extract Mega Evolution names from links, strip "New" suffix
+                            for link in links:
+                                name = link.get_text(strip=True)
+                                name = name.removesuffix('New').strip()
+                                if name:
+                                    result["new_mega_pokemon"].append(name)
+                        elif 'held item' in category.lower() or 'new held' in category.lower():
+                            # Extract item names from links, strip "New" suffix
+                            for link in links:
+                                name = link.get_text(strip=True)
+                                name = name.removesuffix('New').strip()
+                                if name:
+                                    result["new_items"].append(name)
+                        elif 'move change' in category.lower():
+                            # For move changes, we still need to parse the text as the links
+                            # are mixed (Pokemon + moves)
+                            items_text = items_elem.get_text(strip=True)
+                            result["other_changes"] = _parse_move_changes(items_text)
+            break
+
+    return result
+
+
+def _parse_move_changes(text: str) -> List[str]:
+    """Parse move changes from concatenated text.
+
+    The text looks like: "Politoedcan no longer use Pound.Archaludoncan no longer useMirror CoatorMetal Burst.Slashis now legal.Wishdrops from 12 PP to 8 PP.Strength Sapdrops from 12 PP to 8 PP."
+    """
+    changes = []
+
+    # Find all positions of change keywords and extract context around them
+    change_keywords = ['can no longer use', 'is now legal', 'drops from']
+
+    for keyword in change_keywords:
+        for match in re.finditer(re.escape(keyword), text, re.IGNORECASE):
+            start = match.start()
+            end = match.end()
+
+            # Find the start of this change (go backwards to find previous period or start)
+            prev_period = text.rfind('.', 0, start)
+            change_start = prev_period + 1 if prev_period >= 0 else 0
+
+            # Find the end of this change (next period)
+            next_period = text.find('.', end)
+            change_end = next_period + 1 if next_period >= 0 else len(text)
+
+            # Extract the change text
+            change_text = text[change_start:change_end].strip()
+
+            # Clean up: if it starts with PokemonName + "can"/"is"/"drops" (no space), add space
+            # e.g., "Politoedcan no longer" -> "Politoed can no longer"
+            change_text = re.sub(r'([A-Z][a-z]+)(can|is|drops)', r'\1 \2', change_text)
+
+            if change_text and change_text not in changes:
+                changes.append(change_text)
+
+    # If no changes found with patterns, fall back to simple split by period + capital letter
+    if not changes:
+        sentences = re.split(r'(?<=\.)(?=[A-Z])', text)
+        for sentence in sentences:
+            sentence = sentence.strip()
+            if any(kw in sentence.lower() for kw in ['can no longer', 'is now legal', 'drops from', 'pp to']):
+                changes.append(sentence)
+
+    return changes
+
+
+def _extract_events(soup: BeautifulSoup) -> List[Dict[str, str]]:
+    """Extract events from the Events section.
+
+    Structure:
+    - h2: "Events"
+    - div: each event with a (name), span (location), span (date)
+    """
+    events = []
+
+    for heading in soup.find_all(['h1', 'h2', 'h3', 'h4']):
+        if heading.get_text(strip=True).lower() == 'events':
+            for sibling in heading.find_next_siblings():
+                if sibling.name in ['h1', 'h2', 'h3', 'h4']:
+                    break
+                if sibling.name == 'div':
+                    # Each event div has a (name), span (location), span (date)
+                    a_tag = sibling.find('a')
+                    spans = sibling.find_all('span')
+                    if a_tag and len(spans) >= 2:
+                        events.append({
+                            "name": a_tag.get_text(strip=True),
+                            "location": spans[0].get_text(strip=True),
+                            "date": spans[1].get_text(strip=True),
+                        })
+            break
+
+    return events
+
+
+def _extract_from_rsfold_grid(soup: BeautifulSoup, heading_text: str, strip_pattern: Optional[str] = None, strip_new_suffix: bool = False) -> List[str]:
+    """Extract names from <a> tags inside <details class="rsfold"> > <div class="rsgrid"> after a heading.
+
+    Args:
+        soup: BeautifulSoup object
+        heading_text: Text to match in heading (case-insensitive, partial match)
+        strip_pattern: Optional regex pattern to strip from each name (e.g., r"\\s*No\\.\\s*\\d+$" for Pokemon)
+        strip_new_suffix: Whether to also strip "New" suffix (for M-B/M-C legal pokemon that mark new entries)
+
+    Returns:
+        List of extracted names
+    """
+    results = []
+
+    for heading in soup.find_all(['h1', 'h2', 'h3', 'h4']):
+        if heading_text.lower() in heading.get_text(strip=True).lower():
+            for sibling in heading.find_next_siblings():
+                if sibling.name in ['h1', 'h2', 'h3', 'h4']:
+                    break
+                if sibling.name == 'details':
+                    div = sibling.find('div')
+                    if div and 'rsgrid' in div.get('class', []):
+                        links = div.find_all('a')
+                        for link in links:
+                            name = link.get_text(strip=True)
+                            if strip_pattern:
+                                # Apply regex pattern to strip suffix (e.g., "No. NUMBER" for Pokemon)
+                                name = re.sub(strip_pattern, '', name)
+                            if strip_new_suffix:
+                                # Strip "New" suffix if present
+                                name = name.removesuffix('New').strip()
+                            if name:
+                                results.append(name)
+            break
+
+    return results
+
+
+def _extract_legal_pokemon(soup: BeautifulSoup) -> List[str]:
+    """Extract all legal Pokemon from the 'Every Legal Pokémon' section.
+
+    Structure:
+    - h2: "Every Legal Pokémon"
+    - p: description
+    - details.rsfold > div.rsgrid > a (Pokemon names with "No. NUMBER" suffix, and "New" suffix for M-B/M-C new entries)
+    """
+    # Strip "No. NUMBER" suffix (optionally followed by "New") from Pokemon names
+    # Use non-capturing group (?:New)? to avoid Python regex quirk with New?$
+    return _extract_from_rsfold_grid(soup, "every legal pokémon", strip_pattern=r'\s*No\.\s*\d+(?:New)?$')
+
+
+def _extract_legal_items(soup: BeautifulSoup) -> List[str]:
+    """Extract all legal held items from the 'Held Items' section.
+
+    Structure:
+    - h2: "Held Items"
+    - p: description
+    - details.rsfold > div.rsgrid.rsitems > a (Item names, with "New" suffix for M-B/M-C new entries)
+    """
+    # Strip "New" suffix for new items in M-B/M-C
+    return _extract_from_rsfold_grid(soup, "held items", strip_new_suffix=True)
+
+
+def _extract_mega_evolutions_list(soup: BeautifulSoup) -> List[str]:
+    """Extract all legal Mega Evolutions from the 'Mega Evolutions' section.
+
+    Structure:
+    - h2: "Mega Evolutions" (not "New Mega Evolutions")
+    - p: description
+    - details.rsfold > div.rsgrid > a (Mega names, clean)
+    """
+    return _extract_from_rsfold_grid(soup, "mega evolutions")
+
+
+def extract_rules(html_content: str) -> Dict[str, Any]:
+    """Extract structured rulebook data from VGC History regulation page HTML.
+
+    Returns a dict with:
+    - format: normalized format identifier (e.g., "regulation_m_a")
+    - regulation_window: date range string
+    - new_pokemon: list of new Pokemon names
+    - new_mega_pokemon: list of new Mega Evolution names
+    - new_items: list of new held item names
+    - legal_pokemon: list of all legal Pokemon names
+    - legal_items: list of all legal held items (from Held Items section)
+    - other_changes: list of other changes (move changes, etc.)
+    - events: list of event dicts with name, location, date
+    """
+    soup = BeautifulSoup(html_content, 'html.parser')
+
+    # Extract format from h1
+    format_str = "unknown"
+    h1 = soup.find('h1')
+    if h1:
+        h1_text = h1.get_text(strip=True)
+        match = re.search(r'Regulation\s+([A-Z]-[A-Z])', h1_text)
+        if match:
+            format_str = f"regulation_{match.group(1).lower().replace('-', '_')}"
+
+    # Extract regulation window
+    regulation_window = _extract_regulation_window(soup)
+
+    # Extract stats
+    stats = _extract_stats(soup)
+
+    # Extract "What Changed" sections (for M-B and M-C)
+    what_changed = _extract_what_changed(soup)
+    new_pokemon = what_changed["new_pokemon"]
+    new_mega_pokemon = what_changed["new_mega_pokemon"]
+    new_items = what_changed["new_items"]
+    other_changes = what_changed["other_changes"]
+
+    # Extract legal Pokemon (from "Every Legal Pokémon" section)
+    legal_pokemon = _extract_legal_pokemon(soup)
+
+    # Extract legal items (from "Held Items" section)
+    legal_items = _extract_legal_items(soup)
+
+    # Extract all Mega Evolutions (from "Mega Evolutions" section)
+    all_mega_evolutions = _extract_mega_evolutions_list(soup)
+
+    # Extract events
+    events = _extract_events(soup)
+
+    return {
+        "format": _normalize_format(format_str),
+        "regulation_window": regulation_window,
+        "pokemon_legal_count": stats["pokemon_legal"],
+        "mega_evolutions_count": stats["mega_evolutions"],
+        "held_items_legal_count": stats["held_items_legal"],
+        "events_in_record_count": stats["events_in_record"],
+        "new_pokemon": new_pokemon,
+        "new_mega_pokemon": new_mega_pokemon,
+        "new_items": new_items,
+        "legal_pokemon": legal_pokemon,
+        "legal_items": legal_items,
+        "all_mega_evolutions": all_mega_evolutions,
+        "other_changes": other_changes,
+        "events": events,
+    }
+
+
+def chunk_rules(extracted_data: Dict[str, Any], meta: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Turn extracted regulation data into Qdrant-ready chunks.
+
+    Creates chunks for each section with appropriate chunk_type and section metadata.
+    """
     chunks = []
+    base_meta = dict(meta) if meta else {}
+    format_slug = extracted_data.get("format", "unknown")
+    regulation_window = extracted_data.get("regulation_window", "")
+
+    # 1. Overview/Summary chunk
+    overview_parts = [
+        f"Format: {format_slug}",
+        f"Regulation Window: {regulation_window}" if regulation_window else None,
+        f"Pokémon Legal: {extracted_data.get('pokemon_legal_count', 'Unknown')}",
+        f"Mega Evolutions: {extracted_data.get('mega_evolutions_count', 'Unknown')}",
+        f"Held Items Legal: {extracted_data.get('held_items_legal_count', 'Unknown')}",
+        f"Events in Record: {extracted_data.get('events_in_record_count', 'Unknown')}",
+    ]
+    overview_text = "\n".join([p for p in overview_parts if p])
+
+    chunks.append({
+        "text": overview_text,
+        "payload": {
+            **base_meta,
+            "doc_type": "rulebook",
+            "chunk_type": "summary",
+            "section": "overview",
+            "format": format_slug,
+            "regulation_window": regulation_window,
+        },
+    })
+
+    # 2. Regulation window detail chunk
+    if regulation_window:
+        chunks.append({
+            "text": f"Regulation window for {format_slug}: {regulation_window}",
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "regulation_window",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+            },
+        })
+
+    # 3. New Pokemon chunk
+    if extracted_data.get("new_pokemon"):
+        pokemon_text = f"New Pokémon in {format_slug}:\n" + "\n".join(
+            f"- {p}" for p in extracted_data["new_pokemon"]
+        )
+        chunks.append({
+            "text": pokemon_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "new_pokemon",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "pokemon_count": len(extracted_data["new_pokemon"]),
+                "pokemon": extracted_data["new_pokemon"],
+            },
+        })
+
+    # 4. New Mega Evolutions chunk
+    if extracted_data.get("new_mega_pokemon"):
+        mega_text = f"New Mega Evolutions in {format_slug}:\n" + "\n".join(
+            f"- {m}" for m in extracted_data["new_mega_pokemon"]
+        )
+        chunks.append({
+            "text": mega_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "new_mega_pokemon",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "mega_count": len(extracted_data["new_mega_pokemon"]),
+                "mega_evolutions": extracted_data["new_mega_pokemon"],
+            },
+        })
+
+    # 5. New Items chunk
+    if extracted_data.get("new_items"):
+        items_text = f"New Held Items in {format_slug}:\n" + "\n".join(
+            f"- {i}" for i in extracted_data["new_items"]
+        )
+        chunks.append({
+            "text": items_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "new_items",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "item_count": len(extracted_data["new_items"]),
+                "items": extracted_data["new_items"],
+            },
+        })
+
+    # 6. Legal Pokemon chunk (full list in payload, summary in text)
+    if extracted_data.get("legal_pokemon"):
+        legal_pokemon_text = (
+            f"Legal Pokémon in {format_slug} ({extracted_data.get('pokemon_legal_count', 'Unknown')} total):\n"
+            + "\n".join(f"- {p}" for p in extracted_data["legal_pokemon"][:50])
+        )
+        if len(extracted_data["legal_pokemon"]) > 50:
+            legal_pokemon_text += f"\n... and {len(extracted_data['legal_pokemon']) - 50} more"
+        chunks.append({
+            "text": legal_pokemon_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "legal_pokemon",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "pokemon_count": len(extracted_data["legal_pokemon"]),
+                "pokemon": extracted_data["legal_pokemon"],
+            },
+        })
+
+    # 7. Legal Items chunk (full list in payload, summary in text)
+    if extracted_data.get("legal_items"):
+        legal_items_text = (
+            f"Legal Held Items in {format_slug} ({extracted_data.get('held_items_legal_count', 'Unknown')} total):\n"
+            + "\n".join(f"- {i}" for i in extracted_data["legal_items"][:50])
+        )
+        if len(extracted_data["legal_items"]) > 50:
+            legal_items_text += f"\n... and {len(extracted_data['legal_items']) - 50} more"
+        chunks.append({
+            "text": legal_items_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "legal_items",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "item_count": len(extracted_data["legal_items"]),
+                "items": extracted_data["legal_items"],
+            },
+        })
+
+    # 8. Other Changes chunk (move changes, etc.)
+    if extracted_data.get("other_changes"):
+        changes_text = f"Other Changes in {format_slug}:\n" + "\n".join(
+            f"- {c}" for c in extracted_data["other_changes"]
+        )
+        chunks.append({
+            "text": changes_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "other_changes",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+            },
+        })
+
+    # 9. Events chunks (one per event for granularity)
+    for event in extracted_data.get("events", []):
+        event_text = (
+            f"Event: {event.get('name', 'Unknown')}\n"
+            f"Location: {event.get('location', 'Unknown')}\n"
+            f"Date: {event.get('date', 'Unknown')}\n"
+            f"Format: {format_slug}"
+        )
+        chunks.append({
+            "text": event_text,
+            "payload": {
+                **base_meta,
+                "doc_type": "rulebook",
+                "chunk_type": "detail",
+                "section": "events",
+                "format": format_slug,
+                "regulation_window": regulation_window,
+                "event_name": event.get("name"),
+                "event_location": event.get("location"),
+                "event_date": event.get("date"),
+            },
+        })
+
     return chunks
 
 def ensure_payload_indexes(client: QdrantClient, config: dict) -> None:
@@ -317,11 +896,125 @@ def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer, confi
     """Run the ingestion of rulebook data into Qdrant."""
     print("Ingesting rulebook data into Qdrant...")
 
-def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
+    rulebook_cfg = config["ingestion"].get("rulebooks", {})
+    urls = rulebook_cfg.get("urls", [])
+
+    if not urls:
+        print("No rulebook URLs configured. Skipping ingestion.")
+        return
+
+    # Load already ingested URLs from state file
+    raw_state = (
+        INGESTED_FILES_PATH.read_text(encoding='utf-8').strip()
+        if INGESTED_FILES_PATH.exists()
+        else ""
+    )
+    ingested_files = set(json.loads(raw_state)) if raw_state else set()
+
+    total_upserted = 0
+
+    with requests.Session() as session:
+        for url_index, url in enumerate(urls):
+            # Use URL as the source_file identifier
+            source_file = url
+
+            if source_file in ingested_files:
+                print(f"Skipping already ingested URL: {url}")
+                continue
+
+            print(f"Processing rulebook URL: {url}")
+
+            # Fetch HTML content
+            html_content = _fetch_html(url, session)
+            if not html_content:
+                print(f"Failed to fetch content from {url}")
+                continue
+
+            # Extract structured data
+            extracted_data = extract_rules(html_content)
+
+            # Verify extraction worked
+            format_slug = extracted_data.get("format", "unknown")
+            print(f"  Extracted format: {format_slug}")
+            print(f"  Regulation window: {extracted_data.get('regulation_window', 'N/A')}")
+            print(f"  New Pokemon: {len(extracted_data.get('new_pokemon', []))}")
+            print(f"  New Mega Evolutions: {len(extracted_data.get('new_mega_pokemon', []))}")
+            print(f"  New Items: {len(extracted_data.get('new_items', []))}")
+            print(f"  Legal Pokemon: {len(extracted_data.get('legal_pokemon', []))}")
+            print(f"  Legal Items: {len(extracted_data.get('legal_items', []))}")
+            print(f"  Other Changes: {len(extracted_data.get('other_changes', []))}")
+            print(f"  Events: {len(extracted_data.get('events', []))}")
+
+            # Create metadata
+            meta = {
+                "source_file": source_file,
+                "url": url,
+                "url_index": url_index,
+            }
+
+            # Chunk the extracted data
+            chunks = chunk_rules(extracted_data, meta)
+
+            if not chunks:
+                print(f"No chunks generated for {url}. Skipping.")
+                continue
+
+            # Generate point IDs and prepare records
+            file_records: List[Dict[str, Any]] = []
+            for slot_index, chunk in enumerate(chunks):
+                point_id = make_point_id(
+                    source_file=source_file,
+                    row_index=url_index,
+                    chunk_type=chunk["payload"]["chunk_type"],
+                    slot_index=slot_index,
+                )
+                file_records.append({
+                    "id": point_id,
+                    "text": chunk["text"],
+                    "payload": chunk["payload"],
+                })
+
+            # Generate embeddings
+            embeddings = model.encode(
+                [record["text"] for record in file_records],
+                batch_size=config["embedding"]["batch_size"],
+                normalize_embeddings=config["embedding"].get("normalize_embeddings", True),
+                show_progress_bar=True,
+            )
+
+            # Create PointStruct objects
+            points = [
+                PointStruct(
+                    id=record["id"],
+                    vector=vec.tolist(),
+                    payload=record["payload"],
+                )
+                for record, vec in zip(file_records, embeddings)
+            ]
+
+            # Upsert in batches
+            for start in range(0, len(points), config["vector_db"]["upsert_batch_size"]):
+                batch = points[start:start + config["vector_db"]["upsert_batch_size"]]
+                client.upsert(
+                    collection_name=config["vector_db"]["collection_name"],
+                    points=batch,
+                )
+
+            # Mark as ingested
+            ingested_files.add(source_file)
+            INGESTED_FILES_PATH.parent.mkdir(parents=True, exist_ok=True)
+            INGESTED_FILES_PATH.write_text(json.dumps(sorted(ingested_files), indent=2), encoding='utf-8')
+
+            total_upserted += len(points)
+            print(f"Successfully ingested {len(points)} chunks from {url}")
+
+    print(f"Done. Total new rulebook chunks upserted: {total_upserted}.")
+
+def run_ingest_tournaments(_client: QdrantClient, _model: SentenceTransformer, _config: dict) -> None:
     """Run the ingestion of tournament data into Qdrant."""
     print("Ingesting tournament data into Qdrant...")
-    
-def run_ingest_strategy_guides(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
+
+def run_ingest_strategy_guides(_client: QdrantClient, _model: SentenceTransformer, _config: dict) -> None:
     """Run the ingestion of strategy guide data into Qdrant."""
     print("Ingesting strategy guide data into Qdrant...")
 

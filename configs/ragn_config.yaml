@@ -27,10 +27,22 @@ ingestion:
       team_description: "Team Description"
       event: "Tournament / Event"
 
-  # Add these later as you build the other ingesters:
-  # rulebooks:
-  #   path: "data/raw/rulebooks/*"
-  # team_guides:
-  #   path: "data/raw/guides/*"
-  # battle_logs:
-  #   path: "data/raw/battle_logs/*"
+  rulebooks:
+    urls:
+      - "https://vgchistory.com/regulations/m-a"
+      - "https://vgchistory.com/regulations/m-b"
+      - "https://vgchistory.com/regulations/m-c"
+    chunking:
+      sections:
+        - "overview"
+        - "regulation_window"
+        - "new_pokemon"
+        - "new_mega_pokemon"
+        - "new_items"
+        - "legal_pokemon"
+        - "legal_items"
+        - "other_changes"
+        - "events"
+      chunk_types:
+        - "summary"
+        - "detail"
