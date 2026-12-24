@@ -1,0 +1,983 @@
+﻿Place,Player,Country,Record,Team
+1,Koen van Cann,Netherlands,15-2,Sneasler; Mega Salamence; Mega Raichu Y; Rillaboom; Kingambit; Hisuian Arcanine
+2,Frederik Høj Nielsen,Denmark,14-3,Mega Charizard Y; Incineroar; Venusaur; Annihilape; Primarina; Farigiraf
+3,Antoine Guyader,France,14-2,Sneasler; Basculegion; Rillaboom; Mega Dragonite; Mega Floette; Incineroar
+4,Federico Camporesi,Italy,13-3,Mega Salamence; Mega Froslass; Basculegion; Sneasler; Rillaboom; Kingambit
+5,Luca Ceribelli,Italy,13-2,Incineroar; Rhyperior; Sylveon; Farigiraf; Venusaur; Mega Charizard Y
+6,Matteo Ghisini,Italy,12-3,Volcarona; Kingambit; Mega Staraptor; Mega Glimmora; Rillaboom; Dragapult
+7,Louis Fontvieille,France,12-3,Mega Froslass; Toxapex; Sneasler; Kingambit; Rillaboom; Mega Garchomp Z
+8,Marcus Koh,United Kingdom,12-3,Mega Charizard Y; Mudsdale; Sneasler; Basculegion; Mega Salamence; Farigiraf
+9,Anton Glagow,Germany,12-2,Mega Charizard Y; Farigiraf; Garchomp; Mega Aerodactyl; Sylveon; Kingambit
+10,Alessio Ferrara,Italy,11-3,Mega Floette; Incineroar; Mega Salamence; Rillaboom; Kingambit; Sneasler
+11,Adam Cherfaoui,France,11-3,Gholdengo; Hisuian Arcanine; Rillaboom; Mega Raichu Y; Mega Staraptor; Milotic
+12,Nikolaj Høj Nielsen,Denmark,11-3,Venusaur; Annihilape; Incineroar; Primarina; Farigiraf; Mega Charizard Y
+13,Louis Markl,Germany,11-3,Basculegion; Mega Floette; Incineroar; Mega Raichu Y; Rillaboom; Volcarona
+14,Naoya Takasago,United Kingdom,11-3,Mega Salamence; Basculegion; Sneasler; Kingambit; Mega Charizard Y; Whimsicott
+15,Antonio Samuele Quaranta,Italy,11-3,Kingambit; Sneasler; Rillaboom; Mega Delphox; Basculegion; Mega Dragonite
+16,Sebastian Ernst,Germany,11-3,Mega Blastoise; Mega Gardevoir; Sneasler; Whimsicott; Armarouge; Female Indeedee
+17,Santiago Molina,Spain,10-3,Sneasler; Female Basculegion; Pelipper; Archaludon; Mega Golisopod; Mega Raichu X
+18,Giovanni Candigliota,Italy,10-3,Pelipper; Mega Swampert; Mega Charizard Y; Grimmsnarl; Farigiraf; Archaludon
+19,Karim Salem,Netherlands,10-3,Basculegion; Rillaboom; Incineroar; Mega Floette; Mega Salamence; Sneasler
+20,Mark Mullender,Netherlands,9-3,Mega Raichu Y; Sneasler; Rillaboom; Kingambit; Hisuian Arcanine; Mega Salamence
+21,Roberto Parente,Italy,9-3,Hisuian Arcanine; Rillaboom; Milotic; Mega Staraptor; Gholdengo; Mega Raichu Y
+22,Paschalis Dermentzis,Greece,9-3,Mega Gengar; Mega Swampert; Incineroar; Politoed; Rillaboom; Archaludon
+23,Armin Kämpf,Austria,9-3,Basculegion; Mega Floette; Mega Salamence; Sneasler; Kingambit; Rillaboom
+24,Federico Masu,Italy,9-3,Pelipper; Grimmsnarl; Farigiraf; Mega Charizard Y; Archaludon; Mega Swampert
+25,Hermann Krumrey,Germany,9-3,Armarouge; Mega Tyranitar; Wash Rotom; Excadrill; Mega Sceptile; Female Indeedee
+26,Jonathan Marston,United Kingdom,9-3,Mega Floette; Incineroar; Mega Charizard Y; Rillaboom; Garchomp; Espathra
+27,Francesco Iozzia,Italy,9-3,Arcanine; Mega Floette; Kingambit; Mega Dragonite; Sneasler; Basculegion
+28,Pablo Delso,Spain,9-3,Incineroar; Mega Floette; Mega Salamence; Basculegion; Sneasler; Rillaboom
+29,Andrea Nesti,Italy,9-3,Basculegion; Mega Delphox; Rillaboom; Mega Dragonite; Sneasler; Kingambit
+30,Audric David,France,9-3,Basculegion; Incineroar; Rillaboom; Mega Salamence; Sneasler; Mega Floette
+31,Kevin Salvetto,Italy,9-3,Mega Floette; Sneasler; Rillaboom; Kingambit; Basculegion; Mega Salamence
+32,Lorenzo Silvestrini,Italy,9-3,Sneasler; Basculegion; Kingambit; Mega Charizard Y; Whimsicott; Mega Salamence
+33,Florian Schäfer,Germany,9-3,Mega Charizard Y; Sneasler; Basculegion; Whimsicott; Kingambit; Mega Salamence
+34,Mattia Vinti,Italy,9-3,Rillaboom; Gholdengo; Milotic; Mega Staraptor; Hisuian Arcanine; Mega Raichu Y
+35,Jannik Koch,Germany,9-3,Farigiraf; Kingambit; Mega Garchomp Z; Mega Charizard Y; Glimmora; Primarina
+36,Elias Junker,Germany,9-3,Glimmora; Clefable; Kingambit; Mega Salamence; Mega Blaziken; Rillaboom
+37,Matteo Velata,Italy,9-3,Milotic; Mega Staraptor; Hisuian Arcanine; Mega Raichu Y; Rillaboom; Gholdengo
+38,Davide Aondio,Italy,9-3,Gholdengo; Mega Raichu Y; Hisuian Arcanine; Rillaboom; Mega Staraptor; Primarina
+39,Khoa Nam Pham,Germany,9-3,Altaria; Sneasler; Incineroar; Mega Gengar; Kingambit; Rillaboom
+40,Wes Stembert,Netherlands,9-3,Pelipper; Archaludon; Rillaboom; Mega Garchomp Z; Mega Golisopod; Basculegion
+41,Dennis Komen,Germany,9-3,Mega Froslass; Kingambit; Garchomp; Rillaboom; Hisuian Arcanine; Sneasler
+42,iris de wal,Netherlands,9-3,Mega Raichu Y; Gholdengo; Mega Staraptor; Primarina; Hisuian Arcanine; Rillaboom
+43,Nemanja Sandic,Germany,9-3,Armarouge; Sneasler; Female Indeedee; Mega Blastoise; Mega Gardevoir; Whimsicott
+44,Vincent Allard,France,9-3,Sneasler; Incineroar; Rillaboom; Kingambit; Mega Gengar; Hippowdon
+45,Florian Wurdack,Germany,9-3,Mega Dragonite; Mega Floette; Espathra; Incineroar; Rillaboom; Gholdengo
+46,Robert Wein,Germany,9-3,Female Indeedee; Mega Blastoise; Whimsicott; Armarouge; Sneasler; Mega Gardevoir
+47,Ko Tsukide,United Kingdom,9-3,Mega Charizard Y; Sneasler; Kingambit; Basculegion; Mega Salamence; Whimsicott
+48,Fernando Albuquerque,Portugal,9-3,Sneasler; Incineroar; Mega Floette; Rillaboom; Mega Salamence; Basculegion
+49,Jordan Schumann,Germany,9-3,Mega Floette; Mega Salamence; Basculegion; Sneasler; Incineroar; Rillaboom
+50,Davide Carrer,Italy,9-3,Garchomp; Basculegion; Mega Floette; Mega Charizard Y; Kingambit; Whimsicott
+51,Dylan Bedrane,France,9-3,Mega Floette; Basculegion; Garchomp; Whimsicott; Kingambit; Mega Charizard Y
+52,Jesper Hansen,Germany,9-3,Sneasler; Mega Tyranitar; Milotic; Sinistcha; Mega Salamence; Excadrill
+53,Fabian Braun,Germany,9-3,Incineroar; Mega Dragonite; Basculegion; Kingambit; Mega Froslass; Sneasler
+54,Oliver Eskolin,Finland,9-3,Basculegion; Sneasler; Kingambit; Mega Froslass; Incineroar; Mega Dragonite
+55,Giuseppe Alario,Italy,9-3,Mega Tyranitar; Sneasler; Indeedee; Excadrill; Mega Salamence; Corviknight
+56,Nick Schrott,Germany,9-3,Gholdengo; Sinistcha; Mega Tyranitar; Excadrill; Milotic; Mega Staraptor
+57,David Fernández,Spain,9-3,Runerigus; Mega Charizard Y; Mega Venusaur; Archaludon; Politoed; Grimmsnarl
+58,Oscar Gilley,United Kingdom,9-3,Basculegion; Mega Salamence; Sneasler; Rillaboom; Incineroar; Mega Floette
+59,Arash Ommati,Italy,9-3,Garchomp; Mega Floette; Basculegion; Kingambit; Mega Charizard Y; Whimsicott
+60,Arian Herter,Germany,8-4,Basculegion; Mega Gengar; Incineroar; Mega Garchomp Z; Volcarona; Rillaboom
+61,Jonas Wiegel,Germany,8-4,Hatterene; Kingambit; Incineroar; Farigiraf; Mega Camerupt; Female Indeedee
+62,Flavio del Pidio,Italy,8-4,Mega Staraptor; Hisuian Arcanine; Rillaboom; Mega Raichu Y; Gholdengo; Milotic
+63,Frithjof Haugwitz,Germany,8-4,Kingambit; Hisuian Arcanine; Mega Salamence; Milotic; Rillaboom; Mega Raichu Y
+64,Abtin Ghaad Amini,Netherlands,8-4,Milotic; Mega Tyranitar; Gholdengo; Mega Staraptor; Excadrill; Sinistcha
+65,Niccolò Longo,Italy,8-4,Rillaboom; Mega Glimmora; Dragapult; Kingambit; Mega Staraptor; Volcarona
+66,Nils Schlatter,Switzerland,8-4,Rillaboom; Incineroar; Farigiraf; Primarina; Mega Raichu Y; Mega Camerupt
+67,Gia Long Hoang,Germany,8-4,Whimsicott; Female Basculegion; Armarouge; Mega Gardevoir; Sneasler; Female Indeedee
+68,Pascal Doert,Germany,8-4,Mega Tyranitar; Gholdengo; Milotic; Mega Staraptor; Excadrill; Sinistcha
+69,Markus Liu,Germany,8-4,Basculegion; Mega Raichu Y; Rillaboom; Incineroar; Volcarona; Mega Floette
+70,Moritz Voß,Germany,8-4,Mega Charizard Y; Garchomp; Archaludon; Pelipper; Grimmsnarl; Venusaur
+71,Luca Lussignoli,Italy,8-4,Incineroar; Sneasler; Mega Dragonite; Rillaboom; Basculegion; Mega Floette
+72,Michael Kelsch,Germany,8-4,Sneasler; Hisuian Arcanine; Kingambit; Rillaboom; Mega Froslass; Garchomp
+73,Kapil Kiritharan,United Kingdom,8-4,Mega Gardevoir; Mega Gengar; Incineroar; Basculegion; Female Indeedee; Sneasler
+74,Stanisław Piotrowski,Poland,8-4,Incineroar; Mega Garchomp; Kingambit; Mega Floette; Sneasler; Rillaboom
+75,Raydevy Mpena Mengo,France,8-4,Incineroar; Mega Delphox; Kingambit; Mega Floette; Sneasler; Sinistcha
+76,Francesco Magurno,Italy,8-4,Mega Charizard Y; Mega Swampert; Grimmsnarl; Farigiraf; Pelipper; Archaludon
+77,Gabriel Seewald,Austria,8-4,Incineroar; Rillaboom; Kingambit; Mega Floette; Mega Garchomp; Sneasler
+78,Charalampos Frimas,Greece,8-4,Mega Gengar; Incineroar; Archaludon; Politoed; Mega Swampert; Rillaboom
+79,Sidy Badiane,Italy,8-4,Basculegion; Mega Salamence; Kingambit; Sneasler; Mega Froslass; Volcarona
+80,Marco Silva,Italy,8-4,Toxapex; Garchomp; Mega Charizard Y; Incineroar; Sylveon; Venusaur
+81,Kain Docherty,United Kingdom,8-4,Mega Aerodactyl; Sneasler; Mega Raichu Y; Farigiraf; Kingambit; Rillaboom
+82,Niek Fenijn,Netherlands,8-4,Mega Salamence; Sneasler; Rillaboom; Hisuian Arcanine; Mega Raichu Y; Kingambit
+83,Lucas Bouligaud,France,8-4,Rillaboom; Mega Froslass; Incineroar; Basculegion; Mega Glimmora; Volcarona
+84,Alessandro Caliri,Italy,8-4,Sneasler; Rillaboom; Mega Gengar; Kingambit; Primarina; Incineroar
+85,Onno Diermann,Germany,8-4,Mega Garchomp Z; Sneasler; Rillaboom; Lycanroc Dusk; Volcarona; Mega Froslass
+86,Donald Smith,Finland,8-4,Primarina; Rillaboom; Farigiraf; Mega Raichu Y; Mega Camerupt; Incineroar
+87,Phönix Meschkat,Germany,8-4,Sylveon; Mega Raichu Y; Incineroar; Rillaboom; Mega Camerupt; Farigiraf
+88,Florian Temme,Germany,8-4,Kingambit; Glimmora; Farigiraf; Primarina; Mega Charizard Y; Mega Garchomp Z
+89,Max Wittenbeck,Germany,8-4,Mega Venusaur; Archaludon; Pelipper; Grimmsnarl; Garchomp; Mega Charizard Y
+90,David Ridorsa Cáceres,Spain,8-4,Mega Dragonite; Mega Froslass; Kingambit; Incineroar; Sneasler; Basculegion
+91,Sandro Pocrnja,Austria,8-4,Basculegion; Kommo-o; Whimsicott; Mega Pyroar; Mega Gardevoir; Female Indeedee
+92,Aurélien Louesdon,France,8-4,Mega Swampert; Archaludon; Sneasler; Mega Salamence; Pelipper; Rillaboom
+93,Fabian Slany,Germany,8-4,Mega Camerupt; Farigiraf; Mega Raichu Y; Rillaboom; Primarina; Incineroar
+94,Christoph Agostini,Germany,8-4,Armarouge; Whimsicott; Sneasler; Mega Gardevoir; Female Indeedee; Mega Blastoise
+95,David Hernández,Spain,8-4,Basculegion; Sneasler; Incineroar; Mega Froslass; Kingambit; Mega Dragonite
+96,Sebastian Liu Li,Netherlands,8-4,Garchomp; Kingambit; Whimsicott; Farigiraf; Mega Raichu Y; Mega Staraptor
+97,Valentijn Visser,Netherlands,8-4,Mega Charizard Y; Kingambit; Sylveon; Farigiraf; Garchomp; Mega Aerodactyl
+98,Elizabeth Sturm,Germany,8-4,Hisuian Arcanine; Sneasler; Kingambit; Rillaboom; Mega Froslass; Garchomp
+99,Leonardo Bonanomi,Italy,8-4,Volcarona; Kingambit; Rillaboom; Garchomp; Mega Salamence; Mega Glimmora
+100,Kaan Çobanoğlu,Türkiye,8-4,Mega Floette; Mega Delphox; Sinistcha; Sneasler; Kingambit; Incineroar
+101,Leo Kunz,Germany,8-4,Rillaboom; Incineroar; Basculegion; Mega Raichu Y; Sneasler; Mega Floette
+102,Lasse Fuhrmann,Germany,8-4,Glimmora; Garchomp; Female Indeedee; Mega Floette; Whimsicott; Mega Charizard Y
+103,Mika Hommel,Germany,8-4,Mega Charizard Y; Mega Venusaur; Politoed; Runerigus; Archaludon; Grimmsnarl
+104,Nicolas Rex,Germany,8-4,Mega Glimmora; Gholdengo; Rillaboom; Hydreigon; Whimsicott; Mega Staraptor
+105,Josh McHale,United Kingdom,8-4,Incineroar; Sylveon; Farigiraf; Mega Raichu Y; Mega Camerupt; Rillaboom
+106,Maurice Uteg,Germany,7-5,Sneasler; Incineroar; Rillaboom; Milotic; Mega Charizard Y; Mega Garchomp Z
+107,Adrian Baumann,Germany,7-5,Pelipper; Mega Gengar; Archaludon; Incineroar; Rillaboom; Mega Swampert
+108,Avneet Singh Sandhu,Germany,7-5,Mega Golisopod; Mega Charizard Y; Venusaur; Grimmsnarl; Politoed; Archaludon
+109,Anthony-Christopher Manolache,France,7-5,Mega Salamence; Rillaboom; Hisuian Arcanine; Mega Froslass; Sneasler; Kingambit
+110,Henri Logel,France,7-5,Basculegion; Mega Dragonite; Rillaboom; Kingambit; Mega Glimmora; Whimsicott
+111,Lukas Jetzinger,Austria,7-5,Rillaboom; Alolan Ninetales; Incineroar; Mega Raichu Y; Gholdengo; Volcarona
+112,Apollo Hageman,Belgium,7-5,Gholdengo; Mega Blastoise; Indeedee; Whimsicott; Mega Charizard Y; Venusaur
+113,Liam Chatterjee,Germany,7-5,Mega Floette; Female Indeedee; Mega Charizard Y; Glimmora; Garchomp; Whimsicott
+114,Patrizio Facchinetti,Italy,7-5,Rillaboom; Milotic; Hisuian Arcanine; Mega Raichu Y; Gholdengo; Mega Salamence
+115,Nicolas Blaschke,Germany,7-5,Mega Charizard Y; Venusaur; Sylveon; Garchomp; Incineroar; Toxapex
+116,Simon Van der Borght,Belgium,7-5,Excadrill; Mega Tyranitar; Gholdengo; Sinistcha; Mega Staraptor; Milotic
+117,Bachir Zaboul,France,7-5,Garchomp; Sneasler; Mega Froslass; Lycanroc Dusk; Kingambit; Mega Staraptor
+118,Kusha Kanani,Germany,7-5,Mega Salamence; Incineroar; Mega Floette; Sneasler; Rillaboom; Basculegion
+119,Fevzi Ozkan,Germany,7-5,Mega Gengar; Hydreigon; Armarouge; Female Indeedee; Milotic; Sneasler
+120,Giovanni Manuel Tonelli,Italy,7-5,Sneasler; Hisuian Arcanine; Mega Froslass; Garchomp; Rillaboom; Kingambit
+121,Tobias Gleixner,Germany,7-5,Kommo-o; Gholdengo; Mega Raichu Y; Mega Staraptor; Incineroar; Rillaboom
+122,Tommaso Benedetti,Italy,7-5,Archaludon; Female Basculegion; Pelipper; Mega Raichu X; Mega Golisopod; Sneasler
+123,Eliott Oblinger,France,7-5,Female Indeedee; Garchomp; Mega Metagross; Mega Charizard Y; Incineroar; Whimsicott
+124,Juan Pescador,Spain,7-5,Basculegion; Incineroar; Rillaboom; Mega Raichu Y; Mega Floette; Sneasler
+125,Guilherme Martins,Portugal,7-4,Rillaboom; Primarina; Gholdengo; Incineroar; Mega Raichu Y; Mega Garchomp Z
+126,Sinan Dinlamaz,Germany,7-5,Mega Salamence; Milotic; Gholdengo; Excadrill; Rillaboom; Mega Tyranitar
+127,Tiziano Vinzi,Switzerland,7-5,Mega Charizard Y; Garchomp; Whimsicott; Mega Staraptor; Indeedee; Glimmora
+128,Daniel Anselm,Germany,7-5,Basculegion; Mega Salamence; Incineroar; Mega Floette; Sneasler; Rillaboom
+129,Pascal Casti,Germany,7-5,Milotic; Excadrill; Sinistcha; Mega Staraptor; Mega Tyranitar; Gholdengo
+130,Moreno Oehninger,Switzerland,7-5,Kingambit; Armarouge; Mega Dragonite; Rillaboom; Sneasler; Female Basculegion
+131,Josue Juzhou Li,Spain,7-5,Kingambit; Mega Froslass; Rillaboom; Mega Salamence; Sneasler; Hisuian Arcanine
+132,Eric Wiedmer,Germany,7-5,Farigiraf; Incineroar; Sylveon; Mega Raichu Y; Mega Camerupt; Rillaboom
+133,Julian Turski,Germany,7-5,Rillaboom; Milotic; Incineroar; Mega Baxcalibur; Mega Raichu Y; Volcarona
+134,Clovis Fourdrinier,France,7-5,Kingambit; Mega Froslass; Sneasler; Basculegion; Mega Salamence; Volcarona
+135,Yannick Otting,Germany,7-5,Kingambit; Sneasler; Mega Dragonite; Garchomp; Basculegion; Mega Charizard Y
+136,Kevin Hagen,Germany,6-6,Mega Raichu X; Archaludon; Pelipper; Mega Charizard Y; Grimmsnarl; Espathra
+137,Florian Hoffmann,Germany,6-6,Sneasler; Mega Floette; Mega Salamence; Basculegion; Incineroar; Rillaboom
+138,Raphael Ams,Germany,6-6,Rillaboom; Sneasler; Kingambit; Mega Blastoise; Female Indeedee; Mega Dragonite
+139,Oliver Moholi,Austria,6-6,Mega Venusaur; Archaludon; Grimmsnarl; Mega Charizard Y; Politoed; Runerigus
+140,Daan Hommel,Netherlands,6-6,Armarouge; Sneasler; Female Indeedee; Garchomp; Mega Floette; Mega Salamence
+141,Richard Kunze,Germany,6-4,Mega Froslass; Mega Salamence; Sneasler; Kingambit; Basculegion; Volcarona
+142,Joan Bennasar Bonnin,Spain,5-3,Volcarona; Mega Raichu Y; Rillaboom; Mega Floette; Milotic; Incineroar
+143,Nico Märker,Germany,5-3,Mega Raichu Y; Incineroar; Rillaboom; Sylveon; Mega Camerupt; Farigiraf
+144,Julian Ganser,Germany,5-3,Hydreigon; Sneasler; Pelipper; Farigiraf; Archaludon; Mega Swampert
+145,Patrick Nguyen,Germany,5-3,Incineroar; Primarina; Mega Raichu Y; Rillaboom; Farigiraf; Mega Camerupt
+146,Finn Seipold,Germany,5-3,Mega Garchomp Z; Torkoal; Kingambit; Mega Delphox; Farigiraf; Venusaur
+147,Steven Van,Germany,5-3,Garchomp; Kingambit; Mega Floette; Mega Charizard Y; Whimsicott; Basculegion
+148,Brian Lin,Switzerland,5-3,Mega Camerupt; Primarina; Mega Raichu Y; Farigiraf; Incineroar; Rillaboom
+149,Sebastian Pinkawa,Germany,5-3,Gholdengo; Primarina; Mega Raichu Y; Mega Staraptor; Hisuian Arcanine; Rillaboom
+150,Andrea Piasso,Italy,5-3,Armarouge; Sneasler; Mega Gardevoir; Mega Absol Z; Female Indeedee; Mamoswine
+151,Stefano Cassini,Switzerland,5-3,Incineroar; Basculegion; Volcarona; Mega Floette; Mega Raichu Y; Rillaboom
+152,Georg Lang,Germany,5-3,Whimsicott; Mega Glimmora; Hippowdon; Houndstone; Mega Staraptor; Kingambit
+153,Christian Zichler,Germany,5-3,Mega Staraptor; Gholdengo; Sinistcha; Mega Tyranitar; Excadrill; Milotic
+154,Matthias Loong,Singapore,5-3,Incineroar; Venusaur; Sylveon; Garchomp; Mega Charizard Y; Farigiraf
+155,Carlos Leone,Germany,5-3,Gholdengo; Mega Tyranitar; Mega Staraptor; Sinistcha; Excadrill; Milotic
+156,Robert Kolb,Germany,5-3,Mega Glimmora; Archaludon; Basculegion; Kingambit; Pelipper; Mega Dragonite
+157,Mike Reiziger,Netherlands,5-3,Sneasler; Rillaboom; Mega Raichu Y; Hisuian Arcanine; Kingambit; Mega Salamence
+158,Alexander Kampf,Germany,5-3,Heat Rotom; Mega Froslass; Mega Aerodactyl; Garchomp; Kingambit; Sneasler
+159,Esther Price,United Kingdom,5-3,Incineroar; Alolan Ninetales; Mega Glimmora; Whimsicott; Kingambit; Gallade
+160,Julius Neubarth,Germany,5-3,Rillaboom; Sylveon; Incineroar; Mega Raichu Y; Farigiraf; Mega Camerupt
+161,Rahim Farzan,Germany,5-3,Rillaboom; Gholdengo; Mega Staraptor; Hisuian Arcanine; Milotic; Mega Raichu Y
+162,Hao Lu,China mainland,5-3,Kingambit; Rillaboom; Glimmora; Mega Froslass; Talonflame; Kommo-o
+163,Daniel Bleich,Germany,5-3,Mega Froslass; Basculegion; Kingambit; Mega Salamence; Sneasler; Volcarona
+164,Christoph Bley,Germany,5-3,Female Indeedee; Mega Blastoise; Whimsicott; Mega Gardevoir; Armarouge; Sneasler
+165,Patrick Kwant,Netherlands,5-3,Sneasler; Kingambit; Mega Charizard Y; Mega Salamence; Whimsicott; Basculegion
+166,Viktor Zibert,Germany,5-3,Espathra; Mega Salamence; Rillaboom; Incineroar; Sneasler; Mega Floette
+167,Roman Manukjan,Germany,5-3,Sneasler; Mega Tyranitar; Sinistcha; Milotic; Excadrill; Mega Salamence
+168,Samuele Pierallini,Italy,5-3,Mega Delphox; Incineroar; Garchomp; Farigiraf; Rillaboom; Mega Camerupt
+169,Federico Pinna,Italy,5-3,Mega Raichu Y; Milotic; Rillaboom; Gholdengo; Mega Staraptor; Hisuian Arcanine
+170,Christian Smiljanić,Austria,5-3,Mega Aerodactyl; Mega Raichu Y; Kommo-o; Rillaboom; Gholdengo; Incineroar
+171,Hussayn Ahmed,Germany,5-3,Mega Camerupt; Sneasler; Farigiraf; Female Indeedee; Incineroar; Mega Gardevoir
+172,Dennis Jäkel,Germany,5-3,Mega Raichu X; Mega Staraptor; Kingambit; Hisuian Arcanine; Sylveon; Farigiraf
+173,Benjamin Gossen,Germany,5-3,Mega Golisopod; Mega Raichu X; Female Basculegion; Pelipper; Sneasler; Archaludon
+174,Fabio Palmieri,Italy,5-3,Sneasler; Mega Golisopod; Mega Raichu X; Female Basculegion; Pelipper; Archaludon
+175,Fausto Terrana,Italy,5-3,Mega Raichu Y; Gholdengo; Mega Staraptor; Milotic; Hisuian Arcanine; Rillaboom
+176,Antoine De La Forest,France,5-3,Volcarona; Incineroar; Mega Raichu Y; Rillaboom; Mega Floette; Basculegion
+177,Moritz Bohne,Germany,5-3,Sneasler; Rillaboom; Basculegion; Kingambit; Mega Floette; Mega Salamence
+178,Robert Gonzalez,Austria,5-3,Mega Salamence; Rillaboom; Kingambit; Garchomp; Mega Glimmora; Farigiraf
+179,Francesco Rasini,Italy,5-3,Sneasler; Mega Froslass; Kingambit; Sinistcha; Incineroar; Mega Garchomp Z
+180,Tim Staudinger,Germany,5-3,Corviknight; Mega Tyranitar; Mega Salamence; Excadrill; Indeedee; Sneasler
+181,Carlo Enrico Solaroli,Italy,5-3,Mega Aerodactyl; Annihilape; Farigiraf; Mega Charizard Y; Garchomp; Sylveon
+182,Louis BINSE,France,5-3,Grimmsnarl; Rillaboom; Espathra; Mega Charizard Y; Mega Dragonite; Incineroar
+183,Lars Werner,Germany,5-3,Hisuian Arcanine; Mega Raichu Y; Gholdengo; Rillaboom; Mega Staraptor; Milotic
+184,Marcus Blixenkrone-Møller,Denmark,5-3,Sneasler; Basculegion; Volcarona; Mega Salamence; Kingambit; Mega Froslass
+185,Bernhard Eierle,Germany,5-3,Torkoal; Venusaur; Kingambit; Mega Delphox; Mega Garchomp Z; Farigiraf
+186,Théotime Massaut,France,5-3,Gholdengo; Mega Tyranitar; Mega Staraptor; Excadrill; Sinistcha; Milotic
+187,Daniel López González,Spain,5-3,Basculegion; Garchomp; Whimsicott; Mega Floette; Kingambit; Mega Charizard Y
+188,Emilio Gallardo Ávila,Spain,5-3,Mega Raichu Y; Rillaboom; Incineroar; Mega Floette; Volcarona; Basculegion
+189,David Merath,Germany,5-3,Hisuian Arcanine; Kingambit; Rillaboom; Mega Garchomp Z; Sneasler; Mega Froslass
+190,Dimitri Kuster,Switzerland,5-3,Sneasler; Basculegion; Garchomp; Mega Salamence; Kingambit; Mega Delphox
+191,Ferdinando Vincenti,Italy,5-3,Mega Salamence; Mega Charizard Y; Basculegion; Kingambit; Sneasler; Whimsicott
+192,Marc Seguí Coll,Spain,5-3,Kingambit; Mega Salamence; Mega Charizard Y; Whimsicott; Basculegion; Sneasler
+193,Alessandro Fantinato,Italy,5-3,Mega Charizard Y; Kingambit; Basculegion; Garchomp; Whimsicott; Mega Floette
+194,Aaron Lupp,Germany,5-3,Archaludon; Mega Raichu X; Female Basculegion; Pelipper; Sneasler; Mega Golisopod
+195,Marc Antoine Piwinski,France,5-3,Mega Staraptor; Milotic; Excadrill; Gholdengo; Mega Tyranitar; Sinistcha
+196,Markus Maier,Germany,5-3,Venusaur; Mega Raichu X; Mega Charizard Y; Archaludon; Politoed; Grimmsnarl
+197,Joseph Di Vincenti,Italy,5-3,Rillaboom; Mega Raichu Y; Gholdengo; Hisuian Arcanine; Milotic; Mega Staraptor
+198,Korbinian Domnick,Germany,5-3,Gholdengo; Mega Staraptor; Rillaboom; Mega Raichu Y; Milotic; Hisuian Arcanine
+199,Dyl Yeomans,United Kingdom,5-3,Toxapex; Sylveon; Mega Charizard Y; Venusaur; Garchomp; Incineroar
+200,Nico Corsten,Germany,5-3,Volcarona; Incineroar; Mega Floette; Mega Raichu Y; Basculegion; Rillaboom
+201,Brody Spaulding,United States,5-3,Sneasler; Pelipper; Mega Raichu X; Female Basculegion; Mega Golisopod; Archaludon
+202,Ozan Karagöz,Austria,5-3,Mega Raichu Y; Gholdengo; Rillaboom; Mega Salamence; Milotic; Hisuian Arcanine
+203,Lukas Gülzow,Germany,5-3,Primarina; Mega Raichu Y; Rillaboom; Mega Staraptor; Gholdengo; Hisuian Arcanine
+204,Paul Steinmüller,Austria,5-3,Politoed; Archaludon; Mega Charizard Y; Farigiraf; Grimmsnarl; Mega Golisopod
+205,Richard Lehmann,Germany,5-3,Incineroar; Sneasler; Kingambit; Sinistcha; Mega Floette; Mega Delphox
+206,Marcel Kapelle,Germany,5-3,Excadrill; Mega Salamence; Rillaboom; Mega Tyranitar; Milotic; Sneasler
+207,Walter Schiefelbein,Germany,5-3,Mega Gengar; Kingambit; Sneasler; Mega Dragonite; Garchomp; Basculegion
+208,April Conway,United Kingdom,5-3,Espathra; Kommo-o; Incineroar; Mega Charizard Y; Mega Floette; Rillaboom
+209,Eugenio Calafato,Italy,5-3,Mega Glimmora; Mega Staraptor; Dragapult; Rillaboom; Volcarona; Kingambit
+210,Vivienne Gafner,Switzerland,5-3,Farigiraf; Torkoal; Venusaur; Mega Delphox; Kingambit; Mega Garchomp Z
+211,Elias Truyens,Belgium,5-3,Kingambit; Sinistcha; Sneasler; Mega Floette; Incineroar; Mega Delphox
+212,Lazaros Lazaropoulos,Greece,5-3,Rillaboom; Archaludon; Incineroar; Politoed; Mega Gengar; Mega Swampert
+213,Federico Isola,Italy,5-3,Incineroar; Volcarona; Rillaboom; Mega Froslass; Mega Garchomp Z; Basculegion
+214,Mengqiao Yang,China mainland,5-3,Garchomp; Kingambit; Mega Floette; Whimsicott; Basculegion; Mega Charizard Y
+215,Francesco Pio Pero,Italy,5-3,Hisuian Arcanine; Mega Raichu Y; Rillaboom; Gholdengo; Milotic; Mega Staraptor
+216,Juan Carlos Heras,Spain,5-3,Milotic; Female Indeedee; Mega Staraptor; Mega Raichu Y; Armarouge; Gholdengo
+217,Geonwoo Myung,South Korea,5-3,Mega Charizard Y; Basculegion; Sneasler; Kingambit; Mega Salamence; Whimsicott
+218,Edoardo Belloni,Italy,5-3,Volcarona; Incineroar; Mega Raichu Y; Rillaboom; Basculegion; Mega Floette
+219,Oliver Achermann,Switzerland,5-3,Grimmsnarl; Pelipper; Annihilape; Archaludon; Mega Venusaur; Mega Charizard Y
+220,Peter Laihinen,Sweden,5-3,Glimmora; Whimsicott; Indeedee; Mega Staraptor; Mega Froslass; Incineroar
+221,Arda Akin,Germany,5-3,Sneasler; Incineroar; Rillaboom; Mega Floette; Mega Raichu Y; Basculegion
+222,Philip Baumann,Austria,5-3,Kingambit; Mega Floette; Basculegion; Mega Garchomp Z; Volcarona; Rillaboom
+223,Amethyst Leine,Germany,5-3,Rillaboom; Mega Absol Z; Mega Aerodactyl; Archaludon; Pelipper; Sneasler
+224,Thomas Schultz,Germany,5-3,Mega Swampert; Overqwil; Sableye; Archaludon; Mega Scovillain; Pelipper
+225,Adrian Kargl,Austria,5-3,Mega Salamence; Hisuian Arcanine; Kingambit; Rillaboom; Mega Raichu Y; Sneasler
+226,Nicolò Pollato,Italy,5-3,Milotic; Mega Raichu Y; Rillaboom; Incineroar; Mega Tyranitar; Sneasler
+227,Nikolaus Eigenstiller,Austria,5-3,Archaludon; Mega Venusaur; Mega Charizard Y; Grimmsnarl; Runerigus; Politoed
+228,Ivan Gallo,Italy,5-3,Farigiraf; Mega Camerupt; Rillaboom; Mega Raichu Y; Incineroar; Primarina
+229,Máximo Beas Martínez,Spain,5-3,Basculegion; Incineroar; Mega Raichu Y; Mega Floette; Volcarona; Rillaboom
+230,Dominik Mairiedl,Germany,5-3,Mega Salamence; Basculegion; Mega Floette; Sneasler; Rillaboom; Incineroar
+231,James Clough,United Kingdom,5-3,Sylveon; Garchomp; Mega Charizard Y; Venusaur; Incineroar; Toxapex
+232,Aurore Anne-Denise,France,5-3,Basculegion; Mega Altaria; Heat Rotom; Rillaboom; Gholdengo; Sneasler
+233,Johannes Dose,Germany,5-3,Female Indeedee; Garchomp; Mega Charizard Y; Glimmora; Whimsicott; Mega Staraptor
+234,Sascha Eilts,Germany,5-3,Pawmot; Rillaboom; Mega Froslass; Mega Garchomp Z; Kingambit; Volcarona
+235,Stefan Brandt,Germany,5-3,Incineroar; Primarina; Mega Camerupt; Rillaboom; Farigiraf; Mega Raichu Y
+236,Roel Egberts,Netherlands,5-3,Basculegion; Mega Garchomp Z; Volcarona; Incineroar; Rillaboom; Mega Raichu Y
+237,Dominik Mellentin,Germany,5-3,Hisuian Arcanine; Rillaboom; Kingambit; Sneasler; Mega Froslass; Garchomp
+238,Moritz Philipp,Germany,5-3,Incineroar; Mega Raichu Y; Farigiraf; Mega Camerupt; Primarina; Rillaboom
+239,Keanu-Lanta Falk,Germany,5-3,Basculegion; Garchomp; Whimsicott; Kingambit; Mega Charizard Y; Hisuian Zoroark
+240,David Leonardi,Germany,5-3,Farigiraf; Primarina; Mega Garchomp Z; Rillaboom; Sneasler; Torkoal
+241,Tim Kelling,Germany,5-3,Mega Pyroar; Mega Gardevoir; Ninetales; Whimsicott; Basculegion; Female Indeedee
+242,Sliman Ziyech,Netherlands,5-3,Basculegion; Kleavor; Mega Metagross; Mega Raichu Y; Whimsicott; Kingambit
+243,Daniel Singheiser,Germany,5-3,Farigiraf; Garchomp; Mega Floette; Basculegion; Mega Charizard Y; Whimsicott
+244,Bene Stemann,Germany,5-3,Lycanroc Dusk; Basculegion; Mega Froslass; Sneasler; Volcarona; Kingambit
+245,Jorijn Raijmakers,Netherlands,5-3,Sinistcha; Gholdengo; Milotic; Excadrill; Mega Staraptor; Mega Tyranitar
+246,Daniel Mateo Lindenberg,Germany,5-3,Mega Charizard Y; Female Indeedee; Sneasler; Politoed; Venusaur; Archaludon
+247,Jamie Boyt,United Kingdom,5-3,Milotic; Ceruledge; Mega Excadrill; Sneasler; Mega Salamence; Alolan Ninetales
+248,Tobias Kasemir,Germany,5-3,Mega Tyranitar; Excadrill; Hydreigon; Mega Scovillain; Houndstone; Corviknight
+249,Ibrahim Maarouf,Germany,5-3,Female Indeedee; Incineroar; Sneasler; Farigiraf; Mega Camerupt; Mega Gardevoir
+250,Ignacio Hernandez Perteguer,Spain,5-3,Mega Charizard Y; Mega Floette; Basculegion; Garchomp; Whimsicott; Kingambit
+251,Luca Breitling-Pause,Germany,5-3,Farigiraf; Politoed; Archaludon; Grimmsnarl; Mega Golisopod; Mega Charizard Y
+252,Lukas Kiefl,Germany,5-3,Kingambit; Rillaboom; Glimmora; Basculegion; Mega Blaziken; Mega Salamence
+253,Matthias Hilger,Austria,5-3,Mega Raichu Y; Araquanid; Sneasler; Rillaboom; Kingambit; Mega Salamence
+254,Hengyue Zhang,China mainland,5-3,Female Indeedee; Mega Gardevoir; Kommo-o; Hisuian Arcanine; Whimsicott; Basculegion
+255,Dairen Gonschior,Germany,5-3,Mega Floette; Volcarona; Rillaboom; Incineroar; Mega Raichu Y; Basculegion
+256,Eric Uada,Germany,5-3,Rillaboom; Mega Raichu Y; Mega Salamence; Volcarona; Incineroar; Basculegion
+257,Philipp Genuit,Germany,5-3,Hisuian Arcanine; Sneasler; Mega Salamence; Rillaboom; Sylveon; Kingambit
+258,Felix Spyra,Germany,5-3,Rillaboom; Sneasler; Mega Dragonite; Mega Floette; Basculegion; Incineroar
+259,Tom Jürgens,Germany,5-3,Grimmsnarl; Mega Raichu X; Mega Charizard Y; Politoed; Archaludon; Venusaur
+260,Vu Nguyen,Germany,5-3,Sinistcha; Mega Floette; Incineroar; Kingambit; Mega Delphox; Sneasler
+261,Stian Margarites,Norway,5-3,Sneasler; Incineroar; Sinistcha; Galarian Slowking; Mega Blastoise; Female Indeedee
+262,Ugo Fanin,Italy,5-3,Annihilape; Mega Drampa; Mega Delphox; Galarian Slowking; Weavile; Female Indeedee
+263,Daniele Seghizzi,Italy,5-3,Mega Staraptor; Rillaboom; Excadrill; Mega Tyranitar; Volcarona; Annihilape
+264,Eden Batchelor,United Kingdom,5-3,Mega Garchomp; Incineroar; Rillaboom; Gholdengo; Sneasler; Mega Floette
+265,Eric Fischer,Germany,5-3,Mega Raichu X; Sneasler; Female Basculegion; Mega Golisopod; Pelipper; Archaludon
+266,Dominic Scheffler,Germany,5-3,Rillaboom; Gholdengo; Mega Salamence; Tyranitar; Excadrill; Annihilape
+267,Arthur Ehrecke,Germany,5-3,Mega Tyranitar; Milotic; Gholdengo; Excadrill; Mega Salamence; Rillaboom
+268,Benjamin van Hoeckel,Netherlands,5-3,Mega Delphox; Sinistcha; Alolan Ninetales; Sneasler; Mega Blastoise; Female Indeedee
+269,Evren Uluocak,Germany,5-3,Basculegion; Sneasler; Mega Floette; Incineroar; Rillaboom; Mega Raichu Y
+270,Alexis Morton,France,5-3,Kingambit; Mega Salamence; Basculegion; Volcarona; Mega Froslass; Sneasler
+271,Michael Bianchi,Switzerland,5-3,Mega Venusaur; Pelipper; Grimmsnarl; Annihilape; Mega Charizard Y; Archaludon
+272,Hisashiro Egashira,United Kingdom,5-3,Torkoal; Mega Floette; Sneasler; Mega Garchomp Z; Rillaboom; Farigiraf
+273,Gustavo Moreira Vidal Pereira,France,5-3,Sneasler; Kingambit; Mega Froslass; Incineroar; Garchomp; Toxapex
+274,William Bassolino,Italy,5-3,Hisuian Arcanine; Mega Salamence; Gholdengo; Milotic; Mega Raichu Y; Rillaboom
+275,Jonte Schwedler,Germany,5-3,Mega Raichu X; Pelipper; Mega Golisopod; Sneasler; Basculegion; Archaludon
+276,Euan Legg,Luxembourg,5-3,Mega Venusaur; Archaludon; Mega Charizard Y; Politoed; Grimmsnarl; Runerigus
+277,Nick Holmer,Netherlands,5-3,Grapploct; Pelipper; Mega Mawile; Farigiraf; Mega Kangaskhan; Archaludon
+278,Jan-Luca Heinrich,Germany,5-3,Milotic; Mega Staraptor; Excadrill; Gholdengo; Mega Tyranitar; Sinistcha
+279,Pascal Weih,Germany,5-3,Primarina; Mega Camerupt; Incineroar; Mega Raichu Y; Farigiraf; Rillaboom
+280,Jacopo Piantanida Chiesa,Italy,5-3,Kingambit; Volcarona; Garchomp; Mega Glimmora; Mega Salamence; Rillaboom
+281,Corentin Simon,France,5-3,Rillaboom; Farigiraf; Incineroar; Mega Camerupt; Sylveon; Mega Raichu Y
+282,Jordan Guy,United Kingdom,5-3,Gholdengo; Milotic; Excadrill; Whimsicott; Mega Staraptor; Mega Tyranitar
+283,Philipp Janke,Germany,5-3,Kingambit; Incineroar; Primarina; Mega Camerupt; Rillaboom; Farigiraf
+284,Jun-Wei To,Germany,5-3,Milotic; Female Indeedee; Mega Gengar; Mega Gardevoir; Sneasler; Hisuian Arcanine
+285,Jude Gerard Lee Wei Cong,Singapore,5-3,Mega Garchomp; Sneasler; Mega Floette; Incineroar; Rillaboom; Kingambit
+286,Hippolyte Bernard,France,5-3,Vivillon; Kingambit; Kommo-o; Incineroar; Rillaboom; Mega Gengar
+287,Antonio Galotta,Germany,5-3,Mega Raichu X; Sinistcha; Hisuian Arcanine; Mega Staraptor; Primarina; Kingambit
+288,Lennart Otto,Germany,5-3,Mega Raichu X; Mega Golisopod; Grimmsnarl; Archaludon; Farigiraf; Politoed
+289,Anton Meßner,Germany,5-3,Glimmora; Basculegion; Kingambit; Mega Salamence; Rillaboom; Mega Blaziken
+290,Niklas Hauser,Germany,5-3,Primarina; Sneasler; Mega Garchomp Z; Farigiraf; Torkoal; Rillaboom
+291,Katharina Wenzig,Germany,5-3,Sneasler; Female Basculegion; Mega Raichu X; Pelipper; Mega Golisopod; Archaludon
+292,Marcel Zielonka,Germany,5-3,Kingambit; Mega Salamence; Garchomp; Rillaboom; Mega Glimmora; Volcarona
+293,Adrien Bonansea,Canada,5-3,Mega Golisopod; Sneasler; Archaludon; Mega Salamence; Pelipper; Basculegion
+294,Wischai Pham,Germany,5-3,Mega Floette; Mega Delphox; Sinistcha; Sneasler; Incineroar; Kingambit
+295,Daniel Schäfer,Germany,5-3,Kingambit; Mega Charizard Y; Basculegion; Mega Salamence; Sneasler; Whimsicott
+296,Luca Santinelli,Luxembourg,5-3,Archaludon; Mega Golisopod; Mega Raichu X; Pelipper; Female Basculegion; Sneasler
+297,Will Greenhalgh,United Kingdom,5-3,Garchomp; Sneasler; Aerodactyl; Female Indeedee; Mega Froslass; Mega Charizard Y
+298,Nikita Stoller,Switzerland,5-3,Female Indeedee; Glimmora; Mega Absol Z; Mega Metagross; Armarouge; Kommo-o
+299,Joan Perelló,Spain,5-3,Mega Raichu X; Pelipper; Mega Golisopod; Female Basculegion; Sneasler; Archaludon
+300,Philipp Jaeger,Germany,5-3,Mega Staraptor; Gholdengo; Milotic; Mega Tyranitar; Excadrill; Sinistcha
+301,Milo Schindler,Germany,5-3,Mega Floette; Rillaboom; Mega Salamence; Basculegion; Sneasler; Volcarona
+302,Sebastiano Trinchitelli,Italy,5-3,Kingambit; Rillaboom; Basculegion; Mega Delphox; Mega Dragonite; Sneasler
+303,Max van Westrop,Netherlands,5-3,Mega Raichu X; Mega Golisopod; Sneasler; Archaludon; Female Basculegion; Pelipper
+304,Edoardo Venditti,Italy,5-3,Toxapex; Garchomp; Venusaur; Sylveon; Mega Charizard Y; Incineroar
+305,Ludvig Fridolfsson,Finland,5-3,Incineroar; Sinistcha; Grimmsnarl; Annihilape; Mega Floette; Mega Raichu Y
+306,Baptiste Dereyger,France,5-3,Hisuian Arcanine; Mega Raichu Y; Gholdengo; Rillaboom; Milotic; Mega Staraptor
+307,Nicola Gini,Italy,5-3,Mega Froslass; Kingambit; Basculegion; Sneasler; Mega Salamence; Volcarona
+308,Alexandre SBAFFO,France,5-3,Mega Golisopod; Pelipper; Grimmsnarl; Sinistcha; Mega Raichu Y; Archaludon
+309,Jan Schultis,Germany,5-3,Milotic; Sinistcha; Excadrill; Mega Salamence; Mega Tyranitar; Sneasler
+310,Sam Sperl,Germany,5-3,Volcarona; Pawmot; Mega Salamence; Mega Floette; Rillaboom; Kingambit
+311,Oliver Wolf,Germany,5-3,Archaludon; Mega Raichu X; Sneasler; Pelipper; Mega Golisopod; Female Basculegion
+312,John Thi,Germany,5-3,Dragapult; Milotic; Mega Metagross; Mega Staraptor; Female Indeedee; Armarouge
+313,Rafik El Maouji,Netherlands,5-3,Mega Raichu X; Mega Tyranitar; Mega Staraptor; Farigiraf; Basculegion; Kingambit
+314,Nedim Thull,Germany,5-3,Female Indeedee; Mega Blastoise; Armarouge; Mega Gardevoir; Whimsicott; Sneasler
+315,Bas Mulder,Netherlands,5-3,Basculegion; Incineroar; Rillaboom; Volcarona; Mega Raichu Y; Mega Floette
+316,Max Rohrmeier,Germany,5-3,Mega Floette; Basculegion; Sneasler; Incineroar; Rillaboom; Mega Salamence
+317,Filipe Mendes,Luxembourg,5-3,Mega Charizard Y; Garchomp; Sylveon; Farigiraf; Incineroar; Whimsicott
+318,Antonios Karatolios,Germany,5-3,Pelipper; Sneasler; Archaludon; Female Basculegion; Mega Raichu X; Mega Golisopod
+319,Fabian Schneekloth,Germany,5-3,Incineroar; Kingambit; Mega Delphox; Sneasler; Mega Floette; Sinistcha
+320,Michael Lamberti,Italy,5-3,Mega Floette; Incineroar; Sneasler; Mega Salamence; Basculegion; Rillaboom
+321,Dominik Stryk,Germany,5-3,Mega Garchomp Z; Basculegion; Mega Raichu Y; Rillaboom; Incineroar; Volcarona
+322,Martin Daescu,Germany,5-3,Mega Metagross; Talonflame; Garchomp; Farigiraf; Hydreigon; Mega Clefable
+323,Patrick Müller,Germany,5-3,Mega Charizard Y; Mega Tyranitar; Milotic; Excadrill; Rillaboom; Farigiraf
+324,Kristof Hansen,Germany,5-3,Sinistcha; Mega Tyranitar; Excadrill; Sneasler; Mega Salamence; Milotic
+325,Maurice Hofmann,Germany,5-3,Mega Charizard Y; Basculegion; Whimsicott; Kingambit; Sneasler; Mega Salamence
+326,Nathan Rouby,France,5-3,Sneasler; Garchomp; Mega Froslass; Glimmora; Rillaboom; Kingambit
+327,Axel Bayer,Germany,5-3,Archaludon; Grimmsnarl; Pelipper; Venusaur; Mega Charizard Y; Garchomp
+328,Mattia Podestà,Italy,5-3,Gholdengo; Incineroar; Mega Charizard Y; Garchomp; Milotic; Mega Venusaur
+329,Benjamin Saracevic,Germany,5-3,Mega Raichu Y; Mega Salamence; Milotic; Volcarona; Rillaboom; Sneasler
+330,Xingjian Mao,China mainland,5-3,Sneasler; Mega Staraptor; Armarouge; Mega Gardevoir; Female Indeedee; Basculegion
+331,Timo Zins,Germany,5-3,Volcarona; Excadrill; Mega Delphox; Mega Tyranitar; Rillaboom; Milotic
+332,Lennart Jung,Germany,5-3,Hisuian Arcanine; Mega Raichu X; Primarina; Kingambit; Sinistcha; Mega Staraptor
+333,Victor Scheruga,Austria,5-3,Kingambit; Rillaboom; Grapploct; Mega Camerupt; Primarina; Farigiraf
+334,Jan Reckers,Germany,5-3,Hisuian Arcanine; Mega Salamence; Kingambit; Farigiraf; Rillaboom; Mega Raichu Y
+335,Manuel Di Gaetano,Italy,5-3,Gholdengo; Mega Staraptor; Mega Raichu Y; Rillaboom; Primarina; Hisuian Arcanine
+336,Leon Drescher,Germany,5-3,Venusaur; Grimmsnarl; Mega Garchomp Z; Pelipper; Archaludon; Mega Charizard Y
+337,Jannek Brödling,Germany,5-3,Mega Golisopod; Farigiraf; Mega Garchomp Z; Sneasler; Politoed; Archaludon
+338,Gonzalo Hernández,Spain,5-3,Basculegion; Whimsicott; Sneasler; Mega Gardevoir; Mega Charizard Y; Female Indeedee
+339,Victor Fernández,Spain,5-3,Volcarona; Incineroar; Basculegion; Rillaboom; Mega Floette; Mega Raichu Y
+340,Baptiste Hilmann,France,5-3,Mega Garchomp Z; Gholdengo; Mega Floette; Rillaboom; Incineroar; Volcarona
+341,Brian Kem,Germany,5-3,Milotic; Hisuian Arcanine; Rillaboom; Mega Salamence; Sneasler; Kingambit
+342,Mertcan Irdem,Germany,5-3,Sneasler; Mega Floette; Kingambit; Incineroar; Mega Delphox; Sinistcha
+343,Frank Cordova Centurion,Germany,5-3,Farigiraf; Mega Raichu Y; Pelipper; Rillaboom; Mega Staraptor; Archaludon
+344,Damian Mertens,Germany,5-3,Kingambit; Volcarona; Rillaboom; Mega Froslass; Sneasler; Glimmora
+345,Nathan Boutevillain,France,5-3,Farigiraf; Mega Camerupt; Mega Raichu Y; Incineroar; Sylveon; Rillaboom
+346,Simon Schlütter,Germany,5-3,Hisuian Arcanine; Rillaboom; Primarina; Gholdengo; Mega Raichu Y; Mega Staraptor
+347,Jason Ho,United Kingdom,5-3,Gholdengo; Milotic; Excadrill; Mega Staraptor; Sinistcha; Mega Tyranitar
+348,Dino Konstantinidis,Greece,5-3,Mega Garchomp Z; Grimmsnarl; Rillaboom; Basculegion; Archaludon; Pelipper
+349,Manuel Bongini,Italy,4-4,Milotic; Mega Salamence; Rillaboom; Mega Raichu Y; Hisuian Arcanine; Gholdengo
+350,Eric E. Legroux,France,4-4,Mega Dragonite; Mega Floette; Rillaboom; Incineroar; Sneasler; Basculegion
+351,Roxanne Joniau,Belgium,4-4,Politoed; Runerigus; Archaludon; Mega Venusaur; Grimmsnarl; Mega Charizard Y
+352,Enrico Geraci,Italy,4-4,Kingambit; Mega Floette; Mega Charizard Y; Whimsicott; Basculegion; Garchomp
+353,André Soellner,Germany,4-4,Sneasler; Whimsicott; Kingambit; Mega Charizard Y; Mega Salamence; Basculegion
+354,Sam Bentham,United Kingdom,4-4,Basculegion; Rillaboom; Incineroar; Sneasler; Mega Salamence; Mega Floette
+355,Jens de Visser,Netherlands,4-4,Mega Charizard Y; Runerigus; Rillaboom; Mega Mawile; Tyranitar; Whimsicott
+356,Andre Bartusek,Germany,4-4,Mega Floette; Rillaboom; Incineroar; Mega Salamence; Sneasler; Gholdengo
+357,Marc Torralba Brosa,Spain,4-4,Basculegion; Kingambit; Whimsicott; Kommo-o; Mega Charizard Y; Mega Glimmora
+358,Matthias Meier,Germany,4-4,Mega Delphox; Kingambit; Mega Floette; Incineroar; Sinistcha; Sneasler
+359,Leonhard Dietrich,Germany,4-4,Mega Glimmora; Grimmsnarl; Volcarona; Kingambit; Mega Garchomp Z; Rillaboom
+360,Joery van den Bogaard,Netherlands,4-4,Incineroar; Farigiraf; Rillaboom; Mega Camerupt; Primarina; Mega Raichu Y
+361,Shai Giuseppe Rabà,Italy,4-4,Rillaboom; Incineroar; Mega Floette; Mega Salamence; Espathra; Sneasler
+362,Kevin Kühne,Germany,4-4,Mega Delphox; Incineroar; Kingambit; Rillaboom; Mega Salamence; Sneasler
+363,Jonas Birarda,France,4-4,Hisuian Arcanine; Milotic; Gholdengo; Rillaboom; Mega Raichu Y; Mega Staraptor
+364,Tano Rosenkranz,Germany,4-4,Hisuian Arcanine; Rillaboom; Kingambit; Mega Raichu Y; Mega Salamence; Sneasler
+365,Jannis Arndt,Germany,4-4,Whimsicott; Mega Froslass; Mega Charizard Y; Sneasler; Kingambit; Garchomp
+366,James Bostock,United Kingdom,4-4,Maushold; Incineroar; Mega Delphox; Sinistcha; Mega Blastoise; Sneasler
+367,Raúl Chazarreta Rivera,Spain,4-4,Mega Charizard Y; Garchomp; Mega Floette; Whimsicott; Kingambit; Basculegion
+368,Daan Rütten,Netherlands,4-4,Mega Staraptor; Hisuian Arcanine; Mega Raichu Y; Milotic; Rillaboom; Gholdengo
+369,Lukas Müller,Germany,4-4,Incineroar; Rillaboom; Kingambit; Mega Floette; Sneasler; Mega Gengar
+370,Bas Bauer,Netherlands,4-4,Gliscor; Female Indeedee; Sneasler; Mega Absol Z; Mega Gardevoir; Armarouge
+371,Aarón González,Spain,4-4,Mega Gardevoir; Basculegion; Whimsicott; Sneasler; Female Indeedee; Mega Charizard Y
+372,Jens Kassner,Germany,4-4,Mega Gardevoir; Female Indeedee; Mega Gengar; Sneasler; Milotic; Hisuian Arcanine
+373,Jordan Anversa,Italy,4-4,Rillaboom; Politoed; Archaludon; Incineroar; Mega Swampert; Mega Gengar
+374,Giovanni Campini,Italy,4-4,Garchomp; Sylveon; Farigiraf; Kingambit; Mega Charizard Y; Mega Aerodactyl
+375,Konrad Schmedes,Germany,4-4,Hisuian Arcanine; Mega Froslass; Sneasler; Kingambit; Mega Raichu Y; Rillaboom
+376,Marius Franke,Germany,4-4,Venusaur; Grimmsnarl; Pelipper; Mega Charizard Y; Archaludon; Mega Swampert
+377,Bart Schulpen,Netherlands,4-4,Garchomp; Archaludon; Venusaur; Pelipper; Mega Charizard Y; Grimmsnarl
+378,Nils Frahm,Germany,4-4,Archaludon; Female Basculegion; Mega Golisopod; Pelipper; Garchomp; Mega Meganium
+379,Lucie Eve Hübner,Germany,4-4,Sneasler; Kingambit; Volcarona; Mega Salamence; Mega Froslass; Basculegion
+380,Hugo Soler,Spain,4-4,Female Indeedee; Mega Charizard Y; Basculegion; Sneasler; Whimsicott; Mega Gardevoir
+381,Jack Kent,United Kingdom,4-4,Mega Raichu Y; Hisuian Arcanine; Mega Salamence; Gholdengo; Rillaboom; Milotic
+382,Rayan Guezi,France,4-4,Incineroar; Rillaboom; Sneasler; Mega Floette; Basculegion; Mega Dragonite
+383,Jacopo Muzzì,Italy,4-4,Pelipper; Mega Raichu X; Female Basculegion; Sneasler; Mega Golisopod; Archaludon
+384,Dariush Sprenger,Germany,4-4,Kingambit; Mega Glimmora; Incineroar; Basculegion; Mega Staraptor; Whimsicott
+385,Davide Longobardi,Italy,4-4,Lycanroc Dusk; Kingambit; Basculegion; Mega Froslass; Mega Scovillain; Sneasler
+386,Aaron Lotz,Germany,4-2,Rillaboom; Mega Froslass; Blaziken; Milotic; Sneasler; Kingambit
+387,Christian-Eric Gedeon,Germany,4-4,Milotic; Volcarona; Mega Garchomp Z; Incineroar; Mega Raichu Y; Rillaboom
+388,Aaron Dülger,Netherlands,4-3,Kingambit; Rillaboom; Basculegion; Mega Garchomp Z; Mega Charizard Y; Whimsicott
+389,Calvin Riekerk,Netherlands,4-4,Basculegion; Kingambit; Mega Dragonite; Mega Raichu Y; Sylveon; Garchomp
+390,Marco Locatelli,Italy,4-4,Mega Froslass; Mega Garchomp Z; Rillaboom; Incineroar; Sneasler; Volcarona
+391,Lea Turmeau,France,4-4,Basculegion; Mega Salamence; Mega Floette; Incineroar; Rillaboom; Sneasler
+392,Faaiz Ashfaq,Germany,4-4,Primarina; Incineroar; Mega Gengar; Volcarona; Rillaboom; Mega Garchomp Z
+393,Simon Sissler,France,4-4,Garchomp; Pelipper; Mega Charizard Y; Grimmsnarl; Venusaur; Archaludon
+394,Pascal Legband,Germany,4-4,Mega Froslass; Sneasler; Female Indeedee; Milotic; Armarouge; Mega Raichu Y
+395,David Conesa,Spain,4-4,Armarouge; Archaludon; Pelipper; Female Indeedee; Mega Swampert; Mega Golisopod
+396,Enzo Eussner,France,4-4,Rillaboom; Sylveon; Incineroar; Mega Raichu Y; Farigiraf; Mega Camerupt
+397,Tim Westerhoff,Germany,4-4,Female Indeedee; Basculegion; Whimsicott; Kingambit; Mega Staraptor; Rhyperior
+398,Leon-Máxim Seul,Germany,4-4,Sneasler; Rillaboom; Mega Blaziken; Mega Froslass; Primarina; Kingambit
+399,Mees van der Waal,Netherlands,4-4,Mega Salamence; Volcarona; Basculegion; Sneasler; Kingambit; Mega Froslass
+400,Felix Schilling,Germany,4-4,Farigiraf; Mega Scrafty; Garchomp; Mega Froslass; Ninetales; Sylveon
+401,Livio Sandberg,Netherlands,4-4,Volcarona; Rillaboom; Incineroar; Mega Floette; Basculegion; Mega Raichu Y
+402,Tobias Sedlmair,Germany,4-4,Pelipper; Grimmsnarl; Archaludon; Mega Swampert; Annihilape; Mega Venusaur
+403,Lucas Rodrigues Carneiro,Netherlands,4-4,Mega Golisopod; Grimmsnarl; Farigiraf; Mega Charizard Y; Archaludon; Politoed
+404,Joseph Martin,United Kingdom,4-4,Mega Pyroar; Whimsicott; Mega Gardevoir; Female Indeedee; Sneasler; Basculegion
+405,Alexander Rey,Switzerland,4-4,Hisuian Arcanine; Mega Staraptor; Primarina; Mega Raichu Y; Rillaboom; Gholdengo
+406,Niels van Herwijnen,Netherlands,4-4,Female Indeedee; Mega Staraptor; Mega Metagross; Milotic; Dragapult; Armarouge
+407,Asterios Xougkas,Greece,4-4,Incineroar; Volcarona; Milotic; Garchomp; Mega Floette; Grimmsnarl
+408,Gustav Hedegaard Lund,Denmark,4-4,Incineroar; Volcarona; Basculegion; Mega Floette; Rillaboom; Mega Raichu Y
+409,Dennis Bogdan,Germany,4-4,Mega Raichu Y; Rillaboom; Gholdengo; Mega Staraptor; Sylveon; Hisuian Arcanine
+410,Alvaro Minguez,Spain,4-4,Venusaur; Pelipper; Mega Charizard Y; Archaludon; Grimmsnarl; Garchomp
+411,Alessio Umidio,Italy,4-4,Rillaboom; Excadrill; Mega Staraptor; Milotic; Volcarona; Mega Tyranitar
+412,Niklas Schurse,Germany,4-4,Mega Staraptor; Mega Raichu X; Kingambit; Hisuian Arcanine; Sinistcha; Primarina
+413,Andrew Picornell,France,4-4,Mega Raichu Y; Mega Camerupt; Sylveon; Rillaboom; Farigiraf; Incineroar
+414,Justin Wallkötter,Germany,4-4,Mega Froslass; Sneasler; Mega Heracross; Primarina; Garchomp; Kingambit
+415,Alex DellaPasqua,Italy,4-4,Farigiraf; Kingambit; Mega Medicham; Mega Camerupt; Volcarona; Sylveon
+416,Allie Karavangelis,Germany,4-4,Rillaboom; Hisuian Arcanine; Sneasler; Mega Froslass; Garchomp; Kingambit
+417,Niall Crallan,United Kingdom,4-4,Mega Raichu Y; Rillaboom; Kommo-o; Scolipede; Milotic; Chandelure
+418,Michele Trevisan,Italy,4-4,Sylveon; Mega Garchomp Z; Farigiraf; Mega Charizard Y; Rillaboom; Incineroar
+419,Léon LOYAL,France,4-4,Mega Raichu Y; Hisuian Arcanine; Gholdengo; Rillaboom; Mega Staraptor; Primarina
+420,Luca Collecorvino,Italy,4-4,Hisuian Arcanine; Mega Raichu Y; Mega Staraptor; Gholdengo; Milotic; Rillaboom
+421,Florian Niemann,Germany,4-4,Basculegion; Incineroar; Mega Floette; Volcarona; Mega Raichu Y; Rillaboom
+422,Arthur Glandier,France,4-4,Hisuian Arcanine; Milotic; Mega Staraptor; Rillaboom; Mega Raichu Y; Gholdengo
+423,Lukas Neier,Germany,4-4,Primarina; Mega Raichu Y; Garchomp; Rillaboom; Ditto; Incineroar
+424,Till Strasser,Switzerland,4-4,Whimsicott; Kingambit; Mega Charizard Y; Basculegion; Sneasler; Mega Salamence
+425,Stefan Specht,Germany,4-4,Lycanroc Dusk; Basculegion; Kingambit; Mega Scovillain; Mega Froslass; Sneasler
+426,Tony Kibler,France,4-4,Venusaur; Mega Gardevoir; Annihilape; Mega Charizard Y; Gliscor; Female Indeedee
+427,Blaise Braymand,France,4-4,Basculegion; Mega Floette; Kingambit; Mega Charizard Y; Whimsicott; Garchomp
+428,Rocco Hauboldt,Germany,4-4,Mega Floette; Kingambit; Sneasler; Basculegion; Mega Salamence; Rillaboom
+429,Sascha Daucher,Germany,4-4,Excadrill; Farigiraf; Mega Staraptor; Heat Rotom; Rillaboom; Mega Tyranitar
+430,Dominik Faller,Germany,4-4,Gholdengo; Rillaboom; Mega Aerodactyl; Kommo-o; Incineroar; Mega Raichu Y
+431,Alexander Loh,Germany,4-4,Sinistcha; Excadrill; Mega Tyranitar; Mega Staraptor; Milotic; Gholdengo
+432,Aron Keles,Switzerland,4-4,Wash Rotom; Grimmsnarl; Mega Glimmora; Hisuian Goodra; Rillaboom; Gliscor
+433,Jose Ignacio Pintado,Spain,4-4,Mega Salamence; Basculegion; Sneasler; Incineroar; Rillaboom; Mega Floette
+434,David Ammann,Switzerland,4-4,Incineroar; Rillaboom; Sneasler; Mega Salamence; Basculegion; Mega Floette
+435,Manuel Schwab,Germany,4-4,Mega Staraptor; Gholdengo; Milotic; Sinistcha; Excadrill; Mega Tyranitar
+436,Patrik Eder,Austria,4-4,Kingambit; Grapploct; Primarina; Mega Camerupt; Farigiraf; Rillaboom
+437,Benjamin Rimmer,United Kingdom,4-4,Mega Raichu Y; Mega Floette; Volcarona; Incineroar; Rillaboom; Basculegion
+438,Salvatore Rega,Italy,4-4,Incineroar; Rillaboom; Mega Camerupt; Mega Raichu Y; Farigiraf; Sylveon
+439,Nico Baumann,Germany,4-4,Mega Swampert; Politoed; Mega Gengar; Incineroar; Rillaboom; Archaludon
+440,Adam Benzoubir,Germany,4-4,Basculegion; Mega Charizard Y; Garchomp; Whimsicott; Kingambit; Mega Dragonite
+441,Zachary Kelly,Singapore,4-4,Torkoal; Venusaur; Farigiraf; Mega Garchomp Z; Kingambit; Mega Delphox
+442,Michael Gerdt,Germany,4-4,Hisuian Goodra; Mega Delphox; Vivillon; Milotic; Indeedee; Mega Chesnaught
+443,Yannick Mach,Germany,4-4,Mega Staraptor; Mega Tyranitar; Gholdengo; Sinistcha; Excadrill; Milotic
+444,Jules Marletti,France,4-4,Mega Salamence; Gholdengo; Mega Tyranitar; Milotic; Excadrill; Rillaboom
+445,Nick Theunis,Belgium,4-4,Rillaboom; Gholdengo; Mega Staraptor; Mega Raichu Y; Hisuian Arcanine; Milotic
+446,Alex Peralta Navarro,Spain,4-4,Female Basculegion; Mega Golisopod; Mega Raichu X; Sneasler; Pelipper; Archaludon
+447,William de Meij,Netherlands,4-4,Excadrill; Milotic; Mega Tyranitar; Gholdengo; Mega Staraptor; Sinistcha
+448,Yuna Djelouat,Germany,4-4,Hisuian Arcanine; Mega Froslass; Kingambit; Sneasler; Garchomp; Rillaboom
+449,Yu Xiang,China mainland,4-4,Rillaboom; Mega Raichu Y; Basculegion; Volcarona; Mega Garchomp Z; Incineroar
+450,Daniel Oatley,United Kingdom,4-4,Gholdengo; Mega Staraptor; Rillaboom; Mega Raichu Y; Primarina; Hisuian Arcanine
+451,Ralf Kaufmann,Germany,4-4,Hisuian Arcanine; Rillaboom; Gholdengo; Mega Staraptor; Mega Raichu Y; Primarina
+452,panagiotis dimitrakopoylos,Greece,4-4,Mega Raichu Y; Sylveon; Mega Garchomp Z; Kingambit; Incineroar; Farigiraf
+453,Samuel Bown,Netherlands,4-4,Mega Delphox; Mega Floette; Kingambit; Sinistcha; Incineroar; Sneasler
+454,Peter Welz,Switzerland,4-4,Garchomp; Basculegion; Sylveon; Mega Raichu Y; Mega Dragonite; Kingambit
+455,Amin Lehna,Italy,4-4,Mega Raichu Y; Rillaboom; Gholdengo; Mega Staraptor; Milotic; Hisuian Arcanine
+456,Leon Haselmeyer,Germany,4-4,Torkoal; Mega Emboar; Meowscarada; Farigiraf; Sylveon; Kingambit
+457,Hendrik Förster,Germany,4-4,Incineroar; Mega Raichu Y; Mega Camerupt; Rillaboom; Sylveon; Farigiraf
+458,Lukas Amon,Germany,4-4,Basculegion; Garchomp; Sneasler; Whimsicott; Mega Charizard Y; Kingambit
+459,David Benjamin King,Germany,4-4,Mega Tyranitar; Annihilape; Rillaboom; Mega Salamence; Gholdengo; Excadrill
+460,Thomas Ruzicka,Switzerland,4-3,Sableye; Archaludon; Pelipper; Rillaboom; Basculegion; Mega Golisopod
+461,Martin Steinbaron,Germany,4-4,Mega Charizard Y; Whimsicott; Kingambit; Mega Salamence; Basculegion; Sneasler
+462,Connor O'Sullivan,Netherlands,4-4,Mega Froslass; Sneasler; Volcarona; Mega Salamence; Kingambit; Basculegion
+463,Nesta Lepinay,France,4-4,Whimsicott; Mega Charizard Y; Incineroar; Maushold; Annihilape; Garchomp
+464,Leonard Griebel,Germany,4-4,Sneasler; Mega Garchomp Z; Hisuian Arcanine; Kingambit; Mega Froslass; Rillaboom
+465,Fynn Denecke,Germany,4-4,Mega Staraptor; Gholdengo; Hisuian Arcanine; Mega Raichu Y; Rillaboom; Milotic
+466,Flurin Hodel,Switzerland,4-4,Volcarona; Baxcalibur; Mega Raichu Y; Incineroar; Rillaboom; Milotic
+467,Michael Ahmed,France,4-4,Mega Salamence; Volcarona; Garchomp; Rillaboom; Gholdengo; Incineroar
+468,Peer-Malte Gerlach,Germany,4-4,Sableye; Sinistcha; Milotic; Sneasler; Mega Raichu Y; Mega Charizard X
+469,Rudolf Plötzeneder,Austria,4-4,Garchomp; Incineroar; Mega Charizard Y; Talonflame; Mega Floette; Farigiraf
+470,Sebastian Wunderer,Austria,4-4,Sylveon; Mega Camerupt; Rillaboom; Sinistcha; Mega Blastoise; Farigiraf
+471,Nils von Lengerke,Germany,4-4,Incineroar; Basculegion; Volcarona; Rillaboom; Mega Raichu Y; Mega Floette
+472,Marius Sandrock,Germany,4-4,Mega Sceptile; Espathra; Excadrill; Heat Rotom; Mega Tyranitar; Female Indeedee
+473,Timo Spetter,Germany,4-4,Mega Floette; Mega Salamence; Sneasler; Incineroar; Basculegion; Rillaboom
+474,Martin Teitge,Germany,4-4,Female Basculegion; Mega Golisopod; Archaludon; Pelipper; Mega Raichu X; Sneasler
+475,Alexander Kornmilch,Germany,4-4,Incineroar; Mega Floette; Basculegion; Rillaboom; Volcarona; Mega Raichu Y
+476,Fabian Mayer,Germany,4-4,Volcarona; Sneasler; Mega Froslass; Basculegion; Mega Salamence; Kingambit
+477,Marco Isotta,Italy,4-4,Sneasler; Sinistcha; Milotic; Excadrill; Mega Tyranitar; Mega Salamence
+478,Andreas Zahn,Germany,4-4,Rillaboom; Mega Gengar; Archaludon; Politoed; Incineroar; Mega Swampert
+479,Leo-Najas Horat,Switzerland,4-4,Sneasler; Rillaboom; Politoed; Mega Garchomp Z; Incineroar; Mega Golisopod
+480,Andrés Osorio,Spain,4-4,Female Indeedee; Armarouge; Incineroar; Torkoal; Mega Camerupt; Hatterene
+481,Marcos Caraduje Martínez,Spain,4-4,Female Indeedee; Basculegion; Kingambit; Mega Froslass; Sneasler; Mega Dragonite
+482,Can de la Motte,Germany,4-4,Excadrill; Mega Salamence; Mega Tyranitar; Sneasler; Sinistcha; Milotic
+483,Hugo Charrier,France,4-4,Primarina; Sneasler; Mega Raichu Y; Incineroar; Mega Absol Z; Rillaboom
+484,Pascal Kofler,Austria,4-4,Incineroar; Mega Staraptor; Rillaboom; Mega Froslass; Garchomp; Whimsicott
+485,Stefano Grespan,Italy,4-4,Basculegion; Mega Scovillain; Sneasler; Kingambit; Lycanroc Dusk; Mega Froslass
+486,Sven Hermens,Germany,4-4,Mega Staraptor; Hisuian Arcanine; Sneasler; Rillaboom; Kingambit; Mega Raichu Y
+487,Johannes Kronhardt,Germany,4-4,Mega Tyranitar; Dragapult; Talonflame; Gallade; Mega Glimmora; Rillaboom
+488,sergi Luna Sanz,Spain,4-4,Whimsicott; Garchomp; Blaziken; Mega Metagross; Mega Staraptor; Milotic
+489,Patrick Burkhardt,Germany,4-4,Kingambit; Sneasler; Whimsicott; Mega Salamence; Mega Charizard Y; Basculegion
+490,Nick Kohrock,Germany,4-4,Sneasler; Mega Floette; Kingambit; Sinistcha; Incineroar; Mega Delphox
+491,Mattia Martini,Switzerland,4-4,Mega Raichu Y; Hisuian Arcanine; Mega Salamence; Gholdengo; Milotic; Rillaboom
+492,Kevin Klöckner,Germany,4-4,Rillaboom; Alolan Raichu; Indeedee; Pincurchin; Talonflame; Mega Lucario Z
+493,Nils-Lennart Ottemann,Germany,4-4,Mega Delphox; Rillaboom; Volcarona; Mega Salamence; Sneasler; Kingambit
+494,Alfredo Carlo Wolffort,Germany,4-4,Mega Blastoise; Kangaskhan; Rillaboom; Farigiraf; Mega Camerupt; Torkoal
+495,Jonne Veenstra,Netherlands,4-4,Mega Froslass; Glimmora; Kingambit; Armarouge; Mega Staraptor; Whimsicott
+496,Christian Halder,Austria,4-4,Kommo-o; Female Indeedee; Basculegion; Whimsicott; Mega Pyroar; Mega Gardevoir
+497,Alessandro Cavallari,France,4-4,Sylveon; Incineroar; Farigiraf; Mega Raichu Y; Mega Camerupt; Rillaboom
+498,Leonard Anthes,Germany,4-4,Mega Charizard Y; Sneasler; Female Indeedee; Mega Alakazam; Kingambit; Alolan Ninetales
+499,Dominik Siegli,Germany,4-4,Rillaboom; Incineroar; Mega Raichu Y; Mega Camerupt; Primarina; Farigiraf
+500,Marijn Evers,Netherlands,4-4,Kommo-o; Mega Glimmora; Mega Floette; Kingambit; Talonflame; Rillaboom
+501,Andrea Sasso,Italy,4-4,Mega Raichu Y; Hisuian Arcanine; Mega Salamence; Milotic; Gholdengo; Rillaboom
+502,Daniel Hoff,Germany,4-4,Mega Raichu Y; Gholdengo; Milotic; Hisuian Arcanine; Rillaboom; Mega Staraptor
+503,Linus Ötting,Germany,4-4,Basculegion; Sneasler; Volcarona; Mega Froslass; Kingambit; Mega Salamence
+504,Carlos Rodríguez,Spain,4-4,Mega Raichu Y; Basculegion; Mega Floette; Volcarona; Rillaboom; Incineroar
+505,Wolfgang Wilflinger,Austria,4-4,Garchomp; Glimmora; Whimsicott; Mega Charizard Y; Indeedee; Mega Floette
+506,Marcus Malmqvist,Sweden,4-4,Mega Raichu Y; Mega Froslass; Volcarona; Basculegion; Rillaboom; Sneasler
+507,Lukas Mittermüller,Germany,4-4,Mega Staraptor; Gholdengo; Milotic; Rillaboom; Mega Tyranitar; Whimsicott
+508,Oscar Bonilla,El Salvador,4-4,Pelipper; Archaludon; Mega Raichu X; Sneasler; Mega Golisopod; Female Basculegion
+509,Johannes Mairiedl,Germany,4-4,Volcarona; Kingambit; Mega Staraptor; Farigiraf; Mega Raichu Y; Sylveon
+510,Quinten Sandberg,Netherlands,4-4,Hydreigon; Whimsicott; Mega Charizard Y; Mega Glimmora; Basculegion; Sirfetch'd
+511,Lucas Rosset,Switzerland,4-4,Pelipper; Female Basculegion; Sneasler; Archaludon; Mega Golisopod; Mega Raichu X
+512,Peter Collin,Germany,4-4,Female Indeedee; Mega Blastoise; Kingambit; Rillaboom; Mega Dragonite; Sneasler
+513,Anke Zhang,Germany,4-4,Whimsicott; Mega Floette; Basculegion; Kingambit; Mega Charizard Y; Garchomp
+514,Dani Pardo,Spain,4-4,Garchomp; Mega Charizard Y; Mega Floette; Whimsicott; Kingambit; Basculegion
+515,Francesco Chirico,Italy,4-4,Rillaboom; Farigiraf; Sylveon; Mega Camerupt; Mega Raichu Y; Incineroar
+516,Fynn-Leonard Knöll,Germany,4-4,Incineroar; Mega Raichu Y; Mega Camerupt; Farigiraf; Rillaboom; Primarina
+517,Konstantin Kurt Häuser,Germany,4-4,Mega Charizard Y; Mega Gardevoir; Venusaur; Female Indeedee; Incineroar; Gliscor
+518,Dawn Devenish-Meares,United Kingdom,4-4,Primarina; Mega Aerodactyl; Incineroar; Rillaboom; Mega Raichu Y; Kommo-o
+519,Magnus Amenda,Germany,4-4,Pelipper; Mega Blastoise; Archaludon; Sneasler; Mega Alakazam; Female Indeedee
+520,Alfredo Onori,Italy,4-4,Politoed; Grimmsnarl; Farigiraf; Archaludon; Mega Charizard Y; Mega Golisopod
+521,Alexander Ciupka,Germany,4-4,Mega Tyranitar; Mega Staraptor; Excadrill; Sinistcha; Gholdengo; Milotic
+522,Jan Philipp Kaufmann,Germany,4-4,Mega Raichu Y; Mega Golisopod; Pelipper; Archaludon; Female Basculegion; Sneasler
+523,Nuno Pires,Germany,4-4,Rillaboom; Mega Raichu Y; Sinistcha; Kommo-o; Incineroar; Mega Delphox
+524,Ruben Torres,Spain,4-4,Hisuian Arcanine; Milotic; Mega Raichu Y; Rillaboom; Gholdengo; Mega Staraptor
+525,Yannick Gietz,Germany,4-4,Mega Raichu Y; Rillaboom; Volcarona; Gholdengo; Incineroar; Mega Garchomp Z
+526,Albert Kinas,Germany,4-4,Venusaur; Mega Charizard Y; Sneasler; Garchomp; Indeedee; Whimsicott
+527,Duy Thang Nguyen,Germany,4-4,Rillaboom; Farigiraf; Pelipper; Mega Raichu Y; Incineroar; Mega Mawile
+528,Leon Salomon,Germany,4-4,Kingambit; Hisuian Arcanine; Sneasler; Mega Froslass; Mega Salamence; Rillaboom
+529,Kira Müller,Germany,4-4,Incineroar; Mega Raichu Y; Farigiraf; Rillaboom; Mega Camerupt; Sylveon
+530,Quentin PAJON,France,4-4,Sneasler; Mamoswine; Kingambit; Mega Salamence; Indeedee; Milotic
+531,Valentin Gödicke,Germany,4-4,Farigiraf; Hisuian Arcanine; Mega Staraptor; Primarina; Mega Raichu Y; Rillaboom
+532,Chuck Yin Sin,Netherlands,4-4,Rillaboom; Sneasler; Incineroar; Mega Gengar; Hippowdon; Kingambit
+533,Guyllian Pakula,France,4-4,Mega Floette; Sneasler; Incineroar; Mega Dragonite; Rillaboom; Basculegion
+534,Luke Ng,Luxembourg,4-4,Mega Gardevoir; Milotic; Female Indeedee; Hisuian Arcanine; Sneasler; Mega Gengar
+535,Ethan Smith,United Kingdom,4-4,Rillaboom; Basculegion; Alolan Ninetales; Kingambit; Mega Charizard Y; Mega Baxcalibur
+536,Iñaki Pol,Spain,4-4,Garchomp; Volcarona; Rillaboom; Incineroar; Mega Raichu Y; Mega Floette
+537,Calvin Atkinson,United Kingdom,4-4,Hisuian Arcanine; Mega Staraptor; Primarina; Gholdengo; Mega Raichu Y; Rillaboom
+538,Jorge Vega,Spain,4-4,Grimmsnarl; Archaludon; Mega Garchomp Z; Venusaur; Mega Charizard Y; Pelipper
+539,Paul Koll,Austria,4-4,Mega Garchomp Z; Torkoal; Farigiraf; Sylveon; Sneasler; Incineroar
+540,Aaron Molyneux,United Kingdom,4-4,Mega Charizard Y; Venusaur; Toxapex; Garchomp; Whimsicott; Incineroar
+541,Tianle Feng,Germany,4-4,Sinistcha; Mega Staraptor; Milotic; Mega Tyranitar; Gholdengo; Excadrill
+542,Glenn Hartlieb,Germany,4-4,Rillaboom; Milotic; Gholdengo; Hisuian Arcanine; Mega Raichu Y; Mega Staraptor
+543,Andrew Engelman,United States,4-4,Basculegion; Mega Garchomp Z; Mega Golisopod; Torkoal; Farigiraf; Kleavor
+544,Cameron Wingrave,United Kingdom,4-4,Mega Froslass; Volcarona; Basculegion; Kingambit; Sneasler; Mega Garchomp Z
+545,Jannes Büchler,Germany,4-4,Mega Golisopod; Sneasler; Mega Raichu X; Pelipper; Female Basculegion; Archaludon
+546,Christopher Hall,United Kingdom,4-4,Basculegion; Sneasler; Mega Salamence; Kingambit; Volcarona; Mega Froslass
+547,Leon Ruge,Germany,4-4,Basculegion; Kingambit; Mega Froslass; Rillaboom; Sneasler; Mega Blaziken
+548,Wen-Zhi Fong,Germany,4-4,Farigiraf; Sneasler; Mega Raichu Y; Whimsicott; Garchomp; Mega Charizard Y
+549,Amelia Ahmed,Germany,4-4,Tsareena; Mega Gardevoir; Female Indeedee; Mega Tyranitar; Drampa; Excadrill
+550,Florian Brusch,Germany,4-4,Milotic; Volcarona; Rillaboom; Mega Froslass; Sylveon; Mega Tyranitar
+551,Kay Elst,Belgium,4-4,Mega Raichu Y; Incineroar; Kommo-o; Kingambit; Sinistcha; Mega Delphox
+552,David R. Pigan-Ewens,Germany,4-4,Kingambit; Rillaboom; Farigiraf; Mega Glimmora; Mega Salamence; Politoed
+553,Jarne Deconninck,Belgium,4-4,Primarina; Hisuian Arcanine; Mega Staraptor; Mega Raichu Y; Rillaboom; Gholdengo
+554,Tobias Eggenberger,Austria,4-4,Sylveon; Mega Camerupt; Incineroar; Farigiraf; Mega Raichu Y; Rillaboom
+555,Adrian Krajinovic,Germany,4-4,Primarina; Ceruledge; Rillaboom; Garchomp; Mega Charizard Y; Mega Scrafty
+556,Rene' Klein,Germany,4-4,Politoed; Sableye; Whimsicott; Mega Staraptor; Overqwil; Mega Golisopod
+557,Kevin Herrmann,Germany,4-4,Sneasler; Mega Charizard Y; Basculegion; Mega Salamence; Whimsicott; Kingambit
+558,Jonas Hüning,Germany,4-4,Milotic; Mega Garchomp Z; Sneasler; Rillaboom; Mega Charizard Y; Incineroar
+559,Tobias Zeuch,Germany,4-4,Milotic; Gholdengo; Excadrill; Sinistcha; Mega Staraptor; Mega Tyranitar
+560,Yoel Sanchez Sancho,Spain,4-4,Mega Floette; Incineroar; Kingambit; Sinistcha; Sneasler; Mega Delphox
+561,Susanne Jumpertz-Thiele,Germany,4-4,Kingambit; Glimmora; Whimsicott; Mega Froslass; Mega Staraptor; Basculegion
+562,Isaac Cook,United Kingdom,4-4,Pelipper; Incineroar; Archaludon; Mega Floette; Basculegion; Sneasler
+563,Alessio Mannucci,Italy,4-4,Volcarona; Kingambit; Mega Salamence; Rillaboom; Mega Glimmora; Garchomp
+564,Sanjit Acharya,United Kingdom,4-4,Rillaboom; Milotic; Mega Raichu Y; Hisuian Arcanine; Gholdengo; Mega Staraptor
+565,Phillip Conrad,Germany,4-4,Sneasler; Kingambit; Sinistcha; Mega Delphox; Incineroar; Mega Blastoise
+566,Ali Noor Sheikh,Germany,4-4,Garchomp; Mega Charizard Y; Whimsicott; Mega Froslass; Sneasler; Kingambit
+567,Jannik Pawasserat,Germany,4-4,Volcarona; Dragapult; Mega Glimmora; Mega Staraptor; Rillaboom; Swampert
+568,Jean Chazelle,France,4-4,Archaludon; Farigiraf; Mega Swampert; Pelipper; Grimmsnarl; Mega Charizard Y
+569,Henri Peters,Germany,4-4,Mega Staraptor; Rillaboom; Milotic; Mega Raichu Y; Gholdengo; Hisuian Arcanine
+570,David Peisch,Germany,4-4,Rillaboom; Excadrill; Gholdengo; Sneasler; Mega Salamence; Mega Tyranitar
+571,Nithusan Gnanasekaram,Germany,4-4,Sneasler; Mega Froslass; Kingambit; Garchomp; Mega Charizard Y; Basculegion
+572,Miguel Özdemir,Germany,4-4,Mega Tyranitar; Excadrill; Gholdengo; Sinistcha; Milotic; Mega Staraptor
+573,Alessandro Gencarelli,Germany,4-4,Volcarona; Sneasler; Mega Tyranitar; Mega Salamence; Excadrill; Indeedee
+574,Stefan Gleibs,Germany,4-4,Mega Staraptor; Hisuian Arcanine; Rillaboom; Mega Raichu Y; Gholdengo; Primarina
+575,Andrea Basile,Italy,4-4,Rillaboom; Mega Raichu Y; Milotic; Incineroar; Mega Baxcalibur; Volcarona
+576,Tim Kohlen,Germany,4-4,Gholdengo; Mega Raichu Y; Mega Staraptor; Hisuian Arcanine; Primarina; Rillaboom
+577,Daniel Konhäuser,Germany,4-4,Sylveon; Mega Staraptor; Mega Raichu X; Basculegion; Farigiraf; Incineroar
+578,Andrea Chiotto,Italy,4-4,Mega Charizard Y; Pelipper; Archaludon; Venusaur; Grimmsnarl; Annihilape
+579,David Radke,Germany,4-4,Rillaboom; Whimsicott; Mega Charizard Y; Mega Dragonite; Farigiraf; Garchomp
+580,Andreas Haumann,Germany,4-4,Espathra; Mega Charizard Y; Archaludon; Grimmsnarl; Pelipper; Mega Raichu X
+581,Mier Barsanjy,Germany,4-4,Rillaboom; Kingambit; Mega Salamence; Toxapex; Mega Raichu Y; Altaria
+582,Lucas Miel,France,4-4,Mega Golisopod; Archaludon; Pelipper; Female Basculegion; Mega Raichu X; Sneasler
+583,Maurice Dücker,Germany,4-4,Garchomp; Whimsicott; Sneasler; Kingambit; Basculegion; Mega Charizard Y
+584,Daniel Hecht,Germany,4-4,Sneasler; Mega Floette; Basculegion; Mega Salamence; Incineroar; Rillaboom
+585,Benjamin Bauer,Austria,4-4,Mega Salamence; Volcarona; Rillaboom; Basculegion; Mega Floette; Sneasler
+586,Marc Reinmayr,Austria,4-4,Basculegion; Volcarona; Sneasler; Mega Salamence; Rillaboom; Mega Floette
+587,Loek van Schip,Netherlands,4-4,Incineroar; Sneasler; Kingambit; Hippowdon; Rillaboom; Mega Gengar
+588,Evan Venhorst,Netherlands,4-4,Rillaboom; Mega Raichu Y; Mega Garchomp Z; Volcarona; Basculegion
+589,Gabriel Buchta,Germany,4-4,Farigiraf; Mega Raichu X; Mega Staraptor; Kingambit; Sylveon; Hisuian Arcanine
+590,Sarah Hetzel,Germany,4-4,Whimsicott; Mega Gardevoir; Mega Charizard Y; Sneasler; Basculegion; Garchomp
+591,Daniel Schild,Austria,3-4,Mega Charizard Y; Whimsicott; Kingambit; Mega Salamence; Basculegion; Sneasler
+592,Falko Boere,Netherlands,3-4,Basculegion; Volcarona; Mega Raichu Y; Rillaboom; Mega Floette; Incineroar
+593,Kunal Kanodia,United States,3-3,Basculegion; Whimsicott; Mega Floette; Garchomp; Kingambit; Mega Charizard Y
+594,Rubén Pardiño Iglesias,Spain,3-5,Basculegion; Mega Froslass; Kingambit; Mega Dragonite; Sneasler; Female Indeedee
+595,Tobias Brunke,Switzerland,3-5,Basculegion; Whimsicott; Garchomp; Mega Charizard Y; Kingambit; Mega Floette
+596,Kevin Schneider,Germany,3-5,Basculegion; Whimsicott; Mega Charizard Y; Sneasler; Mega Salamence; Kingambit
+597,Roberto Retico,Italy,3-5,Grimmsnarl; Archaludon; Pelipper; Mega Charizard Y; Farigiraf; Mega Swampert
+598,David Richard,Luxembourg,3-5,Excadrill; Mega Tyranitar; Sneasler; Female Indeedee; Armarouge; Mega Staraptor
+599,Daniel Halm,Germany,3-4,Primarina; Rillaboom; Mega Salamence; Incineroar; Mega Lucario Z; Farigiraf
+600,Maximilian Lalk,Germany,3-5,Mega Charizard Y; Whimsicott; Mega Froslass; Sneasler; Kingambit; Garchomp
+601,Soren Gibernon,France,3-5,Mega Dragonite; Mega Froslass; Rillaboom; Kingambit; Sneasler; Basculegion
+602,Mark Proupes,Germany,3-5,Mega Gardevoir; Hisuian Goodra; Female Indeedee; Tsareena; Torkoal; Mega Blaziken
+603,Max Doebeli,Belgium,3-5,Sylveon; Mega Raichu Y; Incineroar; Mega Camerupt; Rillaboom; Farigiraf
+604,Marc-Antoine Boitel,France,3-3,Rillaboom; Incineroar; Basculegion; Mega Salamence; Sneasler; Mega Floette
+605,Lukas Köntgen,Germany,3-5,Mega Staraptor; Rillaboom; Gholdengo; Primarina; Mega Raichu Y; Incineroar
+606,Markus Geiger,Germany,3-5,Hisuian Arcanine; Mega Salamence; Rillaboom; Milotic; Gholdengo; Mega Raichu Y
+607,Sam Plassgård,Norway,3-5,Mega Swampert; Archaludon; Meowscarada; Mega Glimmora; Farigiraf; Pelipper
+608,Dennis Walter,Germany,3-4,Torkoal; Mega Delphox; Venusaur; Mega Garchomp Z; Kingambit; Farigiraf
+609,Jonathan Fues,Germany,3-5,Incineroar; Mega Floette; Sneasler; Sinistcha; Kingambit; Mega Delphox
+610,Jack Webb,United Kingdom,3-5,Female Indeedee; Whimsicott; Mega Gardevoir; Basculegion; Gliscor; Mega Pyroar
+611,James Thomas,United Kingdom,3-5,Grimmsnarl; Archaludon; Runerigus; Politoed; Mega Charizard Y; Mega Venusaur
+612,Mauro Salvatore Inguglia,Italy,3-5,Gholdengo; Female Indeedee; Mega Tyranitar; Milotic; Mega Staraptor; Excadrill
+613,Anthony Liuzzo,France,3-4,Kingambit; Vivillon; Mega Gengar; Incineroar; Rillaboom; Kommo-o
+614,Lucian Sypen,Netherlands,3-3,Basculegion; Sneasler; Mega Froslass; Mega Salamence; Kingambit; Volcarona
+615,Thomas Parzuchowski,Germany,3-5,Whimsicott; Kingambit; Mega Charizard Y; Mega Floette; Garchomp; Sneasler
+616,Daniel Spadavecchia,Italy,3-5,Basculegion; Incineroar; Mega Dragonite; Kingambit; Mega Delphox; Sneasler
+617,Cinar-Can Erlei,Germany,3-5,Mega Golisopod; Rillaboom; Farigiraf; Archaludon; Pelipper; Mega Floette
+618,Nika Wels,Netherlands,3-5,Archaludon; Incineroar; Mega Gengar; Politoed; Mega Swampert; Rillaboom
+619,Marvin Lietmann,Germany,3-5,Sylveon; Kingambit; Farigiraf; Mega Staraptor; Hisuian Arcanine; Mega Raichu X
+620,Jens Bücker,Germany,3-5,Armarouge; Mega Lucario Z; Sneasler; Mega Gardevoir; Annihilape; Female Indeedee
+621,René Busam,Germany,3-4,Mega Staraptor; Gholdengo; Espathra; Rillaboom; Grimmsnarl; Mega Ampharos
+622,Khalil Hoggui,France,3-3,Rillaboom; Mega Swampert; Politoed; Archaludon; Mega Gengar; Incineroar
+623,Alexander Ubaghs,Germany,3-3,Mega Froslass; Volcarona; Basculegion; Lycanroc Dusk; Sneasler; Kingambit
+624,Evie Goltz,Germany,3-5,Primarina; Garchomp; Whimsicott; Kingambit; Mega Delphox; Mega Staraptor
+625,Benjamin Haeseler,Germany,3-4,Archaludon; Mega Swampert; Mega Gengar; Rillaboom; Incineroar; Politoed
+626,Lorenzo Stracagnolo,Italy,3-5,Rillaboom; Basculegion; Sneasler; Mega Floette; Incineroar; Mega Salamence
+627,Franz Luca Wiese,Germany,3-5,Grimmsnarl; Pelipper; Archaludon; Basculegion; Mega Manectric; Mega Golisopod
+628,Kilian Domnick,Germany,3-5,Mega Salamence; Mega Froslass; Hisuian Arcanine; Rillaboom; Sneasler; Garchomp
+629,Benjamin Ziegler,Germany,3-5,Pelipper; Mega Garchomp Z; Grimmsnarl; Venusaur; Mega Charizard Y; Archaludon
+630,Filippo Badioli,Italy,3-5,Milotic; Gholdengo; Hisuian Arcanine; Mega Staraptor; Mega Raichu Y; Rillaboom
+631,Florian Dürr,Switzerland,3-5,Kingambit; Mega Charizard Y; Sylveon; Farigiraf; Garchomp; Mega Aerodactyl
+632,Felipe Noel Ziegler,Germany,3-5,Mega Salamence; Volcarona; Basculegion; Sneasler; Mega Froslass; Kingambit
+633,Ester Imperiale,Italy,3-5,Mega Staraptor; Mega Tyranitar; Gholdengo; Excadrill; Sinistcha; Milotic
+634,Marco Müller,Germany,3-5,Mega Floette; Mega Raichu Y; Rillaboom; Incineroar; Basculegion; Volcarona
+635,Andre Kautz,Germany,3-5,Gholdengo; Excadrill; Mega Salamence; Mega Tyranitar; Milotic; Rillaboom
+636,Dennis Bouma,Netherlands,3-5,Basculegion; Krookodile; Rillaboom; Mega Floette; Sneasler; Mega Salamence
+637,Philipp Mayr,Germany,3-4,Whimsicott; Kingambit; Basculegion; Mega Charizard Y; Mega Salamence; Sneasler
+638,Julien Kreile,Germany,3-5,Excadrill; Sinistcha; Gholdengo; Mega Staraptor; Mega Tyranitar; Milotic
+639,Jonah Kassen,Germany,3-5,Mega Staraptor; Glimmora; Politoed; Mega Golisopod; Whimsicott; Archaludon
+640,Manuel Hann,Germany,3-4,Mega Golisopod; Armarouge; Mega Camerupt; Female Indeedee; Kingambit; Hatterene
+641,Sylvia Fuentelsaz,Spain,3-4,Hisuian Arcanine; Rillaboom; Mega Salamence; Kingambit; Sneasler; Mega Froslass
+642,Juri Michael Schwarzer,Germany,3-5,Sylveon; Sinistcha; Incineroar; Mega Garchomp Z; Farigiraf; Corviknight
+643,Romain REMY,France,3-3,Incineroar; Sneasler; Mega Salamence; Rillaboom; Mega Floette; Basculegion
+644,Michiel Johannes de Groot,Netherlands,3-5,Sneasler; Milotic; Excadrill; Mega Tyranitar; Mega Salamence; Sinistcha
+645,Nils Junge,Germany,3-5,Basculegion; Mega Salamence; Sneasler; Mega Floette; Rillaboom; Incineroar
+646,Sven Kracht,Germany,3-5,Mega Dragonite; Gholdengo; Mega Floette; Rillaboom; Espathra; Incineroar
+647,Steven Geis,Germany,3-5,Hisuian Arcanine; Mega Raichu Y; Sneasler; Kingambit; Rillaboom; Mega Froslass
+648,Oliver Bisztyga,Austria,3-5,Archaludon; Mega Golisopod; Pelipper; Female Basculegion; Sneasler; Mega Raichu X
+649,Lukas Bandow,Germany,3-5,Milotic; Mega Tyranitar; Sinistcha; Mega Salamence; Excadrill; Gholdengo
+650,Maximilian Senft,Germany,3-5,Incineroar; Sneasler; Rillaboom; Basculegion; Mega Floette; Mega Salamence
+651,André da Glória Santiago,Switzerland,3-5,Primarina; Mega Camerupt; Farigiraf; Rillaboom; Incineroar; Mega Raichu Y
+652,Finn Reder,Germany,3-5,Rampardos; Farigiraf; Basculegion; Sylveon; Mega Abomasnow; Incineroar
+653,Phillippe Vetter,Germany,3-5,Kingambit; Torkoal; Volcarona; Rillaboom; Farigiraf; Mega Garchomp Z
+654,Niklas Neugum,Germany,3-5,Mega Charizard Y; Glimmora; Mega Floette; Indeedee; Whimsicott; Garchomp
+655,Pedro Fazan Dinhani,Germany,3-5,Sneasler; Mega Charizard Y; Whimsicott; Gholdengo; Mega Salamence; Garchomp
+656,Emanuele Briganti,Italy,3-5,Incineroar; Scrafty; Snorlax; Rillaboom; Annihilape; Mega Gengar
+657,Ousmane Bah,France,3-5,Incineroar; Rillaboom; Kingambit; Mega Gengar; Hippowdon; Sneasler
+658,Fabian Kristament,Austria,3-5,Glimmora; Rillaboom; Mega Blaziken; Basculegion; Kingambit; Mega Altaria
+659,Kevin Fantesini,France,3-5,Dragapult; Female Indeedee; Hisuian Arcanine; Altaria; Mega Metagross; Milotic
+660,Christopher Keating,Germany,3-5,Mega Blaziken; Rillaboom; Mega Froslass; Primarina; Farigiraf; Kingambit
+661,Felix Kraus,Germany,3-5,Primarina; Mega Absol Z; Tsareena; Mega Glimmora; Talonflame; Kommo-o
+662,Max Purdon,United Kingdom,3-5,Mega Raichu Y; Primarina; Incineroar; Farigiraf; Mega Camerupt; Rillaboom
+663,Benjamin Thanner,Germany,3-5,Sneasler; Basculegion; Mega Blaziken; Mega Froslass; Rillaboom; Kingambit
+664,Alexander Konior,Germany,3-5,Mega Staraptor; Gholdengo; Mega Tyranitar; Sinistcha; Excadrill; Milotic
+665,Marc Hooijenga,Netherlands,3-5,Mega Golisopod; Pelipper; Sneasler; Female Basculegion; Mega Raichu X; Archaludon
+666,Philipp Riedele,Germany,3-5,Whimsicott; Sneasler; Kingambit; Basculegion; Mega Salamence; Mega Charizard Y
+667,Celine Wildenburg,Netherlands,3-5,Torkoal; Sneasler; Mega Garchomp Z; Sylveon; Incineroar; Rillaboom
+668,Tobias Kleiner,Germany,3-5,Whimsicott; Kingambit; Mega Salamence; Mega Charizard Y; Basculegion; Sneasler
+669,Dominik Franke,Germany,3-5,Mega Baxcalibur; Female Indeedee; Mega Lucario Z; Pincurchin; Pelipper; Archaludon
+670,Simon Bernard,Austria,3-5,Rillaboom; Mega Garchomp Z; Volcarona; Incineroar; Mega Raichu Y; Basculegion
+671,Tim Votteler,Germany,3-5,Sneasler; Mega Floette; Kingambit; Incineroar; Mega Delphox; Sinistcha
+672,Tomás Márquez García,Spain,3-5,Sinistcha; Excadrill; Gholdengo; Mega Tyranitar; Milotic; Mega Staraptor
+673,Omar Ziyani,France,3-5,Milotic; Gholdengo; Excadrill; Mega Tyranitar; Mega Staraptor; Sinistcha
+674,Angelo Piscitelli,Italy,3-4,Kingambit; Mega Gengar; Rillaboom; Mega Lopunny; Hippowdon; Incineroar
+675,Luca Tamino Buchwald,Germany,3-5,Mega Dragonite; Primarina; Female Indeedee; Mega Delphox; Incineroar; Sneasler
+676,Kevin Dietrich,Germany,3-5,Mega Lucario Z; Basculegion; Corviknight; Alakazam; Mega Falinks; Female Indeedee
+677,Faris Islam,Germany,3-5,Primarina; Incineroar; Mega Dragonite; Mega Raichu Y; Gholdengo; Rillaboom
+678,Antonio Rojas Rodríguez,Spain,3-5,Mega Staraptor; Gholdengo; Mega Tyranitar; Milotic; Sinistcha; Excadrill
+679,Benjamin Ghodsi Moghaddam,Germany,3-5,Mega Floette; Sneasler; Vivillon; Garchomp; Female Indeedee; Mega Dragonite
+680,Deduo Qiang,Germany,3-5,Farigiraf; Torkoal; Mega Mawile; Mega Blastoise; Rillaboom; Vivillon
+681,Jakub Kapała,Poland,3-5,Mega Charizard Y; Archaludon; Grimmsnarl; Mega Garchomp Z; Venusaur; Pelipper
+682,Lukas Schändel,Germany,3-5,Incineroar; Sneasler; Mega Salamence; Basculegion; Mega Floette; Rillaboom
+683,Jordi Hidalgo I Férnandez,Spain,3-5,Kingambit; Mega Floette; Garchomp; Mega Charizard Y; Basculegion; Whimsicott
+684,Anton Mertens,Germany,3-5,Mega Salamence; Sneasler; Hisuian Arcanine; Mega Froslass; Basculegion; Kingambit
+685,Luca Rota,Germany,3-5,Milotic; Mega Tyranitar; Heat Rotom; Rillaboom; Mega Lucario Z; Kingambit
+686,Florian Klaus,Germany,3-5,Grimmsnarl; Pelipper; Mega Charizard Y; Garchomp; Victreebel; Archaludon
+687,Nik Marolt,Slovenia,3-4,Mega Blaziken; Milotic; Mega Raichu Y; Incineroar; Rillaboom; Gholdengo
+688,Francesco Romano,Italy,3-5,Sinistcha; Sneasler; Mega Blastoise; Mega Delphox; Incineroar; Kingambit
+689,Dominik Maurer,Germany,3-5,Incineroar; Mega Gengar; Vivillon; Kommo-o; Rillaboom; Mega Delphox
+690,Andres Escobosa,Netherlands,3-4,Gholdengo; Mega Floette; Mega Garchomp Z; Incineroar; Volcarona; Rillaboom
+691,Edmund Kuras,United Kingdom,3-3,Rillaboom; Mega Floette; Volcarona; Basculegion; Mega Raichu Y; Incineroar
+692,Paul Wickenheiser-Li,Germany,3-5,Mega Golisopod; Mega Raichu X; Archaludon; Pelipper; Sneasler; Incineroar
+693,Niklas Degner,Germany,3-5,Sinistcha; Sneasler; Milotic; Excadrill; Mega Salamence; Mega Tyranitar
+694,Francesco Alaimo,Italy,3-5,Kingambit; Volcarona; Sneasler; Mega Salamence; Rillaboom; Mega Froslass
+695,Roman Mähler,Germany,3-5,Basculegion; Incineroar; Whimsicott; Farigiraf; Mega Charizard Y; Mega Mawile
+696,Tim Maruschewski,Germany,3-5,Politoed; Mega Charizard Y; Female Indeedee; Mega Golisopod; Archaludon; Whimsicott
+697,Chahine Dagher,Lebanon,3-5,Mega Staraptor; Milotic; Gholdengo; Hisuian Arcanine; Mega Raichu Y; Rillaboom
+698,Gabriel Roller,Germany,3-5,Mega Raichu Y; Rillaboom; Farigiraf; Sylveon; Incineroar; Mega Camerupt
+699,Aziz Önal,Germany,3-5,Mega Charizard Y; Annihilape; Archaludon; Mega Golisopod; Farigiraf; Pelipper
+700,Leon Kauczor,Germany,3-5,Whimsicott; Mega Floette; Mega Charizard Y; Garchomp; Indeedee; Glimmora
+701,Julien Ens,Germany,3-5,Sneasler; Farigiraf; Mega Garchomp Z; Torkoal; Kingambit; Mega Delphox
+702,Miguel Alejandro Muñoz Gil,Spain,3-5,Pelipper; Mega Scovillain; Grimmsnarl; Mega Swampert; Archaludon; Basculegion
+703,Marc Wetter,Germany,3-5,Mega Sceptile; Kingambit; Aerodactyl; Mega Gardevoir; Female Indeedee; Heat Rotom
+704,Michael Bogner,Austria,3-5,Mega Froslass; Sinistcha; Mega Dragonite; Kingambit; Primarina; Sneasler
+705,Niklas Klöckner,Germany,3-5,Mega Tyranitar; Corviknight; Kommo-o; Milotic; Female Indeedee; Excadrill
+706,Yannick Holm,Germany,3-5,Pincurchin; Female Indeedee; Pelipper; Archaludon; Mega Lucario Z; Mega Baxcalibur
+707,Hannes Randow,Germany,3-5,Dragapult; Rillaboom; Mega Baxcalibur; Milotic; Arcanine; Sneasler
+708,Vincent Unger,Germany,3-4,Mega Golisopod; Sneasler; Mega Garchomp Z; Politoed; Farigiraf; Archaludon
+709,Dominik Vogel,Germany,3-5,Incineroar; Rillaboom; Mega Garchomp Z; Volcarona; Gholdengo; Mega Raichu Y
+710,Diego Torres,Brazil,3-5,Mega Staraptor; Hisuian Arcanine; Mega Raichu Y; Milotic; Rillaboom; Gholdengo
+711,Merle van Doren,Netherlands,3-5,Glimmora; Mega Froslass; Armarouge; Whimsicott; Mega Staraptor; Kingambit
+712,Damir Kodzoman,Germany,3-5,Gholdengo; Excadrill; Milotic; Mega Staraptor; Mega Tyranitar; Sinistcha
+713,Aleksander Kuźma,Poland,3-5,Gholdengo; Rillaboom; Hisuian Arcanine; Mega Raichu Y; Milotic; Mega Staraptor
+714,Jakob Bergmaier,Germany,3-5,Rillaboom; Incineroar; Mega Garchomp Z; Mega Froslass; Sneasler; Gholdengo
+715,Martina Hopf-Kirr,Germany,3-5,Garchomp; Mega Salamence; Rillaboom; Ceruledge; Mega Raichu Y; Sylveon
+716,Angelo Gatta,Germany,3-5,Kingambit; Mega Froslass; Dragonite; Mega Glimmora; Rillaboom; Incineroar
+717,Adrian van Dijk,Germany,3-5,Rillaboom; Mega Gengar; Hippowdon; Incineroar; Milotic; Excadrill
+718,Simon Haas,Germany,3-5,Rillaboom; Mega Raichu Y; Incineroar; Farigiraf; Sylveon; Mega Camerupt
+719,Maximilian May,Germany,3-5,Mega Gengar; Sneasler; Incineroar; Rillaboom; Hippowdon; Kingambit
+720,Jolyne Alessandra Wojach,Germany,3-4,Kingambit; Sneasler; Volcarona; Mega Froslass; Basculegion; Mega Salamence
+721,Marcel Fehn,Germany,3-5,Mega Charizard Y; Whimsicott; Kingambit; Mega Floette; Sneasler; Basculegion
+722,Yasin Sari,Germany,3-5,Clawitzer; Mega Golisopod; Mimikyu; Mega Raichu X; Archaludon; Pelipper
+723,Jens Horn,Germany,3-5,Mega Salamence; Basculegion; Rillaboom; Sneasler; Mega Floette; Incineroar
+724,Finn-Sébastien Rebmann,Germany,3-5,Archaludon; Mega Swampert; Pelipper; Mega Dragonite; Rillaboom; Grimmsnarl
+725,Simon Gosset,France,3-5,Mega Charizard Y; Indeedee; Kommo-o; Kingambit; Mega Meowstic; Sneasler
+726,Jessé Ogidi,Germany,3-5,Sneasler; Gholdengo; Mega Dragonite; Incineroar; Rillaboom; Mega Floette
+727,Tom Sommer,Germany,3-5,Pelipper; Mega Golisopod; Venusaur; Archaludon; Mega Charizard Y; Blastoise
+728,Tran Khiet Van Ho Ho,Austria,3-5,Mega Froslass; Mega Salamence; Kingambit; Rillaboom; Sneasler; Hisuian Arcanine
+729,Alessandro Montanin,Italy,3-5,Mega Raichu X; Mega Golisopod; Pelipper; Sneasler; Female Basculegion; Archaludon
+730,Arda Yigit,Germany,3-5,Mega Baxcalibur; Grimmsnarl; Incineroar; Gholdengo; Mega Raichu Y; Garchomp
+731,Annalena Krebs,Germany,3-5,Rillaboom; Aerodactyl; Incineroar; Primarina; Mega Raichu Y; Mega Lucario Z
+732,Felix Friese,Germany,3-5,Rillaboom; Archaludon; Mega Golisopod; Basculegion; Pelipper; Mega Garchomp Z
+733,Nick Neumann,Germany,3-5,Primarina; Rillaboom; Mega Raichu Y; Incineroar; Farigiraf; Mega Camerupt
+734,Raphael Stallhofer,Germany,3-5,Kingambit; Rillaboom; Hisuian Arcanine; Mega Froslass; Mega Salamence; Sneasler
+735,Javier Garrido,Spain,3-5,Gholdengo; Mega Raichu Y; Mega Staraptor; Primarina; Rillaboom; Hisuian Arcanine
+736,Patrick Guckes,Germany,3-5,Hisuian Arcanine; Mega Golisopod; Basculegion; Sylveon; Mega Scrafty; Farigiraf
+737,Florian Prinz,Germany,3-5,Archaludon; Farigiraf; Incineroar; Pelipper; Mega Raichu Y; Mega Golisopod
+738,Joel Ferreira Pereira,Germany,3-5,Incineroar; Basculegion; Rillaboom; Mega Salamence; Sneasler; Mega Floette
+739,Markus Karpisch,Germany,3-5,Gholdengo; Mega Staraptor; Primarina; Rillaboom; Hisuian Arcanine; Mega Raichu Y
+740,Karim Awad,United Kingdom,3-5,Mega Charizard Y; Archaludon; Mega Swampert; Pelipper; Venusaur; Grimmsnarl
+741,Eduard Schatz,Germany,3-5,Gholdengo; Mega Raichu Y; Primarina; Mega Salamence; Rillaboom; Hisuian Arcanine
+742,Adrian Illert,Germany,3-5,Mr. Mime; Toxtricity; Clawitzer; Kleavor; Mega Blaziken; Salamence
+743,Martin Koh,Singapore,3-5,Mega Salamence; Basculegion; Sneasler; Farigiraf; Mega Charizard Y; Mudsdale
+744,Rafael JJ Morel,Italy,3-5,Primarina; Rillaboom; Mega Raichu Y; Farigiraf; Incineroar; Mega Camerupt
+745,Dennis Ferber,Germany,3-5,Mega Blastoise; Mega Alakazam; Pelipper; Female Indeedee; Archaludon; Sneasler
+746,Sebastian Vögele,Switzerland,3-5,Incineroar; Rillaboom; Mega Mawile; Primarina; Mega Salamence; Farigiraf
+747,Evan Wu,Germany,3-5,Archaludon; Pelipper; Grimmsnarl; Mega Golisopod; Maushold; Mega Swampert
+748,Nick Balzer,Germany,3-5,Sneasler; Incineroar; Sinistcha; Mega Floette; Mega Delphox; Kingambit
+749,Björn Vehlow,Germany,3-5,Grimmsnarl; Sneasler; Pelipper; Mega Raichu X; Archaludon; Mega Garchomp Z
+750,Lorenzo Russo,Italy,3-5,Mega Staraptor; Hisuian Arcanine; Rillaboom; Mega Raichu Y; Gholdengo; Milotic
+751,Kevin Primus,Austria,3-5,Milotic; Mega Tyranitar; Excadrill; Sinistcha; Gholdengo; Mega Staraptor
+752,Chris Leymann,Germany,3-5,Venusaur; Milotic; Aerodactyl; Mega Charizard Y; Kingambit; Garchomp
+753,Even Evenstad Bakkejord,Norway,3-5,Mega Pyroar; Rhyperior; Wyrdeer; Kommo-o; Tsareena; Milotic
+754,Allan Ouriaghli,France,3-5,Mega Charizard Y; Mega Metagross; Incineroar; Garchomp; Whimsicott; Female Indeedee
+755,Christoph Lendl,Austria,3-5,Basculegion; Incineroar; Sneasler; Rillaboom; Mega Salamence; Mega Floette
+756,Lukas Goldner,Germany,3-5,Mega Camerupt; Mega Gardevoir; Sneasler; Female Indeedee; Basculegion; Rillaboom
+757,Marvin Hoffmann,Germany,3-5,Primarina; Mega Chesnaught; Mega Golurk; Kingambit; Female Indeedee; Armarouge
+758,Kyler Williams,United Kingdom,3-5,Kingambit; Garchomp; Sneasler; Basculegion; Whimsicott; Mega Charizard Y
+759,Sven Klöckner,Germany,3-5,Indeedee; Sneasler; Basculegion; Pelipper; Archaludon; Mega Metagross
+760,Eric Petry,Germany,3-5,Rillaboom; Mega Salamence; Milotic; Sneasler; Mega Absol Z; Volcarona
+761,Marcel Kampe,Germany,3-5,Sneasler; Sinistcha; Milotic; Mega Tyranitar; Mega Staraptor; Excadrill
+762,Diago Frías,Germany,3-5,Mega Staraptor; Rillaboom; Primarina; Gholdengo; Hisuian Arcanine; Mega Raichu Y
+763,Azouz Zahmoul,Germany,3-5,Mega Salamence; Basculegion; Mega Floette; Sneasler; Incineroar; Rillaboom
+764,Tobias Janczak,Germany,3-5,Mega Salamence; Mega Glimmora; Volcarona; Kingambit; Garchomp; Rillaboom
+765,Marcel Thoma,Austria,3-5,Mega Tyranitar; Mega Salamence; Sneasler; Sinistcha; Excadrill; Milotic
+766,Nathanaël Famin,Germany,3-5,Mega Floette; Sableye; Maushold; Pelipper; Kingambit; Archaludon
+767,Samuel Boachie,Germany,3-5,Garchomp; Volcarona; Mega Salamence; Mega Glimmora; Rillaboom; Kingambit
+768,Ghislain Lartigue,France,3-5,Farigiraf; Mega Floette; Torkoal; Pawmot; Mega Salamence; Rillaboom
+769,Hannes Wizemann,Germany,3-5,Volcarona; Sneasler; Gholdengo; Milotic; Mega Absol Z; Mega Dragonite
+770,Michel Kaiser,Germany,3-5,Kingambit; Basculegion; Mega Charizard Y; Sneasler; Whimsicott; Mega Salamence
+771,Filip Popovic,Austria,3-5,Kommo-o; Basculegion; Mega Gardevoir; Female Indeedee; Mega Pyroar; Whimsicott
+772,Mandy Burzlaff,Germany,3-5,Rillaboom; Mega Raichu Y; Primarina; Hisuian Arcanine; Gholdengo; Mega Staraptor
+773,Jeroen Zwaan,Netherlands,3-5,Mega Lopunny; Dragonite; Sneasler; Female Indeedee; Mega Gardevoir; Ceruledge
+774,Tim Van Belleghem,Belgium,3-5,Sableye; Basculegion; Archaludon; Mega Swampert; Sinistcha; Pelipper
+775,Mattia Repetto,Italy,3-5,Farigiraf; Garchomp; Mega Aerodactyl; Kingambit; Sylveon; Mega Charizard Y
+776,Max-Joseph Zotter,Switzerland,3-4,Mamoswine; Gholdengo; Mega Charizard Y; Incineroar; Mega Staraptor; Whimsicott
+777,Helmut Schneider,Germany,3-5,Whimsicott; Mega Salamence; Kingambit; Mega Charizard Y; Basculegion; Sneasler
+778,Richard Kirste,Germany,3-5,Mega Salamence; Incineroar; Sneasler; Rillaboom; Mega Floette; Basculegion
+779,Nils Woyda,Germany,3-5,Excadrill; Incineroar; Sneasler; Mega Tyranitar; Mega Starmie; Female Indeedee
+780,Marc Widmayer,Germany,3-5,Mega Golisopod; Archaludon; Rillaboom; Grimmsnarl; Pelipper; Farigiraf
+781,Carla Bendix,Germany,2-2,Whimsicott; Mega Staraptor; Indeedee; Mega Charizard Y; Glimmora; Garchomp
+782,Christopher Dilley,Germany,2-3,Mega Staraptor; Hisuian Arcanine; Primarina; Gholdengo; Mega Raichu Y; Rillaboom
+783,Kareem Freij,Netherlands,2-3,Garchomp; Houndstone; Milotic; Mega Venusaur; Tyranitar; Mega Charizard Y
+784,Tobias Rückert,Germany,2-4,Incineroar; Sneasler; Kingambit; Mega Delphox; Sinistcha; Mega Floette
+785,Iván Amate,Spain,2-4,Incineroar; Mega Charizard Y; Sylveon; Garchomp; Lycanroc Dusk; Aegislash
+786,Maximilian Alexander Loibl,Germany,2-4,Mega Charizard Y; Mega Golisopod; Farigiraf; Politoed; Venusaur; Archaludon
+787,David Grigoleit,Germany,2-5,Whimsicott; Mega Garchomp Z; Tyranitar; Ditto; Annihilape; Mega Charizard Y
+788,Matthias Brandhofer,Austria,2-6,Gholdengo; Sinistcha; Mega Swampert; Archaludon; Pelipper; Mega Staraptor
+789,Tobias Boehler,Germany,2-6,Primarina; Garchomp; Mega Scrafty; Ceruledge; Mega Charizard Y; Rillaboom
+790,Federico Bonanno,Italy,2-5,Mega Delphox; Female Indeedee; Torkoal; Mega Venusaur; Gallade; Dragapult
+791,Selahattin Sturm,Germany,2-3,Kingambit; Garchomp; Sylveon; Mega Aerodactyl; Farigiraf; Mega Charizard Y
+792,Adrian Lange,Germany,2-3,Mega Raichu Y; Rillaboom; Primarina; Mega Camerupt; Incineroar; Farigiraf
+793,Thiago Castello Fonseca,Brazil,2-4,Glimmora; Mega Staraptor; Indeedee; Mega Charizard Y; Garchomp; Whimsicott
+794,Philipp Kamerichs,Germany,2-4,Indeedee; Excadrill; Mega Salamence; Milotic; Sneasler; Mega Tyranitar
+795,Daniel Schiszler,Germany,2-4,Mega Charizard Y; Pelipper; Archaludon; Grimmsnarl; Mega Swampert; Venusaur
+796,Javier Rojas,Spain,2-5,Sylveon; Incineroar; Mega Tyranitar; Mega Scovillain; Garchomp; Excadrill
+797,Lennart Christe,Germany,2-3,Rillaboom; Sylveon; Farigiraf; Incineroar; Mega Raichu Y; Mega Camerupt
+798,José Luis García Sánchez,Spain,2-4,Sneasler; Milotic; Excadrill; Sinistcha; Mega Tyranitar; Mega Salamence
+799,Alexander Moor,Germany,2-5,Mega Raichu Y; Mega Floette; Rillaboom; Incineroar; Volcarona; Basculegion
+800,Luca Marco Hudert,Germany,2-3,Sylveon; Farigiraf; Mega Raichu Y; Mega Camerupt; Incineroar; Rillaboom
+801,Tony Viales,France,2-6,Sneasler; Mega Dragonite; Incineroar; Kingambit; Mega Froslass; Basculegion
+802,Nicola Romani,Italy,2-6,Mega Garchomp Z; Incineroar; Kingambit; Mega Floette; Sneasler; Rillaboom
+803,Finn Leo,Germany,2-6,Hisuian Zoroark; Mega Sceptile; Excadrill; Jolteon; Incineroar; Mega Tyranitar
+804,Bono Burggraaf,Netherlands,2-6,Rillaboom; Mega Salamence; Excadrill; Mega Tyranitar; Garchomp; Sneasler
+805,Marcel Weber,Germany,2-2,Mega Tyranitar; Excadrill; Gholdengo; Sinistcha; Milotic; Mega Staraptor
+806,Arthur Sticha,Germany,2-6,Sylveon; Mega Dragonite; Mega Raichu Y; Kingambit; Garchomp; Basculegion
+807,Kurt Wonka,Austria,2-4,Rillaboom; Hisuian Arcanine; Gholdengo; Mega Staraptor; Mega Raichu Y; Milotic
+808,Frankie Holland,United States,2-6,Venusaur; Toxapex; Sylveon; Mega Charizard Y; Garchomp; Incineroar
+809,Luca Bürky,Germany,2-6,Ceruledge; Milotic; Mega Staraptor; Rillaboom; Mega Raichu Y; Gholdengo
+810,Nelson Fonkoua,France,2-3,Basculegion; Mega Charizard Y; Kingambit; Garchomp; Mega Floette; Whimsicott
+811,Germán Francisco Tenza Rubio,Spain,2-3,Incineroar; Farigiraf; Mega Floette; Mega Camerupt; Rillaboom; Kommo-o
+812,Tim Voss,Germany,2-6,Farigiraf; Mega Camerupt; Rillaboom; Incineroar; Mega Raichu Y; Sylveon
+813,Vincenz Hierl,Austria,2-6,Rillaboom; Mega Gengar; Kingambit; Incineroar; Sneasler; Mega Floette
+814,Sascha Miller,Germany,2-4,Mega Garchomp Z; Excadrill; Indeedee; Mega Tyranitar; Armarouge; Corviknight
+815,Antonin Bruant,France,2-5,Volcarona; Kingambit; Sneasler; Basculegion; Mega Salamence; Mega Froslass
+816,Leon Dödtmann,Germany,2-5,Mega Salamence; Incineroar; Basculegion; Rillaboom; Mega Raichu Y; Farigiraf
+817,Florian Winter,Austria,2-6,Rillaboom; Incineroar; Mega Raichu Y; Mega Floette; Basculegion; Volcarona
+818,Kris Gillies,United Kingdom,2-6,Garchomp; Venusaur; Whimsicott; Incineroar; Mega Charizard Y; Sylveon
+819,Hendrik Gall,Germany,2-6,Basculegion; Sneasler; Mega Floette; Mega Dragonite; Rillaboom; Kingambit
+820,Benjamin Fraissl,Austria,2-6,Mega Meganium; Sableye; Farigiraf; Torkoal; Mega Blastoise; Heliolisk
+821,Ismael Alba Areces,Spain,2-6,Mega Dragonite; Sneasler; Kingambit; Mega Froslass; Female Indeedee; Basculegion
+822,Timo Florian,Germany,2-6,Mega Garchomp Z; Ceruledge; Mega Raichu Y; Primarina; Rillaboom; Kingambit
+823,Manu Mendes,Germany,2-4,Sneasler; Mega Golisopod; Pelipper; Archaludon; Female Basculegion; Mega Raichu X
+824,Kira Pfister,Germany,2-6,Kingambit; Basculegion; Hisuian Arcanine; Mega Staraptor; Sylveon; Mega Raichu Y
+825,Florian Menzel,Germany,2-5,Sneasler; Mega Gengar; Milotic; Mega Gardevoir; Female Indeedee; Hisuian Arcanine
+826,Maik Rossol,Germany,2-5,Incineroar; Rillaboom; Mamoswine; Whimsicott; Mega Garchomp Z; Sneasler
+827,Christian Berberich,Germany,2-6,Gholdengo; Altaria; Mega Raichu Y; Mega Garchomp Z; Volcarona; Primarina
+828,Max Ogden,United Kingdom,2-6,Sylveon; Mega Camerupt; Incineroar; Rillaboom; Farigiraf; Mega Raichu Y
+829,Adam Crawford,United Kingdom,2-6,Mega Raichu Y; Mega Dragonite; Rillaboom; Primarina; Gholdengo; Volcarona
+830,Maximilian Kropp,Germany,2-6,Mega Metagross; Primarina; Rillaboom; Altaria; Volcarona; Mega Raichu Y
+831,Andre Midence,Germany,2-6,Rillaboom; Sneasler; Volcarona; Mega Raichu Y; Mega Baxcalibur; Milotic
+832,Amin Sulzer,Germany,2-5,Mega Floette; Kingambit; Sneasler; Mega Delphox; Incineroar; Sinistcha
+833,Niklas Ribbe,Germany,2-6,Mega Salamence; Mega Floette; Sneasler; Rillaboom; Basculegion; Incineroar
+834,Swen-Torben Blättler,Germany,2-6,Kleavor; Rillaboom; Mega Charizard Y; Mega Tyranitar; Milotic; Excadrill
+835,Sze Hou Lam,Hong Kong,2-6,Rillaboom; Hisuian Arcanine; Mega Salamence; Kingambit; Mega Raichu Y; Sneasler
+836,Jayce Zühlsdorff,Germany,2-6,Basculegion; Mega Charizard Y; Kingambit; Garchomp; Sneasler; Whimsicott
+837,Simon Winkler,Germany,2-6,Armarouge; Mega Froslass; Female Indeedee; Sneasler; Mega Raichu Y; Milotic
+838,Jakob Sebastian Schatz,Germany,2-6,Archaludon; Sneasler; Mega Golisopod; Pelipper; Basculegion; Mega Raichu X
+839,Fabian Faller,Germany,2-6,Talonflame; Primarina; Sneasler; Mega Eelektross; Garchomp; Sinistcha
+840,Mohamed Hasan,Netherlands,2-6,Mega Floette; Sneasler; Kingambit; Farigiraf; Garchomp; Mega Charizard Y
+841,Ben Schipper,Germany,2-6,Mega Raichu X; Kingambit; Sneasler; Alolan Ninetales; Basculegion; Volcarona
+842,Moritz Stief,Germany,2-2,Rillaboom; Basculegion; Mega Salamence; Sneasler; Incineroar; Mega Floette
+843,Wilfried Mabire,France,2-6,Excadrill; Mega Tyranitar; Mega Staraptor; Gholdengo; Milotic; Sinistcha
+844,Linus Müller,Germany,2-6,Mega Raichu Y; Mega Lopunny; Hisuian Arcanine; Farigiraf; Sylveon; Gholdengo
+845,Sergio Kazatzidis y heras,Netherlands,2-6,Mega Lopunny; Female Indeedee; Ceruledge; Mega Gardevoir; Sneasler; Dragonite
+846,Niklas Lämmermann,Germany,2-6,Kingambit; Mega Froslass; Mega Raichu Y; Rillaboom; Hisuian Arcanine; Sneasler
+847,Perrine Gatard,France,2-6,Archaludon; Mega Raichu Y; Grimmsnarl; Basculegion; Rillaboom; Pelipper
+848,Maximilian Mohr,Germany,2-6,Mega Staraptor; Incineroar; Mega Delphox; Garchomp; Milotic; Sinistcha
+849,Andrea Fontanesi,Italy,2-4,Torkoal; Mega Delphox; Mega Garchomp Z; Venusaur; Kingambit; Farigiraf
+850,Jan Seitz,Germany,2-6,Primarina; Mega Raichu Y; Gholdengo; Baxcalibur; Rillaboom; Volcarona
+851,Luca Cleuvers,Germany,2-6,Gholdengo; Mega Staraptor; Primarina; Mega Raichu Y; Hisuian Arcanine; Rillaboom
+852,David Grübner,Germany,2-6,Incineroar; Sneasler; Milotic; Rillaboom; Mega Raichu Y; Sylveon
+853,Pierre Chaignaud,France,2-6,Sneasler; Sinistcha; Mega Floette; Kingambit; Incineroar; Mega Delphox
+854,Tobias Gettkant,Germany,2-6,Whimsicott; Sneasler; Kingambit; Mega Froslass; Garchomp; Mega Charizard Y
+855,Bruno Griep Fernandes,Netherlands,2-4,Milotic; Mega Raichu Y; Gholdengo; Rillaboom; Mega Salamence; Ceruledge
+856,Saskia Link,Germany,2-6,Hisuian Zoroark; Mega Charizard Y; Hisuian Decidueye; Sylveon; Whimsicott; Garchomp
+857,Madonna La,Germany,2-6,Venusaur; Mega Charizard Y; Sneasler; Archaludon; Pelipper; Mega Swampert
+858,Davide Anzeloni Bignotti,Italy,2-5,Mega Garchomp Z; Sneasler; Milotic; Mega Golisopod; Farigiraf; Incineroar
+859,Nico Westermeier,Germany,2-6,Mega Raichu Y; Incineroar; Empoleon; Mega Staraptor; Rillaboom; Garchomp
+860,Arnau Martínez,Spain,2-6,Rillaboom; Mega Staraptor; Milotic; Mega Raichu Y; Hisuian Arcanine; Gholdengo
+861,Manuel Feix,Switzerland,2-6,Politoed; Runerigus; Archaludon; Mega Venusaur; Mega Charizard Y; Grimmsnarl
+862,Moritz Bous,Germany,2-6,Mega Glimmora; Garchomp; Basculegion; Rillaboom; Mega Staraptor; Incineroar
+863,Christoph Oberleitner,Austria,2-6,Sinistcha; Farigiraf; Sylveon; Toxapex; Mega Blastoise; Mega Garchomp Z
+864,Jerome Gürel,Germany,2-6,Incineroar; Mega Floette; Mega Raichu Y; Garchomp; Milotic; Rillaboom
+865,Roman Gayt,Germany,2-6,Mega Hawlucha; Snorlax; Milotic; Heat Rotom; Rillaboom; Mega Raichu Y
+866,Simon Hobrecht,Germany,2-6,Mega Froslass; Rillaboom; Sneasler; Kingambit; Blaziken; Milotic
+867,Mario Tepeluk,Switzerland,2-6,Hydreigon; Milotic; Sinistcha; Excadrill; Mega Staraptor; Mega Tyranitar
+868,Torsten Hopf,Germany,2-6,Mega Staraptor; Mega Tyranitar; Milotic; Sinistcha; Excadrill; Gholdengo
+869,Dennis Seibold,Germany,2-6,Mega Swampert; Archaludon; Mega Salamence; Female Indeedee; Pelipper; Sneasler
+870,Jonas Oliver Wenzel,Germany,2-6,Mega Charizard Y; Sneasler; Kingambit; Whimsicott; Basculegion; Mega Salamence
+871,Tristan Gora,Germany,2-6,Sneasler; Kingambit; Rillaboom; Mega Dragonite; Basculegion; Mega Raichu Y
+872,Maximilian Weber,Germany,2-6,Hisuian Arcanine; Milotic; Gholdengo; Mega Staraptor; Rillaboom; Mega Raichu Y
+873,Driss Habi,France,2-3,Mega Floette; Rillaboom; Incineroar; Sneasler; Basculegion; Mega Dragonite
+874,Tommy Blaurock,Germany,2-6,Sneasler; Mega Froslass; Incineroar; Basculegion; Kingambit; Mega Raichu Y
+875,Amin Tlili,Switzerland,2-6,Hisuian Goodra; Mega Swampert; Farigiraf; Sableye; Rillaboom; Incineroar
+876,Stuart Legg,Luxembourg,2-6,Mega Blastoise; Sneasler; Venusaur; Pelipper; Mega Charizard Y; Kingambit
+877,Kevin Walter,Germany,2-5,Mega Salamence; Sneasler; Incineroar; Rillaboom; Mega Floette; Basculegion
+878,Lucas Perez,France,2-6,Incineroar; Mega Delphox; Tinkaton; Kommo-o; Sinistcha; Mega Raichu X
+879,Jonas Vogler,Germany,2-6,Incineroar; Rillaboom; Mega Raichu Y; Milotic; Mega Garchomp Z; Gholdengo
+880,Jan Häußermann,Germany,2-4,Mega Raichu Y; Hisuian Arcanine; Rillaboom; Milotic; Gholdengo; Mega Staraptor
+881,Noah Hill,Germany,2-6,Mega Staraptor; Pelipper; Gholdengo; Archaludon; Sinistcha; Mega Swampert
+882,Pau Palou Cuenca,Spain,2-6,Mega Raichu Y; Rillaboom; Mega Camerupt; Sylveon; Farigiraf; Incineroar
+883,Víctor Casas Moreno,Spain,2-6,Mega Golisopod; Female Basculegion; Sneasler; Pelipper; Mega Raichu X; Archaludon
+884,Shashvat Singh,Austria,2-6,Mega Froslass; Kingambit; Basculegion; Hisuian Arcanine; Mega Salamence; Sneasler
+885,Luca Dedl,Austria,2-6,Rillaboom; Kingambit; Sneasler; Mega Salamence; Mega Raichu Y; Hisuian Arcanine
+886,Philip Widinghoff,Sweden,2-6,Volcarona; Whimsicott; Milotic; Mega Froslass; Rillaboom; Mega Staraptor
+887,Marco Herzog,Germany,2-4,Sneasler; Mega Salamence; Rillaboom; Basculegion; Mega Floette; Incineroar
+888,Nils Brockelmann,Germany,2-6,Mega Blastoise; Sylveon; Kingambit; Pelipper; Garchomp; Farigiraf
+889,Maurizio Madarena,Italy,2-6,Mega Froslass; Volcarona; Rillaboom; Incineroar; Sneasler; Mega Garchomp Z
+890,Joshua-Robert Agyei-Mensah,Germany,2-6,Mega Tyranitar; Annihilape; Mega Staraptor; Mega Scovillain; Gholdengo; Excadrill
+891,Arthur Grzechca,Germany,2-6,Mega Staraptor; Milotic; Gholdengo; Mega Tyranitar; Excadrill; Sinistcha
+892,Colin Veit,Germany,2-6,Gholdengo; Mega Raichu Y; Ceruledge; Mega Staraptor; Rillaboom; Primarina
+893,Daniel Anton,Germany,2-6,Mega Hawlucha; Incineroar; Mega Gengar; Sinistcha; Snorlax; Rillaboom
+894,Marek Dowlaszewicz,Czechia,1-3,Sneasler; Mega Raichu X; Archaludon; Female Basculegion; Pelipper; Mega Golisopod
+895,Kefei Zou,China mainland,1-3,Mega Clefable; Farigiraf; Clawitzer; Torkoal; Mega Emboar; Rillaboom
+896,Enea Valentini,Italy,1-3,Politoed; Vivillon; Archaludon; Mega Gengar; Rillaboom; Incineroar
+897,David Riley,Sweden,1-3,Garchomp; Sneasler; Mega Charizard Y; Kingambit; Whimsicott; Basculegion
+898,Shoichiro Imai,Germany,1-4,Mega Raichu Y; Mega Froslass; Kingambit; Rillaboom; Milotic; Sneasler
+899,Stefano Gatti,Italy,1-4,Mega Charizard Y; Mega Golurk; Farigiraf; Sylveon; Incineroar; Venusaur
+900,Pascal Wolski,Germany,1-4,Mega Raichu Y; Mega Slowbro; Sylveon; Rillaboom; Farigiraf; Incineroar
+901,Linda Seav,Switzerland,1-2,Gholdengo; Rillaboom; Incineroar; Mega Raichu Y; Mega Dragonite; Primarina
+902,Matthew Beckett,United Kingdom,1-4,Rillaboom; Pelipper; Archaludon; Mega Raichu Y; Mega Blastoise; Incineroar
+903,Julius Neier,Germany,1-4,Rillaboom; Mega Staraptor; Mega Raichu Y; Primarina; Gholdengo; Hisuian Arcanine
+904,Joffrey Boluix,France,1-4,Milotic; Mega Salamence; Gholdengo; Mega Tyranitar; Sinistcha; Excadrill
+905,Wolfgang Wambach,Germany,1-4,Mega Delphox; Sneasler; Incineroar; Sinistcha; Kingambit; Mega Floette
+906,Annie Cheyenne Fischer,Germany,1-4,Sneasler; Pelipper; Archaludon; Female Basculegion; Mega Raichu X; Mega Golisopod
+907,Yunus Burneckas,Germany,1-3,Kleavor; Rillaboom; Mega Dragalge; Mega Raichu Y; Incineroar; Araquanid
+908,Maksim Lieder,Germany,1-3,Mega Delphox; Incineroar; Mega Floette; Sinistcha; Kingambit; Sneasler
+909,Adish Akhtar,Germany,1-3,Kingambit; Mega Salamence; Whimsicott; Basculegion; Mega Charizard Y; Sneasler
+910,Lars Niehage,Germany,1-3,Mega Staraptor; Primarina; Hisuian Arcanine; Rillaboom; Gholdengo; Mega Raichu Y
+911,Soeren Schlichting,Germany,1-3,Rillaboom; Milotic; Hisuian Arcanine; Mega Raichu Y; Gholdengo; Mega Staraptor
+912,Thomas Würflinger,Austria,1-3,Mega Raichu X; Archaludon; Sneasler; Mega Golisopod; Female Basculegion; Pelipper
+913,Emilio Barragán,Spain,1-3,Grimmsnarl; Mega Charizard Y; Venusaur; Garchomp; Archaludon; Pelipper
+914,Joel Strerath,Germany,1-4,Hisuian Goodra; Farigiraf; Toxapex; Mega Tyranitar; Mega Scovillain; Rillaboom
+915,Tobias Clemens,Germany,1-5,Sneasler; Female Basculegion; Archaludon; Pelipper; Mega Golisopod; Mega Raichu X
+916,Kacper Klein,Poland,1-4,Basculegion; Heat Rotom; Aerodactyl; Mega Sceptile; Mega Lucario; Garchomp
+917,Joseph Gomis,France,1-4,Female Indeedee; Venusaur; Mega Charizard Y; Kingambit; Mega Garchomp Z; Annihilape
+918,Levi Bennet Boje,Germany,1-4,Kingambit; Armarouge; Conkeldurr; Female Indeedee; Drampa; Mega Alakazam
+919,Jaqueline Eggen,Germany,1-5,Mega Froslass; Mega Charizard Y; Sylveon; Milotic; Venusaur; Garchomp
+920,Tom Lukas Gröning,Germany,1-4,Female Indeedee; Conkeldurr; Drampa; Mega Alakazam; Kingambit; Armarouge
+921,Chenyi Tao,China mainland,1-4,Mega Staraptor; Hisuian Arcanine; Rillaboom; Gholdengo; Primarina; Mega Raichu Y
+922,Aline Kleinschnitz,Germany,1-4,Dragapult; Mega Raichu Y; Rillaboom; Sylveon; Hisuian Arcanine; Milotic
+923,Francesco Le Pera,Italy,1-4,Kingambit; Rillaboom; Mega Delphox; Basculegion; Sneasler; Mega Dragonite
+924,Kevin Mascaro,France,1-6,Mega Beedrill; Farigiraf; Rillaboom; Archaludon; Pelipper; Incineroar
+925,Matthis Simon,Germany,1-7,Mega Tyranitar; Sneasler; Milotic; Volcarona; Mega Excadrill; Female Indeedee
+926,Patrick Ponca,Switzerland,1-3,Rillaboom; Mega Staraptor; Hisuian Arcanine; Primarina; Mega Raichu Y; Gholdengo
+927,Christopher Ströbele,Germany,1-7,Mega Alakazam; Palafin; Mega Lucario Z; Kingambit; Female Indeedee; Pelipper
+928,Huy Nguyen,Germany,1-4,Basculegion; Mega Dragonite; Kingambit; Mega Raichu Y; Sylveon; Garchomp
+929,Sven Knappmann,Netherlands,1-7,Incineroar; Farigiraf; Torkoal; Sneasler; Sylveon; Mega Garchomp Z
+930,Cameron Bradford,Germany,1-7,Incineroar; Metagross; Volcarona; Mega Raichu Y; Rillaboom; Mega Garchomp Z
+931,Mario Jimenez,Spain,1-7,Basculegion; Rillaboom; Mega Salamence; Sneasler; Mega Floette; Incineroar
+932,Thobias Quaß,Germany,1-7,Mega Froslass; Mega Glimmora; Volcarona; Basculegion; Rillaboom; Incineroar
+933,Vito Morgana,Germany,1-5,Rillaboom; Mega Salamence; Basculegion; Sneasler; Incineroar; Mega Floette
+934,Ricky Fleszewski,Germany,1-4,Farigiraf; Incineroar; Sylveon; Mega Camerupt; Rillaboom; Mega Raichu Y
+935,Živojin Veljković,Serbia,1-4,Mega Tyranitar; Excadrill; Milotic; Mega Salamence; Sneasler; Indeedee
+936,Lucas André Lourenco Ferreira,Germany,1-7,Female Indeedee; Garchomp; Conkeldurr; Mega Chandelure; Whimsicott; Mega Gyarados
+937,Robert Haas,Germany,1-7,Mega Garchomp Z; Torkoal; Venusaur; Kingambit; Mega Delphox; Farigiraf
+938,Kevin Pfeifer,Germany,1-7,Primarina; Mega Raichu Y; Mega Staraptor; Hisuian Arcanine; Gholdengo; Rillaboom
+939,Ben Hill,United Kingdom,1-7,Rillaboom; Glimmora; Mega Delphox; Araquanid; Gallade; Incineroar
+940,Martin Saez Martinez,Spain,1-7,Gholdengo; Excadrill; Annihilape; Mega Tyranitar; Rillaboom; Mega Salamence
+941,Nicolas Bein,Germany,1-7,Archaludon; Mega Garchomp Z; Alakazam; Blastoise; Female Indeedee; Pelipper
+942,Christopher von Garrel,Germany,1-5,Mega Baxcalibur; Rillaboom; Milotic; Gholdengo; Incineroar; Mega Raichu Y
+943,Léo Gaudinet,France,1-4,Volcarona; Basculegion; Kingambit; Sneasler; Mega Salamence; Mega Froslass
+944,Evan Schulz,Germany,1-4,Mega Tyranitar; Sinistcha; Mega Staraptor; Excadrill; Milotic; Gholdengo
+945,Jan Vetter,Switzerland,1-3,Mega Charizard Y; Sneasler; Mega Froslass; Whimsicott; Garchomp; Kingambit
+946,James Holland,United States,1-7,Garchomp; Incineroar; Aegislash; Archaludon; Whimsicott; Mega Dragonite
+947,Alexander Krüger,Germany,1-7,Mega Blastoise; Mega Charizard Y; Female Indeedee; Venusaur; Archaludon; Pelipper
+948,Dylan Stewart,United Kingdom,1-5,Ceruledge; Mega Lopunny; Female Indeedee; Mega Gardevoir; Sneasler; Dragonite
+949,Jessica Kartsakis,Germany,1-7,Sneasler; Mega Salamence; Basculegion; Mega Floette; Incineroar; Rillaboom
+950,Nathan Mossi,Switzerland,1-7,Milotic; Incineroar; Rillaboom; Mega Charizard X; Whimsicott; Mega Gengar
+951,Christin Kühl,Germany,1-7,Mega Floette; Incineroar; Mega Delphox; Kingambit; Sinistcha; Sneasler
+952,Jordan Hofer,Switzerland,1-7,Sylveon; Sneasler; Torkoal; Farigiraf; Incineroar; Mega Garchomp Z
+953,Florian Brunner,Austria,1-7,Meowscarada; Mega Charizard Y; Gholdengo; Whimsicott; Mega Steelix; Dragonite
+954,Lukas Kirchmair,Austria,1-7,Rillaboom; Ninetales; Kingambit; Mega Raichu X; Garchomp; Hisuian Typhlosion
+955,Andree Bals,Germany,0-1,Whimsicott; Basculegion; Sneasler; Kingambit; Mega Salamence; Mega Charizard Y
+956,Shourya Nandi,Germany,0-1,Primarina; Rillaboom; Gholdengo; Mega Staraptor; Hisuian Arcanine; Mega Raichu Y
+957,Julian Hammer,Germany,0-1,Mega Staraptor; Mega Tyranitar; Milotic; Sinistcha; Excadrill; Gholdengo
+958,Patrick Evels,Germany,0-1,Sneasler; Mega Gardevoir; Incineroar; Politoed; Female Indeedee; Mega Dragonite
+959,Patrick Liam Pluess,Switzerland,0-1,Rillaboom; Gholdengo; Mega Raichu Y; Primarina; Incineroar; Mega Dragonite
+960,Lucas Loubeyre,France,0-1,Archaludon; Mega Garchomp Z; Grimmsnarl; Pelipper; Venusaur; Mega Charizard Y
+961,Ali Abdul Rehman,Finland,0-4,Mega Delphox; Mega Gengar; Rillaboom; Kommo-o; Vivillon; Incineroar
+962,Julian Pluta,Germany,0-4,Pawmot; Archaludon; Mega Salamence; Female Indeedee; Mega Starmie; Politoed
+963,Theo IVCEVIC,France,0-4,Mega Tyranitar; Mega Gardevoir; Kingambit; Jumbo Gourgeist; Excadrill; Female Indeedee
+964,Sara Spiller,Italy,0-4,Rillaboom; Kingambit; Milotic; Volcarona; Incineroar; Mega Raichu Y
+965,Steven Olmo Vucenovic,Germany,0-4,Incineroar; Garchomp; Mega Raichu Y; Sneasler; Orthworm; Basculegion
+966,Orkun Araz,Germany,0-3,Hisuian Arcanine; Mega Staraptor; Milotic; Rillaboom; Mega Raichu Y; Gholdengo
+967,Nils Güttler,Germany,0-2,Sneasler; Milotic; Indeedee; Mega Salamence; Mega Tyranitar; Excadrill
+968,Dominik Freund,Germany,0-4,Mega Camerupt; Female Indeedee; Sneasler; Mega Raichu Y; Drampa; Hatterene
+969,Christoph Schardt,Switzerland,0-4,Female Basculegion; Archaludon; Pelipper; Mega Golisopod; Mega Raichu X; Sneasler
+970,Alexander Granget,Germany,0-5,Rillaboom; Mega Raichu Y; Basculegion; Incineroar; Mega Floette; Volcarona
+971,Mateus De Moura Pimentel,Netherlands,0-5,Rillaboom; Incineroar; Volcarona; Mega Floette; Sneasler; Mega Raichu X
+972,Milan Kovacevic,Germany,0-3,Maushold; Mega Delphox; Incineroar; Mega Blastoise; Sneasler; Sinistcha
+973,Muhsin M.,Germany,0-4,Glaceon; Mega Baxcalibur; Incineroar; Mega Froslass; Alolan Ninetales; Volcarona
+974,Felix Althaus,Germany,0-8,Garchomp; Mega Gengar; Milotic; Kingambit; Mega Froslass; Gholdengo
+975,Julian Ohm-Schrader,Germany,0-5,Galarian Slowking; Torkoal; Mega Mawile; Empoleon; Mega Drampa; Female Indeedee
+976,Leroy Francis,Germany,0-6,Farigiraf; Pelipper; Mega Garchomp Z; Sneasler; Archaludon; Mega Golisopod
+977,Jeremy Sträßer,Germany,0-5,Mega Raichu Y; Hisuian Goodra; Basculegion; Rillaboom; Mega Floette; Hisuian Arcanine
+978,Katharina Janus,Germany,0-5,Mega Staraptor; Garchomp; Mega Raichu Y; Sneasler; Incineroar; Farigiraf
+979,Oliver Bøgebjerg,Denmark,0-4,Annihilape; Incineroar; Mega Charizard Y; Venusaur; Primarina; Farigiraf
+980,João Camargos,Germany,0-4,Milotic; Sneasler; Indeedee; Mega Dragonite; Hisuian Arcanine; Mega Froslass
+981,Jerasimos Manedis,Germany,0-4,Mega Staraptor; Liepard; Mega Dragalge; Sableye; Charizard; Archaludon
+982,Admir Peter,Germany,0-8,Incineroar; Rillaboom; Mega Floette; Sneasler; Mega Salamence; Basculegion

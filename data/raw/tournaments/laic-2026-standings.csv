@@ -1,0 +1,653 @@
+﻿Place,Player,Country,Record,Team
+1,Masahiro Taoka,Japan,14-2,Mega Swampert; Archaludon; Politoed; Incineroar; Rillaboom; Mega Gengar
+2,Emilio Forbes,United States,14-2,Mega Garchomp Z; Mega Delphox; Venusaur; Kingambit; Farigiraf; Torkoal
+3,Yuma Kinugawa,Japan,12-3,Mega Salamence; Milotic; Mega Tyranitar; Sinistcha; Sneasler; Excadrill
+4,Samuel Pereira,Spain,12-3,Hisuian Arcanine; Mega Staraptor; Milotic; Mega Raichu Y; Rillaboom; Gholdengo
+5,Kandai Nagatome,Japan,12-2,Basculegion; Mega Floette; Mega Salamence; Sneasler; Incineroar; Rillaboom
+6,Louis Markl,Germany,12-2,Basculegion; Mega Floette; Incineroar; Mega Raichu Y; Rillaboom; Volcarona
+7,Daniel Núñez,Mexico,11-3,Mega Dragonite; Kingambit; Mega Raichu Y; Garchomp; Basculegion; Sylveon
+8,Adam Cherfaoui,France,11-3,Gholdengo; Hisuian Arcanine; Rillaboom; Mega Raichu Y; Mega Staraptor; Milotic
+9,Federico Camporesi,Italy,10-3,Mega Salamence; Mega Froslass; Basculegion; Sneasler; Volcarona; Kingambit
+10,Gabriel Agati,Brazil,10-3,Mega Gengar; Incineroar; Rillaboom; Politoed; Alolan Ninetales; Sneasler
+11,Rohan Muthukumar,United States,10-3,Incineroar; Rillaboom; Mega Raichu Y; Sylveon; Farigiraf; Mega Camerupt
+12,Pedro Henrique Soares Feitosa,Brazil,10-3,Mega Froslass; Kingambit; Sneasler; Mega Salamence; Rillaboom; Hisuian Arcanine
+13,Dorian Kang,Canada,10-3,Runerigus; Mega Venusaur; Politoed; Grimmsnarl; Archaludon; Mega Charizard Y
+14,Thiago Barbosa,Brazil,9-3,Sneasler; Incineroar; Mega Delphox; Kingambit; Mega Floette; Sinistcha
+15,Jordi Casado Rejas,Spain,9-3,Mega Salamence; Sneasler; Basculegion; Mega Floette; Rillaboom; Incineroar
+16,Guilherme de Oliveira Queiroz,Brazil,9-3,Archaludon; Basculegion; Grimmsnarl; Mega Scovillain; Pelipper; Mega Swampert
+17,Louis Fontvieille,France,9-3,Mega Golisopod; Female Basculegion; Sneasler; Mega Raichu X; Archaludon; Pelipper
+18,Daniel dos Santos Souza,Brazil,9-3,Basculegion; Mega Floette; Mega Salamence; Sneasler; Rillaboom; Incineroar
+19,Tomoyuki Yoshimura,Japan,9-3,Mega Salamence; Incineroar; Rillaboom; Sneasler; Mega Floette; Basculegion
+20,Marco Silva,Italy,9-3,Mega Gengar; Sneasler; Kingambit; Incineroar; Mega Floette; Rillaboom
+21,Yuya Tada,Japan,9-3,Mega Salamence; Whimsicott; Mega Charizard Y; Kingambit; Sneasler; Basculegion
+22,Víctor Medina,Spain,9-3,Mega Charizard Y; Garchomp; Rillaboom; Venusaur; Incineroar; Toxapex
+23,Luiz Lima,Brazil,9-3,Mega Tyranitar; Excadrill; Milotic; Sinistcha; Mega Staraptor; Gholdengo
+24,Oliver Eskolin,Finland,9-3,Basculegion; Sneasler; Kingambit; Mega Froslass; Incineroar; Mega Dragonite
+25,Joaquin Reyes,Chile,9-3,Milotic; Incineroar; Mega Salamence; Rillaboom; Volcarona; Mega Raichu Y
+26,Francesco Pio Pero,Italy,9-3,Archaludon; Mega Golisopod; Pelipper; Mega Raichu X; Female Basculegion; Sneasler
+27,Renzo Navarro,Peru,9-3,Mega Salamence; Mega Raichu Y; Hisuian Arcanine; Kingambit; Sneasler; Rillaboom
+28,Baris Akcos,Germany,9-3,Gholdengo; Excadrill; Mega Tyranitar; Mega Staraptor; Milotic; Sinistcha
+29,Stefano Greppi,Italy,9-3,Sylveon; Mega Aerodactyl; Farigiraf; Garchomp; Kingambit; Mega Charizard Y
+30,Kevin Salvetto,Italy,9-3,Mega Floette; Sneasler; Rillaboom; Kingambit; Basculegion; Mega Salamence
+31,Eric Rios,Spain,9-3,Mega Charizard Y; Mega Floette; Basculegion; Whimsicott; Kingambit; Garchomp
+32,Len Deuel,United States,9-3,Mega Salamence; Mega Tyranitar; Sneasler; Excadrill; Clefable; Gholdengo
+33,Joey Woodring,United States,9-3,Politoed; Mega Venusaur; Grimmsnarl; Archaludon; Mega Charizard Y; Runerigus
+34,Juan Pablo Cambon,Argentina,9-3,Farigiraf; Mega Camerupt; Sylveon; Incineroar; Rillaboom; Mega Raichu Y
+35,Caio Lattanzi,Brazil,9-3,Whimsicott; Female Indeedee; Armarouge; Sneasler; Female Basculegion; Mega Gardevoir
+36,Yan Sym,Brazil,9-3,Torkoal; Incineroar; Farigiraf; Sneasler; Sylveon; Mega Garchomp Z
+37,João Mário Basso Nunes,Brazil,9-3,Hippowdon; Mega Gengar; Sneasler; Rillaboom; Incineroar; Kingambit
+38,Diego Sebastián Ortiz Sánchez,Peru,9-3,Basculegion; Mega Salamence; Rillaboom; Sneasler; Incineroar; Mega Floette
+39,Mattie Morgan,Ireland,8-4,Mega Dragonite; Kingambit; Sneasler; Mega Froslass; Basculegion; Incineroar
+40,Chase Matteo,United States,8-4,Grimmsnarl; Pelipper; Venusaur; Archaludon; Mega Charizard Y; Mega Swampert
+41,Luca Paz,United States,8-4,Garchomp; Sylveon; Mega Charizard Y; Incineroar; Aegislash; Venusaur
+42,Yuki Munekata Zaninovich,United States,8-4,Sylveon; Toxapex; Incineroar; Venusaur; Mega Charizard Y; Garchomp
+43,Ashton Cox,United States,8-4,Garchomp; Mega Aerodactyl; Farigiraf; Sylveon; Mega Charizard Y; Kingambit
+44,Naoya Takasago,United Kingdom,8-4,Garchomp; Basculegion; Sneasler; Kingambit; Mega Charizard Y; Whimsicott
+45,Aaron Traylor,United States,8-4,Venusaur; Mega Charizard Y; Incineroar; Clefable; Kingambit; Garchomp
+46,Ben Grissmer,United States,8-4,Mega Camerupt; Mega Raichu Y; Farigiraf; Rillaboom; Primarina; Incineroar
+47,Pedro Cadaval,Brazil,8-4,Mega Floette; Garchomp; Mega Gengar; Incineroar; Rillaboom; Basculegion
+48,Kian Campbell,United States,8-4,Basculegion; Whimsicott; Mega Charizard Y; Kingambit; Mega Floette; Garchomp
+49,Amin Sulzer,Germany,8-4,Mega Floette; Kingambit; Sneasler; Mega Delphox; Incineroar; Sinistcha
+50,Rodolfo Martins,Brazil,8-4,Farigiraf; Primarina; Mega Raichu Y; Incineroar; Mega Camerupt; Rillaboom
+51,Matin Moradi,United States,8-4,Gholdengo; Mega Dragonite; Primarina; Mega Raichu Y; Incineroar; Rillaboom
+52,Jesse Romolo,Canada,8-4,Mega Staraptor; Archaludon; Gholdengo; Mega Swampert; Pelipper; Grimmsnarl
+53,Juan C. Ortiz,Ecuador,8-4,Gholdengo; Sneasler; Mega Salamence; Mega Raichu Y; Rillaboom; Primarina
+54,Felipe Reyes Castro,Chile,8-4,Sneasler; Incineroar; Basculegion; Mega Salamence; Mega Floette; Rillaboom
+55,Théotime Massaut,France,8-4,Gholdengo; Mega Tyranitar; Mega Staraptor; Excadrill; Sinistcha; Milotic
+56,Thiago Lattanzi,Brazil,8-4,Sneasler; Armarouge; Mega Gardevoir; Whimsicott; Female Basculegion; Female Indeedee
+57,Federico Turano,Argentina,8-4,Mega Salamence; Sneasler; Incineroar; Espathra; Mega Floette; Rillaboom
+58,Leonardo Scerni,Brazil,8-4,Mega Staraptor; Sinistcha; Mega Tyranitar; Milotic; Excadrill; Gholdengo
+59,Joseph Ugarte,United States,8-4,Farigiraf; Incineroar; Mega Charizard Y; Sylveon; Venusaur; Garchomp
+60,Jose Escamilla,United States,8-4,Kingambit; Whimsicott; Garchomp; Mega Charizard Y; Basculegion; Mega Floette
+61,Luis Roquet,Venezuela,8-4,Female Indeedee; Basculegion; Armarouge; Mega Raichu Y; Mega Staraptor; Kingambit
+62,Nader El bacha,Brazil,8-4,Mega Staraptor; Basculegion; Kingambit; Glimmora; Indeedee; Whimsicott
+63,Juan Lucin,Ecuador,8-4,Armarouge; Basculegion; Sneasler; Mega Gardevoir; Kingambit; Female Indeedee
+64,ruan carvalho,Brazil,8-4,Armarouge; Mega Camerupt; Hatterene; Mega Golisopod; Gallade; Female Indeedee
+65,Alex Gómez Berna,Spain,8-4,Mega Charizard Y; Kingambit; Whimsicott; Basculegion; Garchomp; Mega Floette
+66,Roi Gómez García,Spain,8-4,Rillaboom; Mega Floette; Volcarona; Basculegion; Incineroar; Mega Raichu Y
+67,Nicholas Kan,Australia,8-4,Whimsicott; Sneasler; Mega Charizard Y; Basculegion; Mega Salamence; Kingambit
+68,Pablo Torres,Chile,8-4,Mega Froslass; Sneasler; Kingambit; Mega Raichu Y; Rillaboom; Hisuian Arcanine
+69,Daniel Bezerra,Brazil,8-4,Politoed; Archaludon; Espathra; Mega Gengar; Mega Raichu X; Sableye
+70,Alberto Baldi,Italy,7-5,Female Indeedee; Mega Charizard Y; Dragapult; Annihilape; Mega Gardevoir; Scizor
+71,Pedro Henrique Samayoa Rubini Cini,Brazil,7-5,Armarouge; Mega Staraptor; Whimsicott; Glimmora; Kingambit; Mega Froslass
+72,Alonso Arancibia,Chile,7-5,Farigiraf; Mega Golisopod; Grimmsnarl; Archaludon; Mega Charizard Y; Politoed
+73,Diego Gutierrez,Peru,7-4,Mega Raichu Y; Hisuian Arcanine; Mega Salamence; Kingambit; Rillaboom; Sneasler
+74,Omar Acuña Acevedo,Chile,7-5,Mega Staraptor; Garchomp; Mega Charizard Y; Glimmora; Kingambit; Whimsicott
+75,Esteban Molina,Costa Rica,7-5,Incineroar; Basculegion; Mega Raichu Y; Mega Scovillain; Garchomp; Sylveon
+76,Matthew Cecil,United States,7-5,Vivillon; Politoed; Rillaboom; Archaludon; Mega Gengar; Incineroar
+77,God Kohl,Brazil,7-5,Garchomp; Rillaboom; Volcarona; Kingambit; Mega Salamence; Mega Glimmora
+78,Camilo Liberona,Chile,7-5,Mega Staraptor; Armarouge; Kingambit; Rillaboom; Torkoal; Female Indeedee
+79,Victor Matheus de Souza Jorge da Silva,Brazil,7-5,Mega Raichu X; Pelipper; Mega Golisopod; Female Basculegion; Sneasler; Archaludon
+80,Jacob Tang,United States,7-5,Sneasler; Female Basculegion; Archaludon; Pelipper; Mega Golisopod; Mega Raichu Y
+81,Matheus Castello,Brazil,7-5,Sinistcha; Mega Floette; Kingambit; Sneasler; Mega Delphox; Incineroar
+82,guillermo hoy,Chile,7-5,Mega Gengar; Incineroar; Hippowdon; Sneasler; Rillaboom; Kingambit
+83,Samuel Ribeiro,Brazil,7-5,Kingambit; Mega Dragonite; Sneasler; Basculegion; Mega Floette; Garchomp
+84,Hanns Pizarro,Peru,7-5,Mega Floette; Incineroar; Basculegion; Kingambit; Mega Garchomp Z; Sneasler
+85,Maurício Luz,Brazil,7-5,Incineroar; Basculegion; Sneasler; Mega Salamence; Mega Floette; Rillaboom
+86,Ezequiel Bustamante,Argentina,7-5,Mega Raichu Y; Volcarona; Rillaboom; Incineroar; Mega Salamence; Milotic
+87,Nivaldo Neto,Brazil,7-5,Milotic; Mega Meganium; Incineroar; Mega Tyranitar; Excadrill; Sinistcha
+88,Rafael Miranda,Brazil,7-5,Mega Raichu Y; Rillaboom; Mega Staraptor; Primarina; Gholdengo; Hisuian Arcanine
+89,Jack Byers,United States,6-6,Mega Froslass; Kingambit; Rillaboom; Hisuian Arcanine; Sneasler; Mega Raichu Y
+90,Galvin Hui,Australia,6-6,Pelipper; Archaludon; Grimmsnarl; Mega Charizard Y; Mega Garchomp Z; Venusaur
+91,Felipe Queiroz,Brazil,6-6,Kingambit; Mega Salamence; Mega Charizard Y; Whimsicott; Sneasler; Basculegion
+92,Rodrigo Figueiredo,Brazil,6-6,Mega Delphox; Kingambit; Sneasler; Mega Floette; Sinistcha; Incineroar
+93,Carlos Argelio Bautista Lopez,Peru,6-3,Female Basculegion; Mega Golisopod; Pelipper; Archaludon; Sneasler; Mega Raichu X
+94,Pierre Castro,Ecuador,5-3,Venusaur; Incineroar; Farigiraf; Mega Garchomp Z; Sylveon; Torkoal
+95,Guzman Echevarria Esteves,Uruguay,5-3,Incineroar; Sneasler; Kingambit; Mega Floette; Sinistcha; Mega Delphox
+96,Sebastian Bisbal,Peru,5-3,Mega Raichu Y; Hisuian Arcanine; Kingambit; Mega Salamence; Rillaboom; Sneasler
+97,Gustavo Gomes,Brazil,5-3,Basculegion; Dragapult; Mega Raichu Y; Female Indeedee; Whimsicott; Hisuian Typhlosion
+98,Roberto Pompeu Pumar Filho,Brazil,5-3,Mega Salamence; Excadrill; Farigiraf; Rillaboom; Mega Tyranitar; Sneasler
+99,SHOMA HONAMI,Japan,5-3,Whimsicott; Sneasler; Basculegion; Mega Salamence; Mega Charizard Y; Kingambit
+100,Kylan Van Severen,Canada,5-3,Mega Dragonite; Sneasler; Rillaboom; Kingambit; Mega Delphox; Basculegion
+101,Tomas Barreto,Brazil,5-3,Grimmsnarl; Venusaur; Archaludon; Pelipper; Mega Charizard Y; Mega Swampert
+102,Victor Vieira,Brazil,5-3,Golurk; Primarina; Incineroar; Mega Raichu Y; Rillaboom; Farigiraf
+103,Antonio Marco Rodrigo Jiménez,Spain,5-3,Basculegion; Mega Gardevoir; Garchomp; Mega Charizard Y; Whimsicott; Female Indeedee
+104,Breno Silva,Brazil,5-3,Volcarona; Mega Floette; Rillaboom; Basculegion; Mega Raichu Y; Incineroar
+105,Arthur Mosca,France,5-3,Mega Tyranitar; Gholdengo; Excadrill; Milotic; Mega Staraptor; Sinistcha
+106,Sebastián Parra,Chile,5-3,Incineroar; Hippowdon; Rillaboom; Kingambit; Sneasler; Mega Gengar
+107,Marcos D. Almeida,Brazil,5-3,Pelipper; Archaludon; Female Basculegion; Sneasler; Mega Raichu X; Mega Golisopod
+108,David Assato,Brazil,5-3,Volcarona; Rillaboom; Mega Froslass; Mega Salamence; Sneasler; Basculegion
+109,Victor Muraoka,Brazil,5-3,Incineroar; Farigiraf; Mega Raichu Y; Mega Camerupt; Sylveon; Rillaboom
+110,Thiago Flores,Brazil,5-3,Incineroar; Sylveon; Mega Camerupt; Farigiraf; Rillaboom; Mega Raichu Y
+111,Antonio Sánchez,Spain,5-3,Incineroar; Mega Charizard Y; Rillaboom; Garchomp; Toxapex; Venusaur
+112,Bernardo Reis Luz,Brazil,5-3,Whimsicott; Mega Charizard Y; Kingambit; Basculegion; Sneasler; Mega Salamence
+113,Agustin De Cicco,Argentina,5-3,Rillaboom; Mega Salamence; Garchomp; Kingambit; Mega Glimmora; Volcarona
+114,Júlio Eller,Brazil,5-3,Mega Floette; Sneasler; Whimsicott; Kingambit; Basculegion; Mega Garchomp Z
+115,Ko Tsukide,United Kingdom,5-3,Mega Charizard Y; Sneasler; Kingambit; Basculegion; Mega Salamence; Whimsicott
+116,Eros Eduardo Braune,Brazil,5-3,Mega Charizard Y; Female Indeedee; Basculegion; Mega Gardevoir; Garchomp; Whimsicott
+117,Samuel Stoke,United States,5-3,Whimsicott; Mega Charizard Y; Sneasler; Basculegion; Kingambit; Mega Salamence
+118,Javier Nain,Chile,5-3,Milotic; Rillaboom; Incineroar; Volcarona; Mega Raichu Y; Mega Salamence
+119,Jake Zaffira,Australia,5-3,Incineroar; Garchomp; Basculegion; Mega Floette; Whimsicott; Mega Charizard Y
+120,cristhian andrade,Brazil,5-3,Basculegion; Mega Dragonite; Kingambit; Mega Floette; Garchomp; Sneasler
+121,Ernesto Serpa,Peru,5-3,Incineroar; Sneasler; Mega Floette; Sinistcha; Mega Delphox; Kingambit
+122,Agustin Pomies,Uruguay,5-3,Basculegion; Rillaboom; Mega Salamence; Mega Floette; Sneasler; Incineroar
+123,Luca Santelli,Canada,5-3,Incineroar; Mega Camerupt; Farigiraf; Rillaboom; Mega Raichu Y; Sylveon
+124,Sergio Scabbiolo,Argentina,5-3,Mega Charizard Y; Whimsicott; Mega Salamence; Kingambit; Basculegion; Sneasler
+125,Jimmy Suarez,Colombia,5-3,Mega Floette; Mega Garchomp; Kingambit; Incineroar; Rillaboom; Sneasler
+126,Joshua Miller,United States,5-3,Rillaboom; Mega Gengar; Basculegion; Kingambit; Sneasler; Mega Dragonite
+127,Gonzalo Barrera,Peru,5-3,Mega Floette; Basculegion; Sneasler; Kingambit; Incineroar; Mega Garchomp Z
+128,Jorge Baca Elera,Peru,5-3,Basculegion; Whimsicott; Mega Floette; Mega Charizard Y; Kingambit; Garchomp
+129,Giulio Tarlao,Italy,5-3,Mega Raichu Y; Volcarona; Rillaboom; Incineroar; Primarina; Female Indeedee
+130,Luca Alarcon,Argentina,5-3,Mega Floette; Rillaboom; Volcarona; Incineroar; Basculegion; Mega Raichu Y
+131,Caio Panazzolo,Brazil,5-3,Mega Staraptor; Farigiraf; Whimsicott; Incineroar; Glimmora; Rillaboom
+132,Fausto GOMEZ NIETO,Colombia,5-3,Incineroar; Sylveon; Mega Camerupt; Mega Raichu Y; Farigiraf; Rillaboom
+133,Bruno Luvizotto Carli,Brazil,5-3,Mega Raichu X; Mega Golisopod; Archaludon; Pelipper; Female Basculegion; Sneasler
+134,Leandro Lima,Brazil,5-3,Milotic; Hisuian Arcanine; Rillaboom; Mega Staraptor; Mega Raichu Y; Volcarona
+135,Christian Rangel,Brazil,5-3,Kingambit; Garchomp; Mega Charizard Y; Whimsicott; Basculegion; Mega Floette
+136,Juan Manuel Odriozola,Spain,5-3,Sylveon; Aegislash; Garchomp; Incineroar; Venusaur; Mega Charizard Y
+137,Eduardo Alcantara,Brazil,5-3,Grimmsnarl; Pelipper; Garchomp; Mega Charizard Y; Archaludon; Venusaur
+138,Diego Ferreira,Australia,5-3,Armarouge; Kingambit; Torkoal; Mega Staraptor; Female Indeedee; Rillaboom
+139,Roberto Salgado,Mexico,5-3,Incineroar; Mega Gengar; Politoed; Kingambit; Hippowdon; Rillaboom
+140,Stefan Mott,United States,5-3,Gholdengo; Swampert; Grimmsnarl; Mega Staraptor; Mega Tyranitar; Sinistcha
+141,Wilson Gorski,Brazil,5-3,Mega Golisopod; Sinistcha; Politoed; Archaludon; Mega Garchomp Z; Basculegion
+142,Jonas paulo Macedo ferreira,Brazil,5-3,Rillaboom; Mega Tyranitar; Mega Salamence; Farigiraf; Excadrill; Sneasler
+143,Matheus Carretta,Brazil,5-3,Sneasler; Kingambit; Basculegion; Mega Floette; Garchomp; Mega Dragonite
+144,Jaiden Hart,United States,5-3,Basculegion; Rillaboom; Incineroar; Mega Floette; Volcarona; Mega Salamence
+145,Nicholas Costa,Brazil,5-3,Grimmsnarl; Venusaur; Mega Swampert; Pelipper; Archaludon; Mega Charizard Y
+146,Marcus Takeshi Narimoto Centurión,Brazil,5-3,Sinistcha; Excadrill; Mega Staraptor; Annihilape; Gholdengo; Mega Tyranitar
+147,igor salino,Brazil,5-3,Milotic; Volcarona; Mega Raichu Y; Mega Baxcalibur; Rillaboom; Incineroar
+148,Guilherme Schilling,New Zealand,5-3,Lycanroc Dusk; Mega Garchomp Z; Rillaboom; Mega Froslass; Volcarona; Sneasler
+149,Kevin Sarmiento,Colombia,5-3,Primarina; Rillaboom; Sneasler; Gholdengo; Mega Raichu Y; Mega Salamence
+150,Daniel Marcelo Reyes,Peru,5-3,Mega Floette; Sneasler; Incineroar; Basculegion; Mega Garchomp Z; Kingambit
+151,Shane Whelan,Ireland,5-3,Kingambit; Mega Charizard Y; Mega Salamence; Sneasler; Whimsicott; Basculegion
+152,Ali Dakik,Brazil,5-3,Armarouge; Mega Staraptor; Whimsicott; Mega Glimmora; Kingambit; Garchomp
+153,Luka Weihmüller,Argentina,5-3,Volcarona; Incineroar; Rillaboom; Mega Floette; Mega Raichu Y; Basculegion
+154,Juan Francisco Salerno,Argentina,5-3,Sylveon; Garchomp; Venusaur; Aegislash; Mega Charizard Y; Incineroar
+155,Gustavo Santos,Brazil,5-3,Sneasler; Mega Charizard Y; Whimsicott; Kingambit; Mega Froslass; Garchomp
+156,Lucas Santos,Brazil,5-3,Archaludon; Mega Golisopod; Female Basculegion; Pelipper; Sneasler; Mega Raichu X
+157,Hector Barone,Brazil,5-3,Milotic; Mega Staraptor; Gholdengo; Excadrill; Mega Tyranitar; Sinistcha
+158,Hector Bernabe Acuña Robles,Peru,5-3,Kingambit; Sneasler; Mega Garchomp Z; Mega Floette; Incineroar; Basculegion
+159,Bruno Pinela,Brazil,5-3,Mega Swampert; Archaludon; Grimmsnarl; Venusaur; Pelipper; Mega Charizard Y
+160,César De Haro,Mexico,5-3,Farigiraf; Whimsicott; Mega Staraptor; Garchomp; Glimmora; Mega Charizard Y
+161,Felipe Mendez,Chile,5-3,Rillaboom; Mega Charizard Y; Garchomp; Hisuian Zoroark; Venusaur; Incineroar
+162,Luis Araos Vera,Chile,5-3,Farigiraf; Garchomp; Sylveon; Whimsicott; Kingambit; Mega Charizard Y
+163,Gonzalo Sintas,Uruguay,5-3,Milotic; Mega Raichu Y; Mega Salamence; Hisuian Arcanine; Gholdengo; Rillaboom
+164,Sebastian Solari,Peru,5-3,Kingambit; Mega Delphox; Mega Floette; Sinistcha; Incineroar; Sneasler
+165,Fernando Junior,Brazil,5-3,Gholdengo; Rillaboom; Mega Staraptor; Primarina; Hisuian Arcanine; Mega Raichu Y
+166,Caio Romanini,Brazil,5-3,Rillaboom; Hisuian Arcanine; Gholdengo; Mega Raichu Y; Milotic; Mega Staraptor
+167,Gonzalo Bureau,Argentina,5-3,Whimsicott; Mega Salamence; Mega Charizard Y; Sneasler; Basculegion; Kingambit
+168,Igor Fagundes,Brazil,5-3,Pelipper; Basculegion; Female Indeedee; Archaludon; Mega Scovillain; Mega Gardevoir
+169,Luciano Begot,Brazil,5-3,Incineroar; Rillaboom; Farigiraf; Primarina; Golurk; Mega Raichu Y
+170,Sergio Argandoña,Bolivia,5-3,Mega Raichu Y; Gholdengo; Mega Staraptor; Rillaboom; Primarina; Hisuian Arcanine
+171,James Baek,United States,5-3,Mega Gengar; Mega Garchomp Z; Rillaboom; Incineroar; Hippowdon; Primarina
+172,Eduardo Profice,Brazil,5-3,Rillaboom; Kingambit; Basculegion; Mega Floette; Mega Dragonite; Sneasler
+173,Silvio Ueda,Brazil,5-3,Sneasler; Mega Floette; Mega Gengar; Rillaboom; Garchomp; Incineroar
+174,Jose Manuel Vaccaloni,Argentina,5-3,Incineroar; Mega Floette; Sneasler; Mega Garchomp Z; Rillaboom; Basculegion
+175,Daniel Victor Barbosa Magalhaes,Brazil,5-3,Archaludon; Incineroar; Vivillon; Politoed; Mega Gengar; Rillaboom
+176,Weslei Henrique Almeida Silva,Brazil,5-3,Kingambit; Basculegion; Sneasler; Mega Dragonite; Mega Floette; Garchomp
+177,Pedro Savi,Brazil,5-3,Garchomp; Sneasler; Mega Gardevoir; Mega Charizard Y; Female Indeedee; Kingambit
+178,Rodrigo Padula,Brazil,5-3,Armarouge; Garchomp; Sneasler; Mega Gardevoir; Mega Charizard Y; Female Indeedee
+179,Pedro Henrique Alencar dos Santos,Brazil,5-3,Lycanroc Dusk; Mega Scovillain; Sneasler; Kingambit; Basculegion; Mega Froslass
+180,Eduardo Cunha,Portugal,5-3,Rillaboom; Incineroar; Primarina; Volcarona; Mega Gengar; Mega Garchomp Z
+181,Vinicius Moscão Junqueira,Brazil,5-3,Milotic; Alolan Ninetales; Mega Raichu Y; Kingambit; Rillaboom; Incineroar
+182,Dorian Quiñonez,Peru,5-3,Mega Garchomp Z; Kingambit; Sneasler; Mega Floette; Basculegion; Incineroar
+183,Marcelo Higuti,Brazil,5-3,Sneasler; Mega Floette; Sinistcha; Kingambit; Incineroar; Mega Delphox
+184,Alex Rubinoff,United States,5-3,Kingambit; Hisuian Arcanine; Mega Staraptor; Mega Raichu Y; Milotic; Rillaboom
+185,Mark Cotter,Ireland,5-3,Torkoal; Sylveon; Sneasler; Mega Raichu Y; Farigiraf; Incineroar
+186,THIAGO FRANZE,Brazil,5-3,Aerodactyl; Milotic; Farigiraf; Rillaboom; Mega Drampa; Mega Charizard Y
+187,Jonathan Zuniga,United States,5-3,Basculegion; Rillaboom; Mega Dragonite; Sneasler; Kingambit; Mega Floette
+188,João Renato Silva,Brazil,5-3,Rillaboom; Sneasler; Mega Floette; Incineroar; Kingambit; Mega Garchomp
+189,Jefferson Camelo,Brazil,5-3,Kingambit; Mega Staraptor; Sneasler; Rillaboom; Mega Raichu Y; Dragapult
+190,Lucas Do Couto Soares,Brazil,5-3,Mega Charizard Y; Incineroar; Sylveon; Garchomp; Farigiraf; Venusaur
+191,Daniel Trugilo,Brazil,5-3,Sylveon; Mega Raichu Y; Farigiraf; Incineroar; Rillaboom; Mega Camerupt
+192,Antonio García,Mexico,5-3,Mega Salamence; Glimmora; Kingambit; Mega Charizard Y; Whimsicott; Basculegion
+193,Marina de Moraes Carvalho da Silva,Brazil,5-3,Mega Charizard Y; Grimmsnarl; Mega Golisopod; Politoed; Farigiraf; Archaludon
+194,Lucas Alves Paulow,Brazil,5-3,Primarina; Incineroar; Mega Garchomp Z; Mega Gengar; Vivillon; Rillaboom
+195,Marcos Zanola,Brazil,5-3,Rillaboom; Sneasler; Talonflame; Primarina; Mega Pyroar; Mega Raichu Y
+196,Paul Ruiz,Ecuador,5-3,Incineroar; Kingambit; Rillaboom; Mega Delphox; Kommo-o; Sinistcha
+197,Eduardo Ramirez,Dominican Republic,5-3,Mega Dragonite; Basculegion; Kingambit; Rillaboom; Sneasler; Mega Raichu Y
+198,Karl Akpovi,France,5-3,Sneasler; Incineroar; Basculegion; Mega Dragonite; Mega Floette; Rillaboom
+199,Leonardo Alves Gomes,Brazil,5-3,Kingambit; Basculegion; Sneasler; Mega Floette; Mega Dragonite; Garchomp
+200,Hugo Nascimento Vilela dos Santos,Brazil,5-3,Mega Swampert; Pelipper; Venusaur; Mega Charizard Y; Grimmsnarl; Archaludon
+201,Dominik Gliatis,United States,5-3,Farigiraf; Sylveon; Mega Camerupt; Mega Raichu Y; Rillaboom; Incineroar
+202,Luca Rodrigues,Brazil,5-3,Archaludon; Mega Staraptor; Politoed; Grimmsnarl; Mega Golisopod; Annihilape
+203,Leonardo Vanuqui,Brazil,5-3,Grimmsnarl; Venusaur; Pelipper; Archaludon; Mega Garchomp Z; Mega Charizard Y
+204,João Felipe Leite,Brazil,5-3,Mega Froslass; Kingambit; Mega Raichu X; Sneasler; Basculegion; Mega Scovillain
+205,Allan Moura,Brazil,5-3,Mega Charizard Y; Mega Aerodactyl; Garchomp; Farigiraf; Kingambit; Sylveon
+206,Toby Kongmun,Australia,5-3,Female Indeedee; Mega Staraptor; Kingambit; Raichu; Basculegion; Farigiraf
+207,Rafael Ribeiro,Brazil,5-3,Mega Staraptor; Rillaboom; Hisuian Arcanine; Gholdengo; Mega Raichu Y; Primarina
+208,Michał Chyra,Poland,5-3,Mega Raichu Y; Kommo-o; Rillaboom; Sinistcha; Mega Delphox; Incineroar
+209,Nicolas Romano,Argentina,5-3,Garchomp; Kingambit; Incineroar; Mega Raichu Y; Mega Delphox; Sinistcha
+210,Pietro Muniz Evangelista,Brazil,5-3,Mega Gardevoir; Wash Rotom; Female Indeedee; Excadrill; Mega Tyranitar; Gholdengo
+211,Natan Ambrizzi de Castro,Brazil,5-3,Mega Raichu Y; Volcarona; Incineroar; Mega Garchomp Z; Basculegion; Rillaboom
+212,Nicholas Tran,United States,5-3,Incineroar; Mega Charizard Y; Toxapex; Sylveon; Venusaur; Garchomp
+213,Alexandre Ferraz,Brazil,5-3,Excadrill; Sinistcha; Gholdengo; Mega Staraptor; Mega Tyranitar; Primarina
+214,Italo Breviglieri Sichi de Mello,Brazil,5-3,Grimmsnarl; Mega Charizard Y; Archaludon; Politoed; Mega Golisopod; Farigiraf
+215,Rogério Catel,Brazil,5-3,Rillaboom; Incineroar; Sneasler; Politoed; Mega Gengar; Alolan Ninetales
+216,Jose Alfonso Labrador Lopez,Venezuela,5-3,Primarina; Mega Staraptor; Mega Raichu Y; Incineroar; Gholdengo; Rillaboom
+217,Rafael Zanini,Brazil,5-3,Mega Charizard Y; Garchomp; Basculegion; Kingambit; Pelipper; Archaludon
+218,Rodrigo Tamagusku,Brazil,5-3,Basculegion; Sneasler; Armarouge; Kommo-o; Female Indeedee; Mega Gardevoir
+219,Orlando Luna,Peru,5-3,Rillaboom; Mega Salamence; Sneasler; Kingambit; Hisuian Arcanine; Mega Raichu Y
+220,Galo Orbea,Ecuador,5-3,Kingambit; Incineroar; Rillaboom; Kommo-o; Sinistcha; Mega Delphox
+221,João Eduardo Bozano,Brazil,5-3,Mega Floette; Sneasler; Basculegion; Rillaboom; Kingambit; Mega Dragonite
+222,Ainsley Villafana,United States,5-3,Rillaboom; Grimmsnarl; Mega Raichu Y; Volcarona; Incineroar; Milotic
+223,Theo Franchin Peres,Brazil,5-3,Pelipper; Mega Raichu X; Archaludon; Mega Golisopod; Sneasler; Female Basculegion
+224,Davor Miranda,Chile,5-3,Primarina; Gholdengo; Rillaboom; Hisuian Arcanine; Mega Raichu Y; Mega Staraptor
+225,Ramon Baracho,Brazil,5-3,Mega Meowstic; Sneasler; Kingambit; Mega Charizard Y; Indeedee; Kommo-o
+226,Fábio Souza Pinto,Brazil,5-3,Sneasler; Rillaboom; Basculegion; Mega Froslass; Volcarona; Mega Salamence
+227,Matheus Ladislau Ribeiro,Brazil,5-3,Mega Raichu Y; Sylveon; Mega Staraptor; Rillaboom; Gholdengo; Hisuian Arcanine
+228,Cassio Martins,Brazil,5-3,Mega Staraptor; Gholdengo; Mega Tyranitar; Excadrill; Milotic; Sinistcha
+229,Pedro Soares,Brazil,5-3,Mega Tyranitar; Mega Staraptor; Excadrill; Gholdengo; Sinistcha; Milotic
+230,Elian David Bogado,Argentina,5-3,Mega Alakazam; Female Indeedee; Torkoal; Hydreigon; Hisuian Typhlosion; Sneasler
+231,Lucas Rodrigues,Brazil,4-4,Rillaboom; Milotic; Mega Staraptor; Mega Raichu Y; Gholdengo; Ceruledge
+232,Joaquin Daniel Faundez Solis,Chile,4-4,Sneasler; Mega Charizard Y; Garchomp; Mega Gardevoir; Incineroar; Female Indeedee
+233,Jean López,Costa Rica,4-4,Mega Raichu Y; Rillaboom; Gholdengo; Hisuian Arcanine; Primarina; Mega Staraptor
+234,Joaquin Campos,Chile,4-4,Rillaboom; Mega Salamence; Gholdengo; Hisuian Arcanine; Sneasler; Mega Froslass
+235,Javier Señorena,Spain,4-4,Sinistcha; Kingambit; Kommo-o; Mega Delphox; Incineroar; Rillaboom
+236,marcos Sena,Brazil,4-4,Rillaboom; Mega Salamence; Sneasler; Incineroar; Mega Floette; Basculegion
+237,Giovanni Piscitelli,Italy,4-4,Garchomp; Kingambit; Mega Charizard Y; Whimsicott; Basculegion; Sneasler
+238,Darius Helmick,United States,4-4,Rillaboom; Incineroar; Mega Garchomp Z; Mega Charizard Y; Sneasler; Milotic
+239,Rafael Morales,Brazil,4-4,Mega Gardevoir; Whimsicott; Female Indeedee; Armarouge; Female Basculegion; Sneasler
+240,YUKIHIRO EGUTI,Brazil,4-4,Sneasler; Basculegion; Rillaboom; Incineroar; Mega Salamence; Mega Floette
+241,Maicon De Moraes Silveira,Brazil,4-4,Excadrill; Milotic; Sinistcha; Gholdengo; Mega Tyranitar; Mega Staraptor
+242,Mirai Custódio,Brazil,4-4,Milotic; Mega Staraptor; Gholdengo; Sinistcha; Mega Tyranitar; Excadrill
+243,Tomás Orellana,Chile,4-4,Mega Raichu Y; Sylveon; Hisuian Arcanine; Kingambit; Farigiraf; Mega Salamence
+244,Alexander Phipps,United States,4-4,Runerigus; Mega Charizard Y; Archaludon; Mega Venusaur; Politoed; Grimmsnarl
+245,Luciano Muñoz Placencia,Chile,4-4,Kingambit; Mega Gengar; Incineroar; Rillaboom; Sneasler; Hippowdon
+246,Nicholas Martins,Brazil,4-4,Annihilape; Gholdengo; Mega Tyranitar; Mega Salamence; Rillaboom; Excadrill
+247,Andrew Figueras,United States,4-4,Archaludon; Runerigus; Mega Charizard Y; Politoed; Mega Venusaur; Grimmsnarl
+248,Eduardo Alves dos Santos,Brazil,4-4,Milotic; Sinistcha; Excadrill; Gholdengo; Mega Tyranitar; Mega Staraptor
+249,Gabriel Conrado,Canada,4-4,Mega Floette; Incineroar; Milotic; Ceruledge; Rillaboom; Mega Raichu Y
+250,Alexsander Camargo,Brazil,4-4,Archaludon; Espathra; Sableye; Mega Gengar; Mega Raichu X; Politoed
+251,Ryan Diniz,Brazil,4-4,Mega Lucario Z; Primarina; Rillaboom; Mega Raichu Y; Hisuian Arcanine; Dragapult
+252,Dylan Matthews,United States,4-4,Politoed; Grimmsnarl; Mega Charizard Y; Runerigus; Archaludon; Mega Venusaur
+253,Sebastian Rodriguez,Peru,4-4,Incineroar; Mega Froslass; Sneasler; Garchomp; Toxapex; Kingambit
+254,Gabriel Nascimento,Brazil,4-4,Mega Gengar; Kingambit; Hippowdon; Rillaboom; Sneasler; Incineroar
+255,Javier Henríquez D.,Chile,4-4,Mega Charizard Y; Pelipper; Archaludon; Venusaur; Grimmsnarl; Mega Garchomp Z
+256,Vinicius Souza,Brazil,4-4,Kingambit; Whimsicott; Mega Charizard Y; Sneasler; Basculegion; Mega Salamence
+257,Lorenzo Colombo,Italy,4-4,Basculegion; Kingambit; Sneasler; Mega Salamence; Volcarona; Mega Froslass
+258,Fernando Ferreira,Argentina,4-4,Rillaboom; Mega Floette; Sneasler; Kingambit; Mega Salamence; Incineroar
+259,Heitor Basilio Tonini,Brazil,4-4,Mega Delphox; Sneasler; Mega Staraptor; Kingambit; Farigiraf; Torkoal
+260,Rafael Cassemiro Tezzotto,Brazil,4-4,Mega Raichu Y; Golurk; Incineroar; Primarina; Farigiraf; Rillaboom
+261,Anderson Cavalheiro,Brazil,4-4,Venusaur; Garchomp; Mega Staraptor; Sylveon; Farigiraf; Mega Charizard Y
+262,Icaro Ferreira,Brazil,4-4,Primarina; Hisuian Arcanine; Mega Raichu Y; Gholdengo; Mega Staraptor; Rillaboom
+263,Jackson Luis Rios da Silva Junior,Brazil,4-4,Garchomp; Farigiraf; Mega Charizard Y; Mega Aerodactyl; Kingambit; Sylveon
+264,Diego Pradel Seixas,Brazil,4-4,Pelipper; Mega Raichu X; Female Basculegion; Archaludon; Mega Golisopod; Sneasler
+265,Vinícius Barbosa,Brazil,4-4,Sneasler; Mega Tyranitar; Mega Salamence; Basculegion; Rillaboom; Excadrill
+266,Anthony Londergan,United States,4-4,Mega Salamence; Incineroar; Basculegion; Rillaboom; Mega Floette; Sneasler
+267,Renan Bernardo,Brazil,4-4,Kingambit; Female Indeedee; Mega Charizard Y; Sneasler; Milotic; Mega Alakazam
+268,Eduardo Galiani,Brazil,4-4,Garchomp; Mega Charizard Y; Alolan Ninetales; Whimsicott; Indeedee; Basculegion
+269,Pedro Cardoso,Brazil,4-4,Rillaboom; Mega Dragonite; Mega Floette; Basculegion; Sneasler; Kingambit
+270,Cole Basham,United States,4-4,Mega Floette; Kingambit; Rillaboom; Sneasler; Incineroar; Mega Delphox
+271,Nico Corsten,Germany,4-4,Volcarona; Incineroar; Mega Floette; Mega Raichu Y; Basculegion; Rillaboom
+272,Gianluca Langellotti,Argentina,4-4,Incineroar; Rillaboom; Mega Raichu Y; Mega Floette; Basculegion; Volcarona
+273,Marcelo Grego,Brazil,4-4,Kingambit; Mega Raichu Y; Kommo-o; Incineroar; Sinistcha; Mega Delphox
+274,Cainã Gustavo,Brazil,4-4,Incineroar; Mega Delphox; Kingambit; Sneasler; Sinistcha; Mega Floette
+275,Bruno Pionte,Brazil,4-4,Mega Dragonite; Basculegion; Mega Floette; Garchomp; Sneasler; Kingambit
+276,André Romero,Brazil,4-4,Whimsicott; Mega Mawile; Basculegion; Farigiraf; Mega Charizard Y; Incineroar
+277,Gabriel Moura,Brazil,4-4,Mega Raichu X; Sneasler; Mega Golisopod; Pelipper; Female Basculegion; Archaludon
+278,Vitor Ramos,Brazil,4-4,Mega Staraptor; Ceruledge; Primarina; Rillaboom; Mega Raichu Y; Garchomp
+279,Marcio Vieira,Brazil,4-4,Primarina; Mega Raichu Y; Rillaboom; Incineroar; Mega Camerupt; Farigiraf
+280,Rennan Oliveira,Brazil,4-4,Mega Staraptor; Mega Raichu Y; Rillaboom; Primarina; Hisuian Arcanine; Gholdengo
+281,Giovanni Fioraneli,Brazil,4-4,Rillaboom; Mega Camerupt; Mega Raichu Y; Incineroar; Sylveon; Farigiraf
+282,Kento Hosoda,Japan,4-4,Kingambit; Incineroar; Hippowdon; Rillaboom; Sneasler; Mega Gengar
+283,Carlos Guevara,Brazil,4-4,Mega Floette; Rillaboom; Incineroar; Garchomp; Gholdengo; Mega Raichu Y
+284,João Victor Lopes Barbosa Moreira,Brazil,4-4,Sneasler; Mega Lopunny; Mega Gardevoir; Armarouge; Female Indeedee; Kommo-o
+285,Heitor Brito Morais,Brazil,4-4,Incineroar; Milotic; Mega Floette; Rillaboom; Mega Garchomp Z; Sneasler
+286,Ruben Rivas,Peru,4-4,Mega Raichu Y; Basculegion; Mega Venusaur; Pelipper; Garchomp; Archaludon
+287,Bruno Quiroga,Argentina,4-4,Sylveon; Mega Charizard Y; Kingambit; Garchomp; Farigiraf; Mega Aerodactyl
+288,João Lima,Brazil,4-4,Female Basculegion; Mega Golisopod; Mega Raichu X; Sneasler; Pelipper; Archaludon
+289,Heitor Previtalli,Brazil,4-4,Mega Swampert; Venusaur; Grimmsnarl; Archaludon; Pelipper; Mega Charizard Y
+290,Paulo Sante,Brazil,4-4,Mega Froslass; Volcarona; Rillaboom; Incineroar; Garchomp; Basculegion
+291,Daniel Ortega,Brazil,4-4,Sneasler; Mega Froslass; Whimsicott; Mega Charizard Y; Kingambit; Garchomp
+292,Thomas Dervan,Australia,4-4,Mega Aerodactyl; Sneasler; Incineroar; Mega Froslass; Volcarona; Rillaboom
+293,Izael Junior,Brazil,4-4,Sinistcha; Mega Floette; Sneasler; Kingambit; Incineroar; Mega Delphox
+294,Samuel Bellini Leite,Brazil,4-4,Mega Mawile; Torkoal; Female Indeedee; Vivillon; Garchomp; Gallade
+295,Sebastian Escalante,Argentina,4-4,Vivillon; Kommo-o; Incineroar; Kingambit; Rillaboom; Mega Gengar
+296,Claudio Kamoda,Brazil,4-4,Mega Delphox; Incineroar; Sneasler; Sinistcha; Kingambit; Mega Floette
+297,André Florentino,Brazil,4-4,Mega Staraptor; Mega Tyranitar; Excadrill; Milotic; Sinistcha; Gholdengo
+298,Jeremy Rodrigues,United States,4-4,Farigiraf; Sylveon; Mega Charizard Y; Garchomp; Mega Aerodactyl; Kingambit
+299,Joaquín Ramos,Chile,4-4,Kingambit; Incineroar; Rillaboom; Mega Floette; Sneasler; Mega Garchomp
+300,Fernando Secco,Brazil,4-4,Rillaboom; Mega Salamence; Mega Charizard Y; Farigiraf; Sylveon; Kingambit
+301,Allan Gabriel,Brazil,4-4,Rillaboom; Farigiraf; Mega Raichu Y; Kingambit; Milotic; Mega Blaziken
+302,Leodomiro Lopes Flores Junior,Brazil,4-4,Volcarona; Glimmora; Rillaboom; Alolan Ninetales; Mega Baxcalibur; Incineroar
+303,Vitor Nakama,Brazil,4-4,Gholdengo; Mega Dragonite; Sneasler; Rillaboom; Mega Floette; Incineroar
+304,Chandler Brtek,United States,4-4,Basculegion; Mega Pyroar; Whimsicott; Female Indeedee; Mega Gardevoir; Kommo-o
+305,Giovanni Cischke,United States,4-4,Aegislash; Mega Charizard Y; Sylveon; Incineroar; Garchomp; Venusaur
+306,Arthur Schmitz,Brazil,4-4,Rillaboom; Mega Raichu Y; Incineroar; Sylveon; Farigiraf; Mega Camerupt
+307,Gianlucca Di Schiavi,Brazil,4-4,Basculegion; Incineroar; Mega Salamence; Sneasler; Rillaboom; Mega Floette
+308,Jeffrey Rodríguez,Chile,4-4,Basculegion; Mega Salamence; Kingambit; Whimsicott; Sneasler; Mega Charizard Y
+309,Carlos Henriques,Brazil,4-4,Mega Camerupt; Farigiraf; Rillaboom; Kingambit; Mega Baxcalibur; Primarina
+310,Leonardo Dezordi de Jesus,United States,4-4,Kingambit; Sneasler; Mega Charizard Y; Garchomp; Female Indeedee; Mega Gardevoir
+311,Mario Queiroz,Brazil,4-4,Archaludon; Grimmsnarl; Mega Charizard Y; Mega Swampert; Pelipper; Venusaur
+312,Caio Geremias,Brazil,4-4,Mega Raichu Y; Hisuian Arcanine; Gholdengo; Rillaboom; Mega Staraptor; Primarina
+313,Xoakin Rinaldi,Argentina,4-4,Sneasler; Mega Floette; Espathra; Mega Salamence; Rillaboom; Incineroar
+314,Gabriel Castro,Brazil,4-4,Hippowdon; Alolan Ninetales; Incineroar; Rillaboom; Mega Gengar; Politoed
+315,Max Franklin,United States,4-4,Grimmsnarl; Mega Charizard Y; Pelipper; Archaludon; Venusaur; Mega Swampert
+316,Kaue Mota,Brazil,4-4,Mega Raichu X; Sneasler; Mega Golisopod; Archaludon; Female Basculegion; Pelipper
+317,Hugo Sales,Brazil,4-4,Mega Delphox; Incineroar; Sneasler; Kingambit; Sinistcha; Mega Floette
+318,Yuri Bastos,Brazil,4-4,Rillaboom; Mega Gengar; Incineroar; Mega Swampert; Politoed; Archaludon
+319,Agustín Marinucci,Uruguay,4-4,Incineroar; Farigiraf; Mega Raichu Y; Mega Camerupt; Primarina; Rillaboom
+320,Yan Fernandes,Brazil,4-4,Mega Absol Z; Sneasler; Female Indeedee; Gliscor; Mega Gardevoir; Armarouge
+321,Rogério da Costa Junior,Brazil,4-4,Whimsicott; Milotic; Mega Tyranitar; Gholdengo; Excadrill; Mega Staraptor
+322,Gustavo Goes,Brazil,4-4,Milotic; Mega Garchomp Z; Rillaboom; Mega Metagross; Volcarona; Incineroar
+323,Arthur Oliveira,Brazil,4-4,Sneasler; Farigiraf; Torkoal; Milotic; Rillaboom; Mega Pyroar
+324,Jon VanRyckeghem,United States,4-4,Incineroar; Mega Floette; Basculegion; Mega Salamence; Sneasler; Rillaboom
+325,PAULO FARIAS,Brazil,4-4,Rillaboom; Mega Raichu Y; Incineroar; Mega Garchomp Z; Volcarona; Azumarill
+326,Pedro Vidotti,Brazil,4-4,Rillaboom; Sneasler; Mega Salamence; Incineroar; Mega Floette; Basculegion
+327,Murilo Camargo,Brazil,4-4,Volcarona; Incineroar; Basculegion; Rillaboom; Mega Raichu Y; Mega Floette
+328,Isaac Moreira,Brazil,4-4,Archaludon; Venusaur; Grimmsnarl; Mega Swampert; Pelipper; Mega Charizard Y
+329,Marcos Vinícius N. Andrade,Brazil,4-4,Sylveon; Hisuian Arcanine; Mega Staraptor; Farigiraf; Mega Raichu Y; Kingambit
+330,Marcelo Langaro,Brazil,4-4,Mega Gardevoir; Mega Pyroar; Sneasler; Whimsicott; Female Indeedee; Basculegion
+331,Fábio Lima,Brazil,4-4,Milotic; Armarouge; Drampa; Female Indeedee; Mega Metagross; Mega Staraptor
+332,Yago simas,Brazil,4-4,Sneasler; Mega Charizard Y; Whimsicott; Basculegion; Kingambit; Mega Salamence
+333,Carlos Matamoros,Costa Rica,4-4,Archaludon; Venusaur; Grimmsnarl; Mega Charizard Y; Pelipper; Garchomp
+334,Luis Miguel Tapia Romero,Peru,4-4,Mega Tyranitar; Basculegion; Mega Meganium; Incineroar; Farigiraf; Excadrill
+335,Ellie Homen,United States,4-4,Sneasler; Kingambit; Mega Garchomp Z; Mega Charizard Y; Basculegion; Whimsicott
+336,Leonardo Coltri,Brazil,4-4,Venusaur; Mega Garchomp Z; Pelipper; Grimmsnarl; Mega Charizard Y; Archaludon
+337,MICHAEL EVARISTO,Brazil,4-4,Mega Golisopod; Grimmsnarl; Archaludon; Female Basculegion; Pelipper; Mega Staraptor
+338,Joel Hernandez-Gonzalez,United States,4-4,Sylveon; Gholdengo; Rillaboom; Mega Raichu Y; Hisuian Arcanine; Mega Staraptor
+339,Robson Hamilton Carréa Filho,Brazil,4-4,Hippowdon; Mega Staraptor; Houndstone; Whimsicott; Kingambit; Mega Glimmora
+340,Rafael Coelho,Brazil,4-4,Sinistcha; Milotic; Mega Tyranitar; Excadrill; Mega Staraptor; Gholdengo
+341,MURILLO PISSETI,Brazil,4-4,Rillaboom; Mega Salamence; Hisuian Arcanine; Mega Raichu Y; Milotic; Sneasler
+342,Gabriel Catanzaro,Brazil,4-4,Hisuian Decidueye; Mega Golisopod; Politoed; Female Indeedee; Archaludon; Hatterene
+343,Juan Velasco,Argentina,4-4,Mega Floette; Basculegion; Garchomp; Mega Charizard Y; Kingambit; Whimsicott
+344,Erica Kameya,Brazil,4-4,Basculegion; Incineroar; Rillaboom; Sneasler; Mega Floette; Mega Salamence
+345,Leonardo Valenzuela,Bolivia,4-4,Mega Metagross; Tsareena; Sableye; Mega Swampert; Archaludon; Pelipper
+346,Felipe Soria,Brazil,4-4,Mega Staraptor; Hisuian Arcanine; Mega Raichu Y; Rillaboom; Gholdengo; Primarina
+347,Bruno Leite,Brazil,4-4,Mega Gardevoir; Mega Charizard Y; Sneasler; Kommo-o; Armarouge; Female Indeedee
+348,Sebastián Mendoza,Paraguay,4-4,Whimsicott; Mega Staraptor; Basculegion; Garchomp; Mega Raichu Y; Kingambit
+349,Leonardo Oliveira,Brazil,4-4,Incineroar; Mega Salamence; Rillaboom; Mega Floette; Basculegion; Sneasler
+350,Cristopher Gonzalez,Chile,4-4,Sneasler; Pelipper; Tsareena; Archaludon; Mega Charizard Y; Mega Swampert
+351,Jose Rodrigo Souza,Brazil,4-4,Indeedee; Mega Metagross; Milotic; Sneasler; Mega Garchomp Z; Hisuian Arcanine
+352,Lucas Almeida,Brazil,4-4,Archaludon; Sneasler; Pelipper; Mega Charizard Y; Mega Swampert; Klefki
+353,Yan Daniel Silva,Brazil,4-4,Kingambit; Mega Froslass; Mega Charizard Y; Sneasler; Garchomp; Whimsicott
+354,Paolo Aguilera,Chile,4-4,Primarina; Gholdengo; Mega Staraptor; Hisuian Arcanine; Rillaboom; Mega Raichu Y
+355,Luciano Riquelme,Chile,4-4,Corviknight; Mega Raichu Y; Incineroar; Mega Floette; Rillaboom; Milotic
+356,Alfonso Esqueda,Mexico,4-4,Archaludon; Venusaur; Pelipper; Mega Charizard Y; Garchomp; Mega Raichu X
+357,RODRIGO PECANHA,Brazil,4-4,Kingambit; Mega Charizard Y; Whimsicott; Garchomp; Basculegion; Glimmora
+358,Dan Kelly,United States,4-4,Rillaboom; Sinistcha; Incineroar; Mega Raichu Y; Mega Delphox; Kommo-o
+359,Ulisses Silva,Brazil,4-4,Torkoal; Sneasler; Garchomp; Female Indeedee; Mega Lopunny; Mega Gardevoir
+360,Fabio Sarabia,Brazil,4-4,Mega Tyranitar; Gholdengo; Sinistcha; Milotic; Mega Staraptor; Excadrill
+361,Gabriel Loureiro,Brazil,4-4,Incineroar; Garchomp; Sylveon; Venusaur; Mega Charizard Y; Toxapex
+362,Lorenzo Tonetti,Brazil,4-4,Garchomp; Sinistcha; Mega Floette; Incineroar; Mega Delphox; Female Indeedee
+363,Ricardo gomes,Brazil,4-4,Archaludon; Mega Charizard Y; Mega Garchomp Z; Grimmsnarl; Pelipper; Venusaur
+364,Victor Rachik,Brazil,4-4,Mega Raichu Y; Farigiraf; Primarina; Golurk; Rillaboom; Incineroar
+365,Emiliano Monteagudo,Uruguay,4-4,Mega Raichu Y; Rillaboom; Milotic; Mega Salamence; Gholdengo; Hisuian Arcanine
+366,Edvaldo de almeida junior,Brazil,4-4,Mega Charizard Y; Glimmora; Mega Floette; Garchomp; Whimsicott; Indeedee
+367,Matheus Schneiger de Lima,Brazil,4-4,Rillaboom; Incineroar; Mega Floette; Mega Garchomp Z; Kingambit; Sneasler
+368,Marco Azevedo,Brazil,4-4,Mega Charizard Y; Milotic; Incineroar; Sneasler; Mega Garchomp Z; Rillaboom
+369,Vinicius Rodrigues do Nascimento,Brazil,4-4,Mega Floette; Aerodactyl; Rillaboom; Gholdengo; Sneasler; Mega Garchomp Z
+370,Christian Barry,Brazil,4-4,Mega Sceptile; Basculegion; Hisuian Arcanine; Low Key Toxtricity; Kingambit; Mega Salamence
+371,Átila Lupim Cruz,Brazil,4-4,Primarina; Mega Camerupt; Mega Raichu Y; Rillaboom; Incineroar; Farigiraf
+372,José Wilton Arruda,Brazil,4-4,Mega Charizard Y; Mega Floette; Incineroar; Whimsicott; Garchomp; Sneasler
+373,Ricardo Gomes,Brazil,4-4,Gholdengo; Sylveon; Volcarona; Mega Salamence; Rillaboom; Mega Raichu Y
+374,Gabriel Marques,Brazil,4-4,Garchomp; Mega Gardevoir; Sneasler; Female Indeedee; Kingambit; Mega Staraptor
+375,Gabriel Roide,Brazil,4-4,Archaludon; Politoed; Espathra; Mega Raichu X; Mega Charizard Y; Venusaur
+376,Pedro Simões,Brazil,4-4,Altaria; Mega Camerupt; Farigiraf; Rillaboom; Mega Raichu Y; Milotic
+377,Matías Díaz,Chile,4-4,Kingambit; Mega Garchomp Z; Basculegion; Mega Charizard Y; Whimsicott; Sneasler
+378,Daniel Barreto,Brazil,4-4,Politoed; Archaludon; Incineroar; Rillaboom; Mega Gengar; Vivillon
+379,Luca Lussignoli,Italy,3-4,Incineroar; Sneasler; Mega Dragonite; Rillaboom; Basculegion; Mega Floette
+380,Rafael Reis,Brazil,3-5,Mega Garchomp Z; Incineroar; Sylveon; Rillaboom; Sneasler; Politoed
+381,Joaquín Ranauro,Argentina,3-3,Mega Raichu Y; Sylveon; Rillaboom; Mega Camerupt; Farigiraf; Incineroar
+382,Wiliam Otto Keltke Santos Junior,Brazil,3-5,Sneasler; Female Indeedee; Torkoal; Armarouge; Mega Absol Z; Primarina
+383,Lucas Lira,Brazil,3-5,Kingambit; Mega Salamence; Whimsicott; Sneasler; Basculegion; Mega Charizard Y
+384,Leonardo Rinaldi,Brazil,3-5,Garchomp; Basculegion; Mega Floette; Mega Dragonite; Sneasler; Kingambit
+385,Rafael Silva,Brazil,3-5,Mega Gengar; Politoed; Archaludon; Mega Raichu X; Sableye; Espathra
+386,Marcos Vieira,Brazil,3-5,Mega Staraptor; Excadrill; Gholdengo; Mega Tyranitar; Sinistcha; Milotic
+387,Fernando Baca,Peru,3-5,Garchomp; Whimsicott; Basculegion; Ditto; Mega Charizard Y; Mega Floette
+388,Pedro Mazuela,Chile,3-5,Sinistcha; Mega Delphox; Mega Floette; Incineroar; Sneasler; Kingambit
+389,Daniel Pacheco,Brazil,3-4,Milotic; Rillaboom; Farigiraf; Mega Gengar; Incineroar; Hippowdon
+390,Yuki Kono,Australia,3-5,Mega Charizard Y; Basculegion; Sneasler; Mega Salamence; Kingambit; Whimsicott
+391,Alexandre Alvim Olivetti,Brazil,3-5,Sneasler; Mega Delphox; Kingambit; Incineroar; Sinistcha; Mega Floette
+392,Mauro Gonzalez,Uruguay,3-5,Incineroar; Farigiraf; Primarina; Mega Camerupt; Mega Raichu Y; Rillaboom
+393,Leonardo Augusti,Brazil,3-3,Mega Staraptor; Excadrill; Sinistcha; Mega Tyranitar; Milotic; Gholdengo
+394,Lucas Mendes,Brazil,3-5,Milotic; Gholdengo; Sinistcha; Excadrill; Mega Staraptor; Mega Tyranitar
+395,Andres Freire,Ecuador,3-3,Sinistcha; Mega Staraptor; Gholdengo; Excadrill; Milotic; Mega Tyranitar
+396,Lucas Oliveira,Brazil,3-3,Mega Garchomp Z; Volcarona; Mega Floette; Gholdengo; Incineroar; Rillaboom
+397,Emilson Soares Mendes Filho,Brazil,3-5,Sinistcha; Mega Floette; Mega Delphox; Sneasler; Incineroar; Kingambit
+398,William Alcântara,Brazil,3-5,Mega Salamence; Rillaboom; Gholdengo; Milotic; Excadrill; Mega Tyranitar
+399,Giovanni Oliveira Jurno,Brazil,3-4,Rillaboom; Mega Garchomp Z; Sneasler; Incineroar; Mega Raichu Y; Gholdengo
+400,Leandro Santos,Brazil,3-5,Gholdengo; Sneasler; Sylveon; Rillaboom; Mega Raichu Y; Armarouge
+401,Fernando Albuquerque,Brazil,3-5,Mega Salamence; Sneasler; Excadrill; Farigiraf; Mega Tyranitar; Rillaboom
+402,Gustavo kengo,Brazil,3-4,Sylveon; Farigiraf; Mega Garchomp Z; Sneasler; Incineroar; Torkoal
+403,Rafael Siguemoto,Brazil,3-5,Pincurchin; Mega Golisopod; Farigiraf; Grimmsnarl; Politoed; Archaludon
+404,Ian Tal,Brazil,3-5,Volcarona; Kingambit; Mega Raichu Y; Rillaboom; Mega Floette; Sneasler
+405,Danny Rios,Colombia,3-5,Female Basculegion; Incineroar; Mega Salamence; Sneasler; Mega Raichu Y; Rillaboom
+406,Luis Covarrubias,Mexico,3-5,Female Indeedee; Sneasler; Mega Lopunny; Armarouge; Kommo-o; Mega Gardevoir
+407,Guilherme Batelli Alarcon Vital,Brazil,3-5,Basculegion; Sneasler; Incineroar; Rillaboom; Mega Floette; Mega Salamence
+408,Yore William Xavier Dos Santos,Brazil,3-4,Farigiraf; Rillaboom; Sneasler; Mega Charizard Y; Garchomp; Mega Froslass
+409,Felipe Zborowski,Brazil,3-5,Basculegion; Mega Gardevoir; Mega Charizard Y; Female Indeedee; Whimsicott; Garchomp
+410,Guilherme Pugliesi Caputi,Brazil,3-5,Tsareena; Archaludon; Mega Swampert; Pelipper; Talonflame; Mega Greninja
+411,André Luiz Lopes,Brazil,3-5,Pelipper; Bellibolt; Mega Swampert; Archaludon; Rillaboom; Mega Sceptile
+412,Augusto Rodrigues Pereira,Brazil,3-5,Pelipper; Mega Garchomp Z; Rillaboom; Archaludon; Mega Golisopod; Grimmsnarl
+413,Jordão Marçal Wolochn,Brazil,3-5,Mega Blaziken; Kingambit; Primarina; Rillaboom; Volcarona; Mega Froslass
+414,Arthur Barbosa,Brazil,3-5,Sylveon; Incineroar; Mega Raichu Y; Mega Camerupt; Farigiraf; Rillaboom
+415,Jamerson Silva,Brazil,3-5,Mega Meganium; Glimmora; Basculegion; Talonflame; Incineroar; Garchomp
+416,Javier Ponce,Chile,3-5,Mega Raichu Y; Kingambit; Whimsicott; Mega Staraptor; Armarouge; Female Indeedee
+417,Luiz Fernando Dutra,Brazil,3-5,Rillaboom; Basculegion; Mega Tyranitar; Mega Salamence; Gholdengo; Sneasler
+418,Bruno Abdalla,Brazil,3-5,Mega Floette; Basculegion; Sneasler; Mega Garchomp Z; Kingambit; Whimsicott
+419,Juan Spinetta,Argentina,3-5,Mega Garchomp Z; Archaludon; Mega Swampert; Pelipper; Overqwil; Grimmsnarl
+420,Orlando Gomes Mariano,Brazil,3-5,Milotic; Dragapult; Mega Staraptor; Female Indeedee; Armarouge; Whimsicott
+421,Érico Nogueira,Brazil,3-5,Mega Delphox; Incineroar; Kingambit; Sneasler; Mega Floette; Sinistcha
+422,Alexsander Franco,Brazil,3-5,Sneasler; Mega Charizard Y; Whimsicott; Basculegion; Kingambit; Garchomp
+423,Lucas Villas Boas,Brazil,3-5,Mega Golisopod; Incineroar; Milotic; Sneasler; Female Indeedee; Hatterene
+424,Rafael da Costa Yoshino,Brazil,3-3,Mega Floette; Rillaboom; Garchomp; Incineroar; Mega Raichu Y; Basculegion
+425,Vitor Serber Silva,Brazil,3-5,Farigiraf; Mega Aerodactyl; Sylveon; Kingambit; Garchomp; Mega Charizard Y
+426,Felipe Avelar,Brazil,3-5,Gholdengo; Milotic; Excadrill; Sinistcha; Mega Staraptor; Mega Tyranitar
+427,Liam Caffrey,United Kingdom,3-5,Kingambit; Rillaboom; Mega Blastoise; Sylveon; Torkoal; Farigiraf
+428,Kevin Valderrama,Colombia,3-5,Sneasler; Hisuian Arcanine; Kingambit; Mega Salamence; Rillaboom; Basculegion
+429,Nicolás Miniero,Argentina,3-4,Sneasler; Mega Dragonite; Kingambit; Mega Gengar; Garchomp; Basculegion
+430,José Neto,Brazil,3-5,Mega Charizard Y; Venusaur; Alolan Ninetales; Mega Raichu Y; Garchomp; Farigiraf
+431,Felipe Ferreira,Brazil,3-3,Primarina; Rillaboom; Mega Staraptor; Volcarona; Mega Raichu Y; Garchomp
+432,Matheus Affonso,Brazil,3-5,Volcarona; Gholdengo; Mega Garchomp Z; Rillaboom; Incineroar; Mega Raichu Y
+433,Junior Gama,Brazil,3-5,Mega Dragonite; Sylveon; Rillaboom; Mega Blaziken; Basculegion; Kingambit
+434,Andrei Fredes,Brazil,3-5,Mega Dragonite; Mega Salamence; Sneasler; Mega Tyranitar; Rillaboom; Excadrill
+435,Rômulo Fagundes Sodré,Brazil,3-5,Archaludon; Female Basculegion; Mega Raichu X; Pelipper; Mega Golisopod; Sneasler
+436,Tianzi Alvarez,Chile,3-5,Mega Gardevoir; Basculegion; Mega Raichu Y; Female Indeedee; Incineroar; Whimsicott
+437,Walter Ezequiel Pandiani,Uruguay,3-5,Rillaboom; Volcarona; Mega Raichu Y; Mega Sharpedo; Milotic; Incineroar
+438,Guilherme Gonçalves,Brazil,3-5,Mega Raichu Y; Rillaboom; Mega Camerupt; Sylveon; Incineroar; Farigiraf
+439,Raphael Pillonato,Brazil,3-5,Whimsicott; Mega Delphox; Garchomp; Kingambit; Mega Staraptor; Glimmora
+440,Gustavo Vargas,Brazil,3-5,Sneasler; Mega Raichu X; Pelipper; Female Basculegion; Archaludon; Mega Scizor
+441,Gabriel Aston,Brazil,3-5,Sinistcha; Mega Floette; Kingambit; Mega Delphox; Sneasler; Incineroar
+442,Gregory Binkley Santos da Rosa,Brazil,3-5,Milotic; Mega Tyranitar; Excadrill; Sinistcha; Gholdengo; Mega Staraptor
+443,Gustavo Massoca,Brazil,3-5,Excadrill; Mega Staraptor; Sinistcha; Mega Tyranitar; Milotic; Gholdengo
+444,Luis Mera,Peru,3-5,Kommo-o; Mega Raichu Y; Mega Salamence; Female Indeedee; Kingambit; Vivillon
+445,André Maske,Brazil,3-5,Milotic; Gholdengo; Sylveon; Mega Tyranitar; Excadrill; Mega Staraptor
+446,André Avelar Landre,Brazil,3-4,Mega Raichu Y; Farigiraf; Primarina; Incineroar; Golurk; Rillaboom
+447,Sergio Igarashi,Brazil,3-5,Mega Garchomp Z; Sneasler; Torkoal; Incineroar; Sylveon; Farigiraf
+448,Diego Francisco,Brazil,3-5,Primarina; Rillaboom; Gholdengo; Mega Raichu Y; Hisuian Arcanine; Mega Staraptor
+449,Gustavo Sanches de Araújo,Brazil,3-5,Gholdengo; Incineroar; Sneasler; Mega Dragonite; Mega Floette; Rillaboom
+450,João Pedro Rigonato Amante,Brazil,3-5,Mega Camerupt; Incineroar; Mega Raichu Y; Farigiraf; Sylveon; Rillaboom
+451,Gabriela Valencia,Chile,3-5,Kingambit; Mega Raichu Y; Mega Staraptor; Armarouge; Whimsicott; Female Indeedee
+452,Diego Brandão Malveira Rentes,Brazil,3-5,Female Indeedee; Mega Lucario Z; Ceruledge; Mega Gardevoir; Torkoal; Sneasler
+453,Pablo Verástegui,Peru,3-4,Venusaur; Garchomp; Incineroar; Sylveon; Farigiraf; Mega Charizard Y
+454,Caio Zambori,Brazil,3-4,Mega Charizard Y; Sneasler; Mega Froslass; Garchomp; Whimsicott; Kingambit
+455,Elias Lorca,Chile,3-5,Kingambit; Rillaboom; Sylveon; Mega Raichu Y; Hisuian Arcanine; Mega Salamence
+456,Otavio Martins,Brazil,3-5,Rillaboom; Mega Salamence; Basculegion; Mega Floette; Incineroar; Sneasler
+457,Gustavo Rufino,Brazil,3-5,Grimmsnarl; Mega Charizard Y; Archaludon; Venusaur; Mega Garchomp Z; Pelipper
+458,Igor Corrêa,Brazil,3-5,Pelipper; Mega Garchomp Z; Basculegion; Rillaboom; Archaludon; Mega Metagross
+459,Marcos Gabriel Barreto,Brazil,3-5,Mega Charizard Y; Garchomp; Sylveon; Farigiraf; Venusaur; Incineroar
+460,Henrique Gomes da Silva Messias,Brazil,3-5,Mega Tyranitar; Whimsicott; Mega Meganium; Tsareena; Gholdengo; Milotic
+461,Carlos Eduardo Crisóstomo da Silva,Brazil,3-5,Mega Raichu Y; Mega Staraptor; Rillaboom; Milotic; Volcarona; Gholdengo
+462,Otavio Fernandes,Brazil,3-5,Sneasler; Kingambit; Whimsicott; Mega Charizard Y; Mega Salamence; Basculegion
+463,Gustavo Barboza,Brazil,3-5,Politoed; Archaludon; Rillaboom; Incineroar; Mega Froslass; Mega Gengar
+464,gabriel romero,Brazil,3-5,Sneasler; Whimsicott; Incineroar; Kingambit; Mega Charizard Y; Mega Raichu X
+465,Miguel Rayan de Andrade e Silva dos Reis,Brazil,3-5,Rillaboom; Volcarona; Mega Garchomp Z; Sylveon; Basculegion; Mega Raichu Y
+466,Leonardo Derigi,Brazil,3-5,Sneasler; Mega Raichu X; Female Basculegion; Mega Golisopod; Pelipper; Archaludon
+467,Douglas Goltz Bernucio mendes,Brazil,3-5,Hisuian Arcanine; Rillaboom; Primarina; Mega Staraptor; Gholdengo; Mega Raichu Y
+468,David Pereira Guedes Ferreira,Brazil,3-5,Mega Swampert; Female Indeedee; Pelipper; Kingambit; Sinistcha; Archaludon
+469,Diego Mejía,Guatemala,3-5,Kingambit; Garchomp; Mega Floette; Basculegion; Mega Charizard Y; Whimsicott
+470,Samuel Matos,Brazil,3-5,Venusaur; Pelipper; Mega Golisopod; Grimmsnarl; Archaludon; Mega Charizard Y
+471,Isadora Cristina Da Silva Salas,Brazil,3-5,Basculegion; Mega Salamence; Kingambit; Mega Floette; Sneasler; Indeedee
+472,Alessandro Brito,Brazil,3-5,Hatterene; Farigiraf; Drampa; Kingambit; Mega Camerupt; Female Indeedee
+473,Eugenia Salomón,Uruguay,3-5,Rillaboom; Gholdengo; Mega Staraptor; Hisuian Arcanine; Mega Raichu Y; Primarina
+474,Felipe Pinheiro de Souza,Brazil,3-5,Pelipper; Sableye; Sinistcha; Gholdengo; Archaludon; Sneasler
+475,PAULO HENRIQUE ALVES MEZENCIO,Brazil,3-5,Armarouge; Hatterene; Mega Salamence; Sneasler; Mega Golisopod; Female Indeedee
+476,Ami Morais,Brazil,3-5,Mega Raichu Y; Hisuian Arcanine; Mega Dragonite; Rillaboom; Annihilape; Gholdengo
+477,Rafael Hiroyuki Kanomata,Brazil,3-5,Rillaboom; Garchomp; Mega Salamence; Mega Glimmora; Kingambit; Volcarona
+478,André Braga Alvino,Brazil,3-5,Gholdengo; Wash Rotom; Paldean Tauros Blaze Breed; Female Indeedee; Mega Tyranitar; Mega Gardevoir
+479,Rafael Villela da Silva,Brazil,3-5,Rillaboom; Sylveon; Farigiraf; Mega Raichu Y; Mega Camerupt; Incineroar
+480,Eduardo Sanchez,Argentina,3-5,Sableye; Mega Raichu Y; Mega Staraptor; Rillaboom; Inteleon; Kingambit
+481,Fernando Miguel,Brazil,3-5,Incineroar; Mega Gardevoir; Gholdengo; Mega Salamence; Female Indeedee; Sneasler
+482,Guilherme Eirale,Brazil,3-5,Rillaboom; Mega Staraptor; Incineroar; Mega Garchomp Z; Volcarona; Gholdengo
+483,Lucas Cintra,Brazil,3-5,Farigiraf; Rillaboom; Mega Camerupt; Mega Raichu Y; Incineroar; Sylveon
+484,Thiago Kondo Sigolini,Brazil,3-5,Mega Garchomp Z; Incineroar; Archaludon; Pelipper; Mega Charizard Y; Rillaboom
+485,Taiki Onishi,Brazil,3-5,Incineroar; Kingambit; Mega Delphox; Mega Floette; Sinistcha; Sneasler
+486,Douglas Martins,Brazil,3-5,Mega Charizard Y; Mega Aerodactyl; Kingambit; Farigiraf; Garchomp; Sylveon
+487,Gabriel Marçal,Brazil,3-3,Kingambit; Rillaboom; Mega Garchomp; Mega Floette; Incineroar; Sneasler
+488,Gustavo Palma,Brazil,3-5,Mega Salamence; Vivillon; Mega Lopunny; Sneasler; Clefable; Kingambit
+489,Leonardo Pereira,Brazil,3-5,Excadrill; Sinistcha; Mega Staraptor; Milotic; Gholdengo; Mega Tyranitar
+490,Antonio Vitor,Brazil,3-5,Milotic; Mega Garchomp Z; Rillaboom; Gholdengo; Incineroar; Sneasler
+491,Felipe Marcondes,Brazil,3-5,Sneasler; Mega Golisopod; Pelipper; Archaludon; Mega Salamence; Female Basculegion
+492,Bruno Cotrim,Brazil,2-4,Mega Delphox; Metagross; Mega Floette; Incineroar; Sinistcha; Garchomp
+493,Eduardo Leite,Brazil,2-4,Mega Charizard Y; Archaludon; Mega Swampert; Pelipper; Venusaur; Grimmsnarl
+494,Erich Schrader,United States,2-3,Female Indeedee; Mega Charizard Y; Mega Alakazam; Sneasler; Kingambit; Milotic
+495,Christopher Silva Aguiar,Brazil,2-3,Politoed; Mega Froslass; Mega Gengar; Archaludon; Incineroar; Rillaboom
+496,Renato Spinassi,Brazil,2-4,Archaludon; Pelipper; Mega Floette; Sneasler; Indeedee; Garchomp
+497,Bruno Ayres,Brazil,2-3,Gholdengo; Sinistcha; Tyranitar; Mega Glimmora; Mega Staraptor; Primarina
+498,Vítor Manoel Rosa,Brazil,2-4,Mega Feraligatr; Garchomp; Sneasler; Whimsicott; Mega Charizard Y; Kingambit
+499,Alisson de Oliveira Sanches,Brazil,2-4,Milotic; Garchomp; Mega Staraptor; Mega Tyranitar; Rillaboom; Gholdengo
+500,Anderson S Cunha,Brazil,2-3,Basculegion; Mega Meganium; Kingambit; Aerodactyl; Farigiraf; Sneasler
+501,lucas menucelli jacob,Brazil,2-4,Garchomp; Farigiraf; Sylveon; Venusaur; Incineroar; Mega Charizard Y
+502,Javier Valdés,Chile,2-4,Armarouge; Orthworm; Sableye; Female Indeedee; Mega Blastoise; Drampa
+503,Chang Liang,Chile,2-4,Archaludon; Mega Charizard Y; Venusaur; Mega Garchomp Z; Grimmsnarl; Politoed
+504,Márcio Manfredi Gomes Junior,Brazil,2-3,Milotic; Mega Gardevoir; Incineroar; Mega Tyranitar; Female Indeedee; Excadrill
+505,Alexandre Aniceski dos Santos,Brazil,2-3,Sneasler; Mega Charizard Y; Primarina; Rillaboom; Whimsicott; Mega Glimmora
+506,Rafael Sant'Anna,Brazil,2-4,Gholdengo; Mega Tyranitar; Sinistcha; Milotic; Mega Staraptor; Excadrill
+507,Leandro Pezán,Peru,2-4,Rillaboom; Mega Raichu Y; Hisuian Arcanine; Sneasler; Kingambit; Mega Salamence
+508,Lyn Mota Pérez,Brazil,2-4,Sneasler; Female Indeedee; Kingambit; Mega Salamence; Mega Gardevoir; Incineroar
+509,Thiago Chincharo Laranjeira,Brazil,2-4,Mega Raichu X; Mega Golisopod; Sneasler; Female Basculegion; Pelipper; Archaludon
+510,Carlos Rebolo,Brazil,2-4,Volcarona; Mega Raichu X; Sneasler; Rillaboom; Mega Froslass; Kingambit
+511,Daniel Duarte,Brazil,2-3,Mega Raichu X; Pelipper; Mega Golisopod; Female Basculegion; Sneasler; Archaludon
+512,Caio Koichi,Brazil,2-6,Rillaboom; Mega Camerupt; Sylveon; Farigiraf; Incineroar; Mega Raichu Y
+513,Gabriel Souza,Brazil,2-4,Mega Raichu Y; Whimsicott; Mega Charizard Y; Garchomp; Sneasler; Milotic
+514,Bruno Rebello,Brazil,2-3,Mega Charizard Y; Sneasler; Mega Garchomp Z; Gholdengo; Incineroar; Whimsicott
+515,Rafael Martin,Brazil,2-4,Mega Garchomp Z; Sneasler; Pelipper; Archaludon; Mega Raichu Y; Rillaboom
+516,Daniel Santos,Brazil,2-5,Sneasler; Mega Charizard Y; Whimsicott; Garchomp; Mega Froslass; Kingambit
+517,Jesús Rosario,Chile,2-6,Mega Raichu Y; Sableye; Mega Staraptor; Pelipper; Rillaboom; Archaludon
+518,FABIO Ricardo Sanches FAVORITO,Brazil,2-6,Farigiraf; Mega Raichu Y; Incineroar; Primarina; Rillaboom; Mega Camerupt
+519,Felipe Mayer Mariotto Toniolo,Brazil,2-4,Excadrill; Sinistcha; Gholdengo; Milotic; Mega Staraptor; Mega Tyranitar
+520,João Pedro Panhozzi Viana,Brazil,2-4,Excadrill; Sylveon; Mega Salamence; Kingambit; Mega Tyranitar; Milotic
+521,Orleani Ramos,Brazil,2-6,Mega Staraptor; Rillaboom; Hisuian Arcanine; Gholdengo; Mega Raichu Y; Sylveon
+522,Mikael Rutkowski,Brazil,2-6,Pelipper; Female Basculegion; Mega Golisopod; Sneasler; Mega Raichu X; Archaludon
+523,Eduardo Oliveira,Brazil,2-5,Milotic; Mega Tyranitar; Excadrill; Mega Staraptor; Gholdengo; Sinistcha
+524,Antonio Carlos Tucci Thiesen,Brazil,2-3,Whimsicott; Mega Staraptor; Excadrill; Gholdengo; Milotic; Mega Tyranitar
+525,Jorge Lucas Pires,Brazil,2-3,Pelipper; Archaludon; Mega Golisopod; Female Basculegion; Mega Raichu X; Sneasler
+526,Sliman Ziyech,Netherlands,2-5,Basculegion; Kleavor; Mega Metagross; Mega Raichu Y; Whimsicott; Kingambit
+527,Guilherme Cunha,Brazil,2-6,Mega Raichu Y; Kingambit; Whimsicott; Gliscor; Mega Charizard Y; Garchomp
+528,Gwenn Cox,United States,2-6,Farigiraf; Sylveon; Mega Aerodactyl; Mega Charizard Y; Kingambit; Garchomp
+529,Rafael Kushida Schilling,Brazil,2-6,Ninetales; Venusaur; Tyranitar; Orthworm; Mega Dragonite; Garchomp
+530,Tomaz Gutsch Zobaran,Brazil,2-3,Rillaboom; Dragapult; Hippowdon; Mega Gengar; Kingambit; Incineroar
+531,Joao Vitor Andrade Paixao,Brazil,2-5,Basculegion; Rillaboom; Mega Floette; Sneasler; Mega Salamence; Incineroar
+532,Felipe Oliveira,Brazil,2-6,Espathra; Politoed; Archaludon; Mega Raichu X; Sneasler; Mega Dragonite
+533,Leonardo Damasceno,Brazil,2-4,Rillaboom; Garchomp; Kingambit; Mega Salamence; Mega Glimmora; Volcarona
+534,Diogo Antunes,Brazil,2-4,Primarina; Mega Raichu Y; Rillaboom; Hisuian Arcanine; Gholdengo; Mega Staraptor
+535,Ezequiel Kupferberg,Argentina,2-5,Mega Salamence; Milotic; Gholdengo; Hisuian Arcanine; Mega Raichu Y; Rillaboom
+536,Julian Martinez,Argentina,2-3,Kingambit; Mega Garchomp; Incineroar; Sneasler; Rillaboom; Mega Floette
+537,Fernando Giacomini Ferreira,Brazil,2-6,Primarina; Gholdengo; Mega Raichu Y; Hisuian Arcanine; Mega Staraptor; Rillaboom
+538,Ian Monsalves Fuentes,Chile,2-6,Sneasler; Mega Charizard Y; Whimsicott; Basculegion; Garchomp; Kingambit
+539,Eric Gomes,Brazil,2-4,Sneasler; Incineroar; Mega Salamence; Kingambit; Mega Froslass; Basculegion
+540,Murilo Valgas,Brazil,2-6,Gholdengo; Mega Garchomp Z; Volcarona; Incineroar; Rillaboom; Mega Raichu Y
+541,Alejandro Wurm,Uruguay,2-6,Mega Salamence; Rillaboom; Gholdengo; Hisuian Arcanine; Milotic; Mega Raichu Y
+542,Danilo Santos,Brazil,2-6,Archaludon; Mega Staraptor; Farigiraf; Mega Charizard Y; Sylveon; Sinistcha
+543,Paulo Grego,Brazil,2-6,Mega Raichu Y; Whimsicott; Sneasler; Hisuian Typhlosion; Mega Feraligatr; Farigiraf
+544,Ramon Batista,Brazil,2-6,Mega Dragonite; Gholdengo; Mega Floette; Incineroar; Sneasler; Rillaboom
+545,Manuel Urbano,Argentina,2-6,Farigiraf; Garchomp; Venusaur; Incineroar; Sylveon; Mega Charizard Y
+546,Rafael Carvalho,Brazil,2-6,Excadrill; Milotic; Mega Tyranitar; Mega Staraptor; Sinistcha; Gholdengo
+547,Teldo Kasper Neto,Brazil,2-3,Sneasler; Kingambit; Incineroar; Sinistcha; Mega Floette; Mega Delphox
+548,Haritz Ormazabal,Brazil,2-4,Mega Tyranitar; Excadrill; Sinistcha; Milotic; Mega Staraptor; Gholdengo
+549,Marcelo Fraga,Brazil,2-4,Grimmsnarl; Mega Garchomp Z; Archaludon; Pelipper; Mega Charizard Y; Venusaur
+550,Mert Akanay,Türkiye,2-6,Politoed; Mega Gengar; Mr. Mime; Archaludon; Rillaboom; Incineroar
+551,Bruno Edmur da Silva,Brazil,2-6,Mega Charizard Y; Rillaboom; Sylveon; Farigiraf; Incineroar; Mega Raichu Y
+552,Arthur Pescuma,Brazil,2-4,Hatterene; Mega Mawile; Armarouge; Sirfetch'd; Female Indeedee; Torkoal
+553,Giovanni Sbrissa,Brazil,2-6,Pelipper; Venusaur; Mega Charizard Y; Garchomp; Archaludon; Grimmsnarl
+554,Gianfranco De Vettori Ponce,Peru,2-3,Kingambit; Hisuian Arcanine; Mega Salamence; Rillaboom; Sneasler; Mega Raichu Y
+555,Italo Dias da Costa,Brazil,2-3,Mega Tyranitar; Pelipper; Mega Golisopod; Milotic; Sinistcha; Archaludon
+556,Rafael Farias Fialho,Brazil,2-6,Kingambit; Garchomp; Mega Froslass; Sneasler; Mega Charizard Y; Whimsicott
+557,Luca Ferro Oliveira,Brazil,2-6,Sylveon; Sneasler; Basculegion; Mega Dragonite; Rillaboom; Kingambit
+558,Consuelo Manzano,Chile,2-6,Farigiraf; Kingambit; Mega Staraptor; Hisuian Arcanine; Sylveon; Mega Raichu Y
+559,Javier Villouta,Chile,2-6,Mega Staraptor; Mega Charizard Y; Garchomp; Glimmora; Indeedee; Whimsicott
+560,Victor Hugo Macedo Acuna,Brazil,2-6,Basculegion; Whimsicott; Mega Salamence; Kingambit; Mega Charizard Y; Sneasler
+561,Vitor Kawazoe,Brazil,2-6,Mega Raichu Y; Rillaboom; Primarina; Gholdengo; Mega Staraptor; Hisuian Arcanine
+562,aref mehmari chucri,Brazil,2-6,Garchomp; Farigiraf; Venusaur; Sylveon; Mega Charizard Y; Incineroar
+563,sebastian villada,Colombia,2-6,Sylveon; Mega Salamence; Rillaboom; Hisuian Arcanine; Sinistcha; Gholdengo
+564,Fábio Pagin Barbosa Rios,Brazil,2-6,Kingambit; Garchomp; Mega Salamence; Volcarona; Mega Floette; Rillaboom
+565,Larissa Monteiro,Brazil,2-6,Mega Pyroar; Kingambit; Farigiraf; Pincurchin; Whimsicott; Mega Ampharos
+566,Rodrigo Jesus,Brazil,2-6,Mega Froslass; Sneasler; Garchomp; Whimsicott; Kingambit; Mega Charizard Y
+567,Rafael Stefano Dias,Brazil,2-6,Incineroar; Mega Garchomp Z; Sneasler; Kingambit; Mega Dragonite; Rillaboom
+568,Elvis Xavier,Brazil,2-6,Rillaboom; Mega Salamence; Basculegion; Kingambit; Mega Floette; Incineroar
+569,Matheus Vasconcellos,Brazil,2-6,Excadrill; Milotic; Gholdengo; Mega Tyranitar; Mega Staraptor; Sinistcha
+570,Miguel Nascimento,Brazil,2-6,Pelipper; Mega Lucario Z; Rillaboom; Mega Golisopod; Incineroar; Archaludon
+571,Eirik Pomponio,Brazil,2-6,Politoed; Archaludon; Hatterene; Mega Chesnaught; Farigiraf; Kingambit
+572,Gustavo Zanfra,Brazil,2-6,Incineroar; Mega Raichu Y; Milotic; Sneasler; Rillaboom; Mega Garchomp
+573,Bruno Costa,Brazil,1-1,Rillaboom; Sneasler; Incineroar; Mega Salamence; Gholdengo; Mega Floette
+574,Ísis Vieira,Brazil,1-3,Kingambit; Mega Charizard Y; Rillaboom; Farigiraf; Sylveon; Mega Aerodactyl
+575,miguel esh barbosa,Brazil,1-3,Hisuian Arcanine; Mega Lucario Z; Primarina; Mega Raichu Y; Dragapult; Rillaboom
+576,Gabriel Rigo,Brazil,1-3,Primarina; Mega Raichu Y; Mega Camerupt; Farigiraf; Rillaboom; Incineroar
+577,Thalles Rocha Palmarim Augusto,Brazil,1-3,Mega Aerodactyl; Farigiraf; Sylveon; Mega Charizard Y; Kingambit; Garchomp
+578,Bruno Baptista Francisco,Brazil,1-3,Sneasler; Whimsicott; Mega Charizard Y; Basculegion; Garchomp; Kingambit
+579,Khalil Hoggui,France,1-3,Rillaboom; Sinistcha; Politoed; Archaludon; Mega Gengar; Incineroar
+580,Derek Alves,Brazil,1-3,Sneasler; Incineroar; Sinistcha; Mega Floette; Kingambit; Mega Delphox
+581,Tomás Da Cruz,Brazil,1-3,Mega Staraptor; Gholdengo; Hisuian Arcanine; Mega Raichu Y; Rillaboom; Primarina
+582,Rodrigo Serafim,Brazil,1-3,Mega Staraptor; Incineroar; Gholdengo; Primarina; Mega Raichu Y; Rillaboom
+583,Johann Duarte,Paraguay,1-3,Gholdengo; Clefable; Excadrill; Mega Tyranitar; Sneasler; Mega Salamence
+584,Julio Montalvão,Brazil,1-4,Mega Gardevoir; Mega Tyranitar; Sneasler; Female Indeedee; Gholdengo; Excadrill
+585,Nick Navarre,United States,1-4,Klefki; Garchomp; Volcarona; Archaludon; Mega Salamence; Mega Glimmora
+586,Luka Fialho,Brazil,1-4,Hisuian Arcanine; Toxapex; Arboliva; Mega Staraptor; Sylveon; Mega Delphox
+587,Henrique Sato,Brazil,1-4,Clefable; Rillaboom; Incineroar; Mega Gengar; Pelipper; Hisuian Zoroark
+588,Caio Gabriel Gonçalves Barbalho,Brazil,1-5,Kingambit; Mega Froslass; Rillaboom; Hisuian Arcanine; Mega Raichu Y; Sneasler
+589,Bruno Fernandes Ramos,Brazil,1-3,Incineroar; Mega Staraptor; Rillaboom; Mega Glimmora; Basculegion; Whimsicott
+590,Pedro Carmo,Brazil,1-3,Primarina; Mega Staraptor; Hisuian Arcanine; Rillaboom; Gholdengo; Mega Raichu Y
+591,Bianca Karpfenstein,Brazil,1-3,Steelix; Mega Gengar; Drampa; Mega Tyranitar; Milotic; Mega Charizard Y
+592,Enrico Antonini,Brazil,1-3,Gholdengo; Milotic; Mega Tyranitar; Excadrill; Mega Staraptor; Sinistcha
+593,Victor Hugo da Silva Cruzeiro,Brazil,1-4,Sneasler; Whimsicott; Kingambit; Basculegion; Garchomp; Mega Charizard Y
+594,Lucas Ferraro,Argentina,1-4,Kingambit; Mega Charizard Y; Garchomp; Farigiraf; Mega Aerodactyl; Sylveon
+595,Sergio Filho,Brazil,1-4,Gholdengo; Excadrill; Mega Staraptor; Mega Tyranitar; Sinistcha; Milotic
+596,MATHEUS PIZAPIO DA SILVA,Brazil,1-4,Incineroar; Mega Swampert; Archaludon; Mega Charizard Y; Pelipper; Venusaur
+597,Alvaro Blanco,Paraguay,1-5,Talonflame; Female Indeedee; Armarouge; Kommo-o; Sneasler; Mega Gardevoir
+598,Bernardo Mourão Generoso Jaques,Brazil,1-5,Archaludon; Sneasler; Pelipper; Mega Golisopod; Mega Raichu X; Female Basculegion
+599,Vitor Lima,Brazil,1-5,Mega Garchomp Z; Sneasler; Incineroar; Rillaboom; Mega Raichu Y; Corviknight
+600,Juliana Gondim,Brazil,1-4,Excadrill; Milotic; Gholdengo; Mega Tyranitar; Sinistcha; Mega Staraptor
+601,GABRIEL RIBEIRO,Brazil,1-3,Kommo-o; Whimsicott; Armarouge; Mega Salamence; Indeedee; Mega Metagross
+602,Lucas Martinez,Brazil,1-3,Mega Floette; Garchomp; Talonflame; Mega Delphox; Basculegion; Indeedee
+603,Allan Molina do Amaral,Brazil,1-7,Rillaboom; Basculegion; Mega Salamence; Mega Floette; Incineroar; Sneasler
+604,Isabel Lim,Singapore,1-5,Incineroar; Sinistcha; Mega Floette; Mega Delphox; Garchomp; Female Indeedee
+605,Vitor Leite,Brazil,1-5,Sneasler; Mega Tyranitar; Rillaboom; Milotic; Excadrill; Farigiraf
+606,Ezequiel Jerez,Argentina,1-4,Mega Floette; Mega Salamence; Incineroar; Basculegion; Rillaboom; Sneasler
+607,Nivaldo Araujo,Brazil,1-4,Garchomp; Mega Delphox; Mega Floette; Incineroar; Sinistcha; Female Indeedee
+608,Iga Raczyńska,Poland,1-4,Excadrill; Mega Staraptor; Gholdengo; Milotic; Sinistcha; Mega Tyranitar
+609,Janaina Rosa,Brazil,1-7,Mega Golisopod; Mega Swampert; Pelipper; Sneasler; Farigiraf; Archaludon
+610,Daniel Prado,Brazil,1-5,Sneasler; Basculegion; Mega Charizard Y; Kingambit; Garchomp; Whimsicott
+611,Reginaldo Valdir da Silva,Brazil,1-7,Wash Rotom; Rillaboom; Incineroar; Gholdengo; Sylveon; Mega Salamence
+612,Kauan Sforzi,Brazil,1-7,Gholdengo; Mega Salamence; Drampa; Toxapex; Mega Floette; Blaziken
+613,Wellington Alcantara,Brazil,1-4,Sylveon; Rillaboom; Mega Salamence; Pelipper; Sableye; Mega Lucario Z
+614,Vinicius Oliveira,Brazil,1-6,Alolan Ninetales; Hatterene; Female Indeedee; Dragonite; Mega Gardevoir; Torkoal
+615,Luis Mendioroz,Argentina,1-5,Mega Charizard Y; Kingambit; Rillaboom; Mega Metagross; Sneasler; Whimsicott
+616,Enrique Silva,Chile,1-7,Mega Garchomp Z; Incineroar; Mega Raichu Y; Gholdengo; Volcarona; Rillaboom
+617,Felipe do Quental,Brazil,1-6,Mega Drampa; Farigiraf; Sinistcha; Mega Golurk; Kingambit; Incineroar
+618,Joaquin Domingual,Chile,1-7,Sneasler; Basculegion; Mega Charizard Y; Whimsicott; Mega Salamence; Kingambit
+619,Eric Nascimento,Brazil,1-7,Kingambit; Sinistcha; Mega Blastoise; Sneasler; Mega Delphox; Incineroar
+620,Fernando Martins,Brazil,1-6,Excadrill; Mega Salamence; Sneasler; Rillaboom; Volcarona; Mega Tyranitar
+621,Fillipe Sá,Brazil,1-7,Mega Froslass; Incineroar; Sneasler; Toxapex; Garchomp; Kingambit
+622,Raphael Scentinela,Brazil,0-1,Mega Garchomp Z; Archaludon; Venusaur; Grimmsnarl; Pelipper; Mega Charizard Y
+623,Jonathan Josue Barradas Ruiz,Mexico,0-1,Kommo-o; Kingambit; Mega Glimmora; Rillaboom; Volcarona; Farigiraf
+624,Ioannis Berikakis,Greece,0-1,Incineroar; Female Indeedee; Armarouge; Torkoal; Mega Mawile; Hatterene
+625,Lucas Ribeiro,Brazil,0-1,Sneasler; Basculegion; Incineroar; Mega Floette; Mega Salamence; Rillaboom
+626,Francisco Alca Chacon,Peru,0-1,Rillaboom; Basculegion; Mega Garchomp Z; Volcarona; Incineroar; Mega Raichu Y
+627,Patrick Cheng,Canada,0-1,Mega Gardevoir; Hatterene; Mega Lopunny; Meowscarada; Vaporeon; Mega Delphox
+628,Gabriel Drumond,Brazil,0-1,Rillaboom; Gholdengo; Excadrill; Mega Tyranitar; Mega Salamence; Annihilape
+629,Sávio Lima Soares,Brazil,0-1,Incineroar; Mega Dragonite; Kingambit; Basculegion; Rillaboom; Sneasler
+630,Gustavo Nunes Moreno,Brazil,0-2,Incineroar; Vivillon; Politoed; Mega Gengar; Archaludon; Rillaboom
+631,Edson Vinicius,Brazil,0-3,Incineroar; Mega Floette; Mega Delphox; Kingambit; Sinistcha; Sneasler
+632,Jean Cláudio Martinez Gomes,Brazil,0-4,Sneasler; Incineroar; Sinistcha; Mega Blastoise; Mega Delphox; Kingambit
+633,Gabriel Menegon,Brazil,0-3,Mega Raichu Y; Gholdengo; Volcarona; Rillaboom; Incineroar; Mega Garchomp Z
+634,Victor Meriño,Chile,0-4,Sneasler; Basculegion; Archaludon; Mega Salamence; Politoed; Grimmsnarl
+635,Bruno Colisse,Brazil,0-6,Female Indeedee; Mega Blastoise; Incineroar; Sinistcha; Rillaboom; Mega Greninja
+636,LUCAS DE MELO,Brazil,0-5,Mega Glimmora; Volcarona; Rillaboom; Mega Garchomp Z; Grimmsnarl; Basculegion
+637,Matheus Carvalho,Brazil,0-3,Whimsicott; Gholdengo; Incineroar; Rillaboom; Mega Garchomp Z; Mega Floette
+638,Danilo Martins,Brazil,0-3,Mega Gengar; Dragonite; Scrafty; Incineroar; Snorlax; Rillaboom
+639,Francisco Gribaudo,Argentina,0-3,Kingambit; Garchomp; Mega Charizard Y; Sneasler; Basculegion; Whimsicott
+640,Henrique Alexandrini,Brazil,0-4,Mega Mawile; Farigiraf; Archaludon; Pelipper; Mega Swampert; Incineroar
+641,Lucas Silva,Brazil,0-4,Rillaboom; Gholdengo; Kingambit; Incineroar; Mega Salamence; Sneasler
+642,Francisco Leite,Brazil,0-4,Mega Delphox; Incineroar; Mega Floette; Kingambit; Sinistcha; Sneasler
+643,Emily Vieira,Brazil,0-5,Venusaur; Mega Gardevoir; Female Indeedee; Sneasler; Basculegion; Mega Charizard Y
+644,Rafael Luzetti,Brazil,0-5,Rillaboom; Mega Raichu Y; Gholdengo; Sneasler; Mega Floette; Incineroar
+645,Paula Oyarzún,Chile,0-5,Basculegion; Mega Salamence; Kingambit; Sneasler; Mega Charizard Y; Whimsicott
+646,Artur Féres,Brazil,0-4,Mega Salamence; Basculegion; Incineroar; Mega Raichu Y; Volcarona; Rillaboom
+647,Rodrigo Malhada,Brazil,0-4,Sinistcha; Gholdengo; Mega Staraptor; Mega Tyranitar; Milotic; Excadrill
+648,Renata Eskiavetty,Chile,0-6,Hisuian Arcanine; Kingambit; Mega Raichu Y; Sylveon; Farigiraf; Mega Salamence
+649,Bárbara Pais,Brazil,0-5,Torkoal; Female Indeedee; Basculegion; Mega Chandelure; Hatterene; Sneasler
+650,Nick Pereira,Brazil,0-3,Milotic; Mega Baxcalibur; Rillaboom; Gholdengo; Incineroar; Mega Floette
+651,jesus Inostroza,Chile,0-3,Mega Dragonite; Mega Charizard X; Whimsicott; Hisuian Zoroark; Sneasler; Gyarados
+652,Joao Pedro Oliveira Schopf,Brazil,0-4,Mega Salamence; Gholdengo; Incineroar; Mega Raichu Y; Rillaboom; Primarina
