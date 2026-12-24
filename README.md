@@ -1,6 +1,6 @@
-# PikaAI: Pokemon Battle Assistant with RAG + LoRA
+# PikaAI: Pokemon Battle Assistant with RAG + Deep Learning
 
-> A competitive Pokemon VGC doubles battle assistant combining Retrieval-Augmented Generation (RAG) with LoRA fine-tuning.
+> A competitive Pokemon VGC doubles battle assistant combining Retrieval-Augmented Generation (RAG) with a PyTorch deep learning model for VGC move reasoning.
 
 ## Architecture Overview
 
@@ -19,13 +19,14 @@
 │                                                  │              │
 │                                                  ▼              │
 │  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐       │
-│  │   LoRA       │◀───│  Generator   │◀───│  Retriever   │       │
-│  │  Adapter     │    │  (LLM +      │    │  (Embedding  │       │
-│  │              │    │   Context)   │    │   + Search)  │       │
-│  └──────────────┘    └──────────────┘    └──────────────┘       │
-│        ▲                                       │                │
-│        │                                       │                │
-│        └───────────────────────────────────────┘                │
+│  │   Deep       │◀───│  Generator   │◀───│  Retriever   │       │
+│  │  Learning    │    │  (LLM +      │    │  (Embedding  │       │
+│  │  Model       │    │   Context)   │    │   + Search)  │       │
+│  │  (PyTorch)   │    └──────────────┘    └──────────────┘       │
+│  └──────────────┘           ▲                │                │
+│        ▲                    │                │                │
+│        │                    │                │                │
+│        └────────────────────┴────────────────┘                │
 │                              │                                  │
 │                              ▼                                  │
 │                    ┌──────────────────┐                         │
@@ -61,12 +62,13 @@
   - Streaming response support
   - Token counting and context window management
 
-### 3. LoRA Training (`src/training/train_lora.py`) ⏳ **PLANNED**
-- *Empty file — needs implementation*
-- Fine-tunes base models (Llama-3.2, Mistral, etc.) on Pokemon data
-- PEFT/LoRA configuration with configurable rank, alpha, dropout
-- Supports 4-bit/8-bit quantization via bitsandbytes
-- Weights & Biases integration for experiment tracking
+### 3. Deep Learning Model (`src/models/`) 🚧 **SKELETON**
+- **VGC Move Reasoning Model** (`vgc_move_model.py`): *Skeleton only — PyTorch `nn.Module` that takes an encoded VGC battle state and outputs move/switch/target recommendations.*
+  - Replaces the previous LoRA fine-tuning approach with a task-specific deep network.
+  - The RAG chatbot can call this model and retrieve its output as part of the generated response.
+  - Configurable input dimension, action space, hidden width, layers, and dropout.
+- Trained on `data/training/clean_turns.jsonl` (ChatML battle-strategy turns).
+- Configuration-driven via `configs/training_config.yaml`.
 
 ### 4. Chat Interface (`src/inference/chat_bot.py`) ⏳ **PLANNED**
 - *Empty file — needs implementation*
@@ -117,14 +119,11 @@ This will:
 
 Handled automatically during ingestion — the collection is created on first run.
 
-### Train LoRA Adapter
+### Train Deep Learning Model
 
 *Coming soon*
 
-```bash
-# TBD
-python -m src.training.train_lora
-```
+The training entry point for the PyTorch VGC move-reasoning model will live under `src/training/` and will train on `data/training/clean_turns.jsonl` using `configs/training_config.yaml`. The RAG chatbot can then call the trained model and retrieve its output during responses.
 
 ### Run Chatbot
 
@@ -139,9 +138,9 @@ python -m src.inference.chat_bot
 
 ```
 pikaai/
-├── configs/
-│   ├── training_config.yaml      # LoRA training config template (empty)
-│   └── ragn_config.yaml          # Vector DB & embedding config ✅ configured
+│   ├── configs/
+│   │   ├── training_config.yaml      # Deep learning training config ✅ configured
+│   │   └── ragn_config.yaml          # Vector DB & embedding config ✅ configured
 ├── data/
 │   ├── raw/                      # Raw Pokepaste CSVs ✅ present
 │   │   └── pokepastes/
@@ -149,7 +148,7 @@ pikaai/
 │   │       ├── VGCPastes Repository - Champions M-B.csv
 │   │       └── VGCPastes Repository - Champions M-C.csv
 │   ├── ingested_files.json       # Ingestion state tracking ✅ auto-generated
-│   └── training/                 # Training data for LoRA (empty)
+│   └── training/                 # Training data for deep model (ChatML turns)
 │       └── clean_turns.jsonl
 ├── notebooks/
 │   ├── 01_data_exploration.ipynb # Data exploration and analysis (stub)
@@ -158,13 +157,16 @@ pikaai/
 │   ├── __init__.py
 │   ├── data/
 │   │   ├── __init__.py
-│   │   └── ingest.py             # ✅ Full Pokepaste CSV ingestion + Qdrant (other sources: stubs)
+│   │   └── ingest.py             # ✅ Full Pokepaste CSV ingestion + Qdrant (rulebooks done; tournaments/strategy: stubs)
+│   ├── models/
+│   │   ├── __init__.py           # 🚧 Skeleton — VGC deep learning move-reasoning model (replaces LoRA)
+│   │   └── vgc_move_model.py     # 🚧 Skeleton — PyTorch nn.Module for move/switch/target reasoning
 │   ├── rag/
 │   │   ├── __init__.py
 │   │   ├── retriever.py          # 🚧 Empty — needs implementation
 │   │   └── generator.py          # 🚧 Empty — needs implementation
 │   ├── training/
-│   │   └── train_lora.py         # ⏳ Empty — needs implementation
+│   │   └── __init__.py           # 🚧 Placeholder — deep model training entry point (to be added)
 │   └── inference/
 │       └── chat_bot.py           # ⏳ Empty — needs implementation
 ├── tests/                        # Unit tests
@@ -184,14 +186,16 @@ Key sections:
 - **chunking**: Strategy defined in code (team + pokemon chunks)
 - **ingestion.pokepastes**: CSV glob pattern, header row index, column mappings
 
-### Training Config (`training_config.yaml`) ⏳ **TEMPLATE ONLY**
+### Training Config (`training_config.yaml`) ✅ **CONFIGURED (Deep Learning)**
 
-Key sections (to fill):
-- **model**: Base model selection, dtype, trust_remote_code
-- **lora**: LoRA hyperparameters (r, alpha, dropout, target_modules)
-- **training**: TrainingArguments (batch size, epochs, lr, scheduler, etc.)
-- **data**: Dataset paths, max_seq_length, text field
-- **wandb**: Experiment tracking settings
+Key sections:
+- **model**: Base architecture (input_dim, num_actions, hidden_dim, num_layers, dropout)
+- **training**: PyTorch training hyperparameters (batch size, epochs, lr, scheduler, device, mixed precision)
+- **data**: Dataset paths, train/val split, max_seq_length
+- **checkpointing**: Checkpoint directory and retention
+- **logging**: Weights & Biases experiment tracking (optional)
+
+This replaces the previous LoRA fine-tuning config with a PyTorch deep learning config for the VGC move-reasoning model.
 
 ## Data Sources
 
@@ -232,23 +236,27 @@ pytest tests/ -v
 | Component | Status | Notes |
 |-----------|--------|-------|
 | Data Ingestion — Pokepaste CSV | ✅ **Done** | Per-file state tracking, Qdrant upsert, chunking, tests |
-| Data Ingestion — Rulebooks, Tournaments, Battle Logs, PokéAPI | ⏳ **Planned** | Stub functions only (`run_ingest_rulebooks`, etc.) |
+| Data Ingestion — Rulebooks (M-A/M-B/M-C) | ✅ **Done** | HTML extraction, chunking, Qdrant upsert, tests against fixtures |
+| Data Ingestion — Tournaments, Battle Logs, PokéAPI | ⏳ **Planned** | Stub functions only (`run_ingest_tournaments`, etc.) |
 | Vector DB Setup (Qdrant) | ✅ **Done** | Collection creation, payload indexes |
 | Embedding Model Config | ✅ **Done** | Qwen3-Embedding-0.6B @ 512 dims |
 | Retriever (search, MMR, filtering) | 🚧 **Stub** | Empty file — not started |
 | Generator (prompt templates, streaming) | 🚧 **Stub** | Empty file — not started |
-| LoRA Training Pipeline | ⏳ **Planned** | Empty file — not started |
+| Deep Learning Model (PyTorch move reasoning) | 🚧 **Skeleton** | `src/models/vgc_move_model.py` replaces LoRA; training loop not implemented |
 | Chat Interface (CLI) | ⏳ **Planned** | Empty file — not started |
 | Evaluation / Benchmarks | ⏳ **Planned** | Not started |
 
 ## Roadmap
 
 - [x] Complete data ingestion implementation (Pokepaste CSV → Qdrant)
+- [x] Complete rulebook ingestion (vgchistory.com regulations → Qdrant)
 - [x] Build vector database with Pokemon knowledge (Qdrant collection `vgc_champions`)
 - [ ] Implement retrieval with hybrid search (dense + sparse)
+- [ ] Implement the PyTorch deep learning move-reasoning model (`src/models/vgc_move_model.py`)
+- [ ] Train the deep model on `data/training/clean_turns.jsonl`
+- [ ] Wire the trained model into the RAG chatbot so it can call and retrieve model output
 - [ ] Create training dataset from battle logs + synthetic QA
-- [ ] Train LoRA adapter on VGC strategy data
-- [ ] Evaluate RAG vs. LoRA vs. RAG+LoRA performance
+- [ ] Evaluate RAG vs. Deep Model vs. RAG+Deep Model performance
 - [ ] Add web UI / Discord bot interface
 - [ ] Integrate with `pikabot` for real-time battle assistance
 

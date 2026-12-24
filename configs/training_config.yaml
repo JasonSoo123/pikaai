@@ -1,0 +1,39 @@
+# Deep learning training config for VGC move reasoning model
+# Replaces the previous LoRA fine-tuning config.
+
+model:
+  # Base architecture
+  input_dim: 512          # Dimensionality of encoded battle-state vector
+  num_actions: 60         # Number of legal actions (move + target / switch)
+  hidden_dim: 256
+  num_layers: 3
+  dropout: 0.1
+
+# PyTorch training hyperparameters
+training:
+  batch_size: 32
+  epochs: 10
+  learning_rate: 1e-3
+  weight_decay: 1e-5
+  scheduler: "cosine"     # cosine | step | none
+  warmup_steps: 500
+  gradient_clip: 1.0
+  device: "cuda"          # cuda | cpu | mps
+  mixed_precision: false
+
+data:
+  dataset_path: "data/training/clean_turns.jsonl"
+  max_seq_length: 512
+  text_field: "content"
+  train_split: 0.9
+  val_split: 0.1
+
+checkpointing:
+  save_dir: "checkpoints"
+  save_every_epoch: true
+  keep_last_n: 5
+
+logging:
+  wandb: false
+  project: "pikaai-deep-model"
+  log_every_n_steps: 100
