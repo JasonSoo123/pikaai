@@ -4,12 +4,16 @@ from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 from src.data.ingest import (
+    _normalize_event,
     _parse_pokemon_block,
     chunk_teams,
-    extract_rules,
     chunk_rules,
+    chunk_tournaments,
+    extract_rules,
+    extract_tournaments,
     make_point_id,
     run_ingest_rulebooks,
+    run_ingest_tournaments,
     INGESTED_FILES_PATH,
 )
 
@@ -590,6 +594,178 @@ def test_normalize_format_champions_prefix():
     # Test unknown format passes through
     assert _normalize_format("unknown_format") == "unknown_format"
     assert _normalize_format("gen9vgc2024") == "gen9vgc2024"
+
+
+# --- Tests for tournament CSV ingestion ---
+
+def _write_tmp_csv(tmp_path, name, header, rows):
+    """Write a small CSV file under tmp_path and return its path."""
+    p = tmp_path / name
+    lines = [",".join(header)] + [",".join(r) for r in rows]
+    p.write_text("\n".join(lines), encoding="utf-8")
+    return str(p)
+
+
+def test_extract_tournaments_multi_row(tmp_path):
+    """Standard multi-row CSV ingestion preserves all 5 columns + event."""
+    csv_path = _write_tmp_csv(tmp_path, "worlds-2026.csv", ["Place", "Player", "Country", "Record", "Team"], [
+        ["1", "Takuma Yamazaki", "Japan", "13-2", "Mega Floette; Basculegion; Kingambit"],
+        ["2", "Hiroshi Onishi", "Japan", "12-3", "Kingambit; Basculegion; Garchomp"],
+        ["3", "Alice Smith", "USA", "11-4", "Charizard; Garchomp; Sneasler"],
+    ])
+    rows = extract_tournaments(csv_path, event="Worlds 2026")
+
+    assert len(rows) == 3
+    for row in rows:
+        assert set(row.keys()) == {"place", "player", "country", "record", "team", "event"}
+        assert row["event"] == "Worlds 2026"
+
+    assert rows[0]["place"] == "1"
+    assert rows[0]["player"] == "Takuma Yamazaki"
+    assert rows[0]["country"] == "Japan"
+    assert rows[0]["record"] == "13-2"
+    assert rows[0]["team"] == "Mega Floette; Basculegion; Kingambit"
+    assert rows[2]["player"] == "Alice Smith"
+
+
+def test_extract_tournaments_case_insensitive_header_and_bom(tmp_path):
+    """Header matching is case-insensitive and a UTF-8 BOM is tolerated."""
+    content = "Place,Player,Country,Record,Team\n1,Alice,Japan,13-2,Mega Floette\n"
+    p = tmp_path / "bom.csv"
+    p.write_text(content, encoding="utf-8-sig")
+    rows = extract_tournaments(str(p))
+    assert len(rows) == 1
+    assert rows[0]["place"] == "1"
+    assert rows[0]["team"] == "Mega Floette"
+
+
+def test_extract_tournaments_skips_empty_rows(tmp_path):
+    """Empty / malformed rows are dropped; valid rows are kept."""
+    csv_path = _write_tmp_csv(tmp_path, "t.csv", ["Place", "Player", "Country", "Record", "Team"], [
+        ["1", "Alice", "Japan", "13-2", "Mega Floette"],
+        ["", "", "", "", ""],
+        ["   ", "   ", "   ", "   ", "   "],
+        ["2", "Bob", "USA", "12-3", "Kingambit"],
+    ])
+    rows = extract_tournaments(csv_path)
+    assert len(rows) == 2
+    assert rows[0]["player"] == "Alice"
+    assert rows[1]["player"] == "Bob"
+
+
+def test_extract_tournaments_missing_event_falls_back(tmp_path):
+    """When no event is passed, rows fall back to a falsy/None event value."""
+    csv_path = _write_tmp_csv(tmp_path, "t.csv", ["Place", "Player", "Country", "Record", "Team"], [
+        ["1", "Alice", "Japan", "13-2", "Mega Floette"],
+    ])
+    rows = extract_tournaments(csv_path)
+    assert len(rows) == 1
+    assert rows[0]["event"] is None
+
+
+def test_chunk_tournaments_preserves_event_and_all_fields(tmp_path):
+    """chunk_tournaments keeps all row fields and the event key in every chunk."""
+    rows = [
+        {"place": "1", "player": "Alice", "country": "Japan", "record": "13-2",
+         "team": "Mega Floette; Garchomp", "event": "Worlds 2026"},
+        {"place": "2", "player": "Bob", "country": "USA", "record": "12-3",
+         "team": "Kingambit", "event": "Worlds 2026"},
+    ]
+    meta = {"source_file": "worlds-2026-standings.csv", "event": "Worlds 2026"}
+    chunks = chunk_tournaments(rows, meta)
+
+    assert len(chunks) == 2
+    for chunk in chunks:
+        payload = chunk["payload"]
+        assert payload["doc_type"] == "tournament"
+        assert payload["chunk_type"] == "tournament_row"
+        # event keyed as `event` and normalized (lowercased, spaces -> hyphens)
+        assert payload["event"] == "worlds-2026"
+        assert payload["place"] in ("1", "2")
+        assert "team" in payload
+        assert "place" in payload
+        assert "player" in payload
+        assert "country" in payload
+        assert "record" in payload
+
+    assert chunks[0]["payload"]["team"] == "Mega Floette; Garchomp"
+    assert chunks[1]["payload"]["team"] == "Kingambit"
+    # Text preserves all fields for the row (nothing split or truncated).
+    assert "Mega Floette; Garchomp" in chunks[0]["text"]
+    assert "Kingambit" in chunks[1]["text"]
+    assert "Takuma" not in chunks[0]["text"]  # row isolation
+
+
+def test_normalize_event_lowercase_and_hyphens():
+    """Event values are lowercased with spaces replaced by hyphens."""
+    assert _normalize_event("Toronto Regional") == "toronto-regional"
+    assert _normalize_event("Worlds 2026") == "worlds-2026"
+    assert _normalize_event("Indonesia Premier Ball League 2027") == "indonesia-premier-ball-league-2027"
+    assert _normalize_event("") == "unknown"
+    assert _normalize_event(None) == "unknown"
+
+
+def test_run_ingest_tournaments(tmp_path):
+    """run_ingest_tournaments embeds and upserts rows, tracks state, and keys `event`."""
+    ingested_file = tmp_path / "ingested.json"
+    ingested_file.write_text("[]")
+
+    import src.data.ingest as ingest_module
+    original_path = ingest_module.INGESTED_FILES_PATH
+    ingest_module.INGESTED_FILES_PATH = ingested_file
+
+    try:
+        csv_path = _write_tmp_csv(tmp_path, "worlds-2026.csv", ["Place", "Player", "Country", "Record", "Team"], [
+            ["1", "Alice", "Japan", "13-2", "Mega Floette"],
+            ["2", "Bob", "USA", "12-3", "Kingambit"],
+        ])
+        client = MockQdrantClient()
+        model = MockSentenceTransformer()
+        config = {
+            "vector_db": {"collection_name": "test_collection", "upsert_batch_size": 128},
+            "embedding": {"batch_size": 32, "normalize_embeddings": True},
+            "ingestion": {"tournaments": {"csv_glob": str(tmp_path / "*.csv")}},
+        }
+
+        run_ingest_tournaments(client, model, config)
+
+        assert len(client.upserted_points) == 2
+        for point in client.upserted_points:
+            assert point.payload["doc_type"] == "tournament"
+            # event key present and normalized (filename stem "worlds-2026")
+            assert point.payload["event"] == "worlds-2026"
+            assert "team" in point.payload
+            assert point.payload["team"] in ("Mega Floette", "Kingambit")
+
+        # File marked as ingested so it is skipped on re-run.
+        updated = json.loads(ingested_file.read_text())
+        assert "worlds-2026.csv" in updated
+
+        # Re-running upserts nothing new.
+        before = len(client.upserted_points)
+        run_ingest_tournaments(client, model, config)
+        assert len(client.upserted_points) == before
+    finally:
+        ingest_module.INGESTED_FILES_PATH = original_path
+
+
+def test_rulebook_chunk_event_keyed_as_event(regulation_m_b_html):
+    """Rulebook event chunks are keyed as `event` (not `events`) and normalized."""
+    extracted = extract_rules(regulation_m_b_html)
+    meta = {"source_file": "https://vgchistory.com/regulations/m-b", "url_index": 0}
+    chunks = chunk_rules(extracted, meta)
+
+    event_chunks = [c for c in chunks if c["payload"]["section"] == "events"]
+    assert len(event_chunks) == 2
+    for chunk in event_chunks:
+        payload = chunk["payload"]
+        assert "event" in payload
+        assert "events" not in payload  # no mismatched plural key
+
+    # M-B events: "Indonesia Premier Ball League 2027" and "Worlds 2026"
+    event_values = {c["payload"]["event"] for c in event_chunks}
+    assert "indonesia-premier-ball-league-2027" in event_values
+    assert "worlds-2026" in event_values
 
 
 # --- Tests for item/roster extraction fixes ---

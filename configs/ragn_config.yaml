@@ -33,7 +33,7 @@ ingestion:
       - "https://vgchistory.com/regulations/m-b"
       - "https://vgchistory.com/regulations/m-c"
     chunking:
-      sections:
+      chunk_type:
         - "overview"
         - "regulation_window"
         - "new_pokemon"
@@ -43,6 +43,6 @@ ingestion:
         - "legal_items"
         - "other_changes"
         - "events"
-      chunk_types:
-        - "summary"
-        - "detail"
+
+  tournaments:
+    csv_glob: "data/raw/tournaments/*.csv"

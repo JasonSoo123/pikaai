@@ -84,7 +84,6 @@ def _parse_pokemon_block(block: str) -> dict:
         "raw_text": "\n".join(lines),
     }
 
-
 def chunk_teams(poke_paste_json: dict, meta: dict) -> list[dict]:
     """Creates one full team chunk + individual pokemon chunks."""
     chunks = []
@@ -194,6 +193,14 @@ def _normalize_format(format_str: str) -> str:
 
     return regulation_mapping.get(normalized, normalized)
 
+def _normalize_event(value: Optional[str]) -> str:
+    """Normalize an event name: lowercase, strip, and replace runs of whitespace with hyphens.
+
+    Example: "Toronto Regional" -> "toronto-regional".
+    """
+    if not value:
+        return "unknown"
+    return re.sub(r"\s+", "-", str(value).strip().lower())
 
 def _fetch_with_playwright_fallback(url: str, session: requests.Session, timeout: int = 30) -> str:
     """Fetch URL with Playwright as fallback for JavaScript-rendered content."""
@@ -213,7 +220,6 @@ def _fetch_with_playwright_fallback(url: str, session: requests.Session, timeout
     except Exception as e:
         print(f"Playwright fallback failed for {url}: {e}")
         return ""
-
 
 def _fetch_html(url: str, session: requests.Session, timeout: int = 30) -> str:
     """Fetch HTML content with Playwright fallback if needed."""
@@ -236,7 +242,6 @@ def _fetch_html(url: str, session: requests.Session, timeout: int = 30) -> str:
         # Try Playwright as last resort
         return _fetch_with_playwright_fallback(url, session, timeout)
 
-
 def _extract_regulation_window(soup: BeautifulSoup) -> Optional[str]:
     """Extract regulation window from the stats grid."""
     # Find the div containing exactly "Regulation window" - its next sibling has the value
@@ -248,7 +253,6 @@ def _extract_regulation_window(soup: BeautifulSoup) -> Optional[str]:
             if next_sib:
                 return next_sib.get_text(strip=True)
     return None
-
 
 def _extract_stats(soup: BeautifulSoup) -> Dict[str, Optional[str]]:
     """Extract Pokemon legal, Mega Evolutions, Held items legal, Events in the record counts."""
@@ -280,7 +284,6 @@ def _extract_stats(soup: BeautifulSoup) -> Dict[str, Optional[str]]:
                 stats["events_in_record"] = next_sib.get_text(strip=True)
 
     return stats
-
 
 def _extract_what_changed(soup: BeautifulSoup) -> Dict[str, List[str]]:
     """Extract 'What Changed' section data from the HTML structure.
@@ -346,7 +349,6 @@ def _extract_what_changed(soup: BeautifulSoup) -> Dict[str, List[str]]:
 
     return result
 
-
 def _parse_move_changes(text: str) -> List[str]:
     """Parse move changes from concatenated text.
 
@@ -390,7 +392,6 @@ def _parse_move_changes(text: str) -> List[str]:
 
     return changes
 
-
 def _extract_events(soup: BeautifulSoup) -> List[Dict[str, str]]:
     """Extract events from the Events section.
 
@@ -418,7 +419,6 @@ def _extract_events(soup: BeautifulSoup) -> List[Dict[str, str]]:
             break
 
     return events
-
 
 def _extract_from_rsfold_grid(soup: BeautifulSoup, heading_text: str, strip_pattern: Optional[str] = None, strip_new_suffix: bool = False) -> List[str]:
     """Extract names from <a> tags inside <details class="rsfold"> > <div class="rsgrid"> after a heading.
@@ -457,7 +457,6 @@ def _extract_from_rsfold_grid(soup: BeautifulSoup, heading_text: str, strip_patt
 
     return results
 
-
 def _extract_legal_pokemon(soup: BeautifulSoup) -> List[str]:
     """Extract all legal Pokemon from the 'Every Legal Pokémon' section.
 
@@ -470,7 +469,6 @@ def _extract_legal_pokemon(soup: BeautifulSoup) -> List[str]:
     # Use non-capturing group (?:New)? to avoid Python regex quirk with New?$
     return _extract_from_rsfold_grid(soup, "every legal pokémon", strip_pattern=r'\s*No\.\s*\d+(?:New)?$')
 
-
 def _extract_legal_items(soup: BeautifulSoup) -> List[str]:
     """Extract all legal held items from the 'Held Items' section.
 
@@ -482,7 +480,6 @@ def _extract_legal_items(soup: BeautifulSoup) -> List[str]:
     # Strip "New" suffix for new items in M-B/M-C
     return _extract_from_rsfold_grid(soup, "held items", strip_new_suffix=True)
 
-
 def _extract_mega_evolutions_list(soup: BeautifulSoup) -> List[str]:
     """Extract all legal Mega Evolutions from the 'Mega Evolutions' section.
 
@@ -492,7 +489,6 @@ def _extract_mega_evolutions_list(soup: BeautifulSoup) -> List[str]:
     - details.rsfold > div.rsgrid > a (Mega names, clean)
     """
     return _extract_from_rsfold_grid(soup, "mega evolutions")
-
 
 def extract_rules(html_content: str) -> Dict[str, Any]:
     """Extract structured rulebook data from VGC History regulation page HTML.
@@ -560,7 +556,6 @@ def extract_rules(html_content: str) -> Dict[str, Any]:
         "other_changes": other_changes,
         "events": events,
     }
-
 
 def chunk_rules(extracted_data: Dict[str, Any], meta: Dict[str, Any]) -> List[Dict[str, Any]]:
     """Turn extracted regulation data into Qdrant-ready chunks.
@@ -728,11 +723,12 @@ def chunk_rules(extracted_data: Dict[str, Any], meta: Dict[str, Any]) -> List[Di
         })
 
     # 9. Events chunks (one per event for granularity)
-    for event in extracted_data.get("events", []):
+    for event_data in extracted_data.get("events", []):
+        event_name = event_data.get("name") or "Unknown"
         event_text = (
-            f"Event: {event.get('name', 'Unknown')}\n"
-            f"Location: {event.get('location', 'Unknown')}\n"
-            f"Date: {event.get('date', 'Unknown')}\n"
+            f"Event: {event_name}\n"
+            f"Location: {event_data.get('location', 'Unknown')}\n"
+            f"Date: {event_data.get('date', 'Unknown')}\n"
             f"Format: {format_slug}"
         )
         chunks.append({
@@ -740,13 +736,12 @@ def chunk_rules(extracted_data: Dict[str, Any], meta: Dict[str, Any]) -> List[Di
             "payload": {
                 **base_meta,
                 "doc_type": "rulebook",
-                "chunk_type": "detail",
-                "section": "events",
+                "chunk_type": "event",
                 "format": format_slug,
                 "regulation_window": regulation_window,
-                "event_name": event.get("name"),
-                "event_location": event.get("location"),
-                "event_date": event.get("date"),
+                "event": _normalize_event(event_name),
+                "event_location": event_data.get("location"),
+                "event_date": event_data.get("date"),
             },
         })
 
@@ -891,7 +886,6 @@ def run_ingest_pokepaste(client: QdrantClient, model: SentenceTransformer, confi
     
     print(f"Done. Total new chunks upserted: {total_upserted}.")
                     
-
 def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of rulebook data into Qdrant."""
     print("Ingesting rulebook data into Qdrant...")
@@ -1010,9 +1004,157 @@ def run_ingest_rulebooks(client: QdrantClient, model: SentenceTransformer, confi
 
     print(f"Done. Total new rulebook chunks upserted: {total_upserted}.")
 
-def run_ingest_tournaments(_client: QdrantClient, _model: SentenceTransformer, _config: dict) -> None:
-    """Run the ingestion of tournament data into Qdrant."""
+def extract_tournaments(csv_path: str, event: Optional[str] = None) -> List[Dict[str, Any]]:
+    """Parse a tournament standings CSV into a list of row dicts.
+
+    Expected columns: place, player, country, record, team (matched
+    case-insensitively). Each returned row carries the ``event`` key.
+    Empty / malformed rows are skipped.
+    """
+    path = Path(csv_path)
+    rows: List[Dict[str, Any]] = []
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        reader = csv.reader(f)
+        header = next(reader, None)
+        if not header:
+            return rows
+        header = [h.strip().lower() for h in header]
+        for raw_row in reader:
+            if not raw_row or all(not (cell or "").strip() for cell in raw_row):
+                continue
+            row = dict(zip(header, raw_row))
+            place = (row.get("place") or "").strip()
+            player = (row.get("player") or "").strip()
+            country = (row.get("country") or "").strip()
+            record = (row.get("record") or "").strip()
+            team = (row.get("team") or "").strip()
+            if not any([place, player, country, record, team]):
+                continue
+            rows.append({
+                "place": place,
+                "player": player,
+                "country": country,
+                "record": record,
+                "team": team,
+                "event": event,
+            })
+    return rows
+
+def chunk_tournaments(rows: List[Dict[str, Any]], meta: Optional[Dict[str, Any]] = None) -> List[Dict[str, Any]]:
+    """Build one chunk per tournament row, preserving every row field intact.
+
+    Each chunk carries the normalized ``event`` payload key (never split across
+    chunks or dropped).
+    """
+    chunks: List[Dict[str, Any]] = []
+    base_meta = dict(meta) if meta else {}
+    event = base_meta.get("event")
+    for row in rows:
+        row_event = row.get("event") or event
+        text = (
+            f"Place: {row['place']}\n"
+            f"Player: {row['player']}\n"
+            f"Country: {row['country']}\n"
+            f"Record: {row['record']}\n"
+            f"Team: {row['team']}"
+        )
+        chunks.append({
+            "text": text,
+            "payload": {
+                **base_meta,
+                "doc_type": "tournament",
+                "chunk_type": "tournament_row",
+                "place": row["place"],
+                "player": row["player"],
+                "country": row["country"],
+                "record": row["record"],
+                "team": row["team"],
+                "event": _normalize_event(row_event) if row_event else "unknown",
+            },
+        })
+    return chunks
+    
+def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
+    """Run the ingestion of tournament CSV data into Qdrant."""
     print("Ingesting tournament data into Qdrant...")
+    tournament_cfg = config["ingestion"].get("tournaments", {})
+    csv_glob = tournament_cfg.get("csv_glob", "data/raw/tournaments/*.csv")
+    csv_files = sorted(glob.glob(csv_glob))
+    if not csv_files:
+        print("No tournament CSV files found. Skipping ingestion.")
+        return
+
+    raw_state = (
+        INGESTED_FILES_PATH.read_text(encoding="utf-8").strip()
+        if INGESTED_FILES_PATH.exists()
+        else ""
+    )
+    ingested_files = set(json.loads(raw_state)) if raw_state else set()
+    total_upserted = 0
+
+    for file_path in csv_files:
+        file_name = Path(file_path).name
+        if file_name in ingested_files:
+            print(f"Skipping already ingested file: {file_path}")
+            continue
+
+        print(f"Processing tournament CSV file: {file_path}")
+        # Tournament CSVs have no event column, so derive the event key
+        # from the filename (e.g. "worlds-2026-standings" -> "worlds-2026-standings").
+        event = _normalize_event(Path(file_path).stem)
+
+        rows = extract_tournaments(file_path, event=event)
+        if not rows:
+            print(f"No valid rows found in file: {file_path}. not marking as ingested.")
+            continue
+
+        meta = {"source_file": file_name, "event": event}
+        chunks = chunk_tournaments(rows, meta)
+
+        file_records: List[Dict[str, Any]] = []
+        for slot_index, chunk in enumerate(chunks):
+            point_id = make_point_id(
+                source_file=file_name,
+                row_index=slot_index,
+                chunk_type=chunk["payload"]["chunk_type"],
+                slot_index=slot_index,
+            )
+            file_records.append({
+                "id": point_id,
+                "text": chunk["text"],
+                "payload": chunk["payload"],
+            })
+
+        embeddings = model.encode(
+            [record["text"] for record in file_records],
+            batch_size=config["embedding"]["batch_size"],
+            normalize_embeddings=config["embedding"].get("normalize_embeddings", True),
+            show_progress_bar=True,
+        )
+
+        points = [
+            PointStruct(
+                id=record["id"],
+                vector=vec.tolist(),
+                payload=record["payload"],
+            )
+            for record, vec in zip(file_records, embeddings)
+        ]
+
+        for start in range(0, len(points), config["vector_db"]["upsert_batch_size"]):
+            batch = points[start:start + config["vector_db"]["upsert_batch_size"]]
+            client.upsert(
+                collection_name=config["vector_db"]["collection_name"],
+                points=batch,
+            )
+
+        ingested_files.add(file_name)
+        INGESTED_FILES_PATH.parent.mkdir(parents=True, exist_ok=True)
+        INGESTED_FILES_PATH.write_text(json.dumps(sorted(ingested_files), indent=2), encoding="utf-8")
+        total_upserted += len(points)
+        print(f"Successfully ingested {len(points)} points from file: {file_name}")
+
+    print(f"Done. Total new tournament chunks upserted: {total_upserted}.")
 
 def run_ingest_strategy_guides(_client: QdrantClient, _model: SentenceTransformer, _config: dict) -> None:
     """Run the ingestion of strategy guide data into Qdrant."""
@@ -1097,6 +1239,3 @@ def main() -> None:
 if __name__ == "__main__":
     print("Ingesting data into Qdrant...")
     main()
-    
-    
-    
