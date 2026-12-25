@@ -198,15 +198,6 @@ Key sections:
 
 This replaces the previous LoRA fine-tuning config with a PyTorch deep learning config for the VGC move-reasoning model.
 
-## Data Sources
-
-| Source | Type | Status | Description |
-|--------|------|--------|-------------|
-| Pokepaste CSVs | Local CSV + REST API | ✅ **Ingested** | VGC champion teams from VGCPastes repository (3 CSV files, ~1.2MB total) |
-| VGC Rules | Text file | ⏳ Planned | Regulation rules, banlists, format specifications |
-| Battle Logs | JSONL | ⏳ Planned | Historical battles from `pikabot` (../pikabot/battle_logs/master.json) |
-| PokéAPI | REST API | ⏳ Planned | Pokemon, moves, abilities, items, types, natures |
-
 ## Development
 
 ### Running Notebooks
@@ -226,7 +217,7 @@ python -m pytest
 
 - [x] Complete data ingestion implementation (Pokepaste CSV → Qdrant)
 - [x] Complete rulebook ingestion (vgchistory.com regulations → Qdrant)
-- [ ] Complete tournament ingestion (vgchistory.com tournaments → Qdrant)
+- [x] Complete tournament ingestion (vgchistory.com tournaments → Qdrant)
 - [ ] Complete strategy ingestion (strategies → Qdrant)
 - [x] Build vector database with Pokemon knowledge (Qdrant collection `vgc_champions`)
 - [ ] Implement retrieval with hybrid search (dense + sparse)

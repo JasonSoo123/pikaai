@@ -46,3 +46,10 @@ ingestion:
 
   tournaments:
     csv_glob: "data/raw/tournaments/*.csv"
+    header_row_index: 0
+    columns:
+      player_placement: "Place"
+      player_name: "Player"
+      player_country: "Country"
+      player_record : "Record"
+      team: "Team"
