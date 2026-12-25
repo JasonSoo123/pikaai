@@ -23,10 +23,10 @@
 │  │  Learning    │    │  (LLM +      │    │  (Embedding  │       │
 │  │  Model       │    │   Context)   │    │   + Search)  │       │
 │  │  (PyTorch)   │    └──────────────┘    └──────────────┘       │
-│  └──────────────┘           ▲                │                │
-│        ▲                    │                │                │
-│        │                    │                │                │
-│        └────────────────────┴────────────────┘                │
+│  └──────────────┘           ▲                │                  │
+│        ▲                    │                │                  │
+│        │                    │                │                  │
+│        └────────────────────┴────────────────┘                  │
 │                              │                                  │
 │                              ▼                                  │
 │                    ┌──────────────────┐                         │
@@ -97,13 +97,12 @@ uv sync
 1. Copy `.env.example` to `.env` and fill in your credentials:
    - `QDRANT_URL` — Your Qdrant cluster URL
    - `QDRANT_API_KEY` — Your Qdrant API key
-   - `HUGGINGFACE_TOKEN` — For gated models (optional)
 
 2. Adjust `configs/ragn_config.yaml` for your embedding model, chunking, and retrieval settings.
 
 ### Data Ingestion
 
-Place Pokepaste CSV files in `data/raw/pokepastes/` (see `configs/ragn_config.yaml` for expected columns), then run:
+Place Pfiles in `data/raw/` (see `configs/ragn_config.yaml` for expected columns), then run:
 
 ```bash
 python -m src.data.ingest
@@ -138,16 +137,18 @@ python -m src.inference.chat_bot
 
 ```
 pikaai/
-│   ├── configs/
-│   │   ├── training_config.yaml      # Deep learning training config ✅ configured
-│   │   └── ragn_config.yaml          # Vector DB & embedding config ✅ configured
+├── configs/
+│   ├── training_config.yaml      # Deep learning training config ✅ configured
+│   └── ragn_config.yaml          # Vector DB & embedding config ✅ configured
 ├── data/
-│   ├── raw/                      # Raw Pokepaste CSVs ✅ present
-│   │   └── pokepastes/
-│   │       ├── VGCPastes Repository - Champions M-A.csv
-│   │       ├── VGCPastes Repository - Champions M-B.csv
-│   │       └── VGCPastes Repository - Champions M-C.csv
 │   ├── ingested_files.json       # Ingestion state tracking ✅ auto-generated
+│   ├── raw/
+│   │   ├── pokepastes/           # VGCPastes champion-team CSVs ✅ present
+│   │   │   ├── VGCPastes Repository - Champions M-A.csv
+│   │   │   ├── VGCPastes Repository - Champions M-B.csv
+│   │   │   ├── VGCPastes Repository - Champions M-C.csv
+│   │   │   └── VGCPastes Repository - Champions M-D.csv
+│   │   └── tournaments/          # Tournament standings CSVs ✅ present (25 files)
 │   └── training/                 # Training data for deep model (ChatML turns)
 │       └── clean_turns.jsonl
 ├── notebooks/
@@ -214,51 +215,27 @@ This replaces the previous LoRA fine-tuning config with a PyTorch deep learning 
 jupyter lab notebooks/
 ```
 
-### Code Style
-
-```bash
-# Format
-black src/
-ruff check --fix src/
-
-# Type check
-mypy src/
-```
-
 ### Testing
 
 ```bash
-pytest tests/ -v
+python -m pytest 
 ```
 
-## Current Progress Summary
-
-| Component | Status | Notes |
-|-----------|--------|-------|
-| Data Ingestion — Pokepaste CSV | ✅ **Done** | Per-file state tracking, Qdrant upsert, chunking, tests |
-| Data Ingestion — Rulebooks (M-A/M-B/M-C) | ✅ **Done** | HTML extraction, chunking, Qdrant upsert, tests against fixtures |
-| Data Ingestion — Tournaments, Battle Logs, PokéAPI | ⏳ **Planned** | Stub functions only (`run_ingest_tournaments`, etc.) |
-| Vector DB Setup (Qdrant) | ✅ **Done** | Collection creation, payload indexes |
-| Embedding Model Config | ✅ **Done** | Qwen3-Embedding-0.6B @ 512 dims |
-| Retriever (search, MMR, filtering) | 🚧 **Stub** | Empty file — not started |
-| Generator (prompt templates, streaming) | 🚧 **Stub** | Empty file — not started |
-| Deep Learning Model (PyTorch move reasoning) | 🚧 **Skeleton** | `src/models/vgc_move_model.py` replaces LoRA; training loop not implemented |
-| Chat Interface (CLI) | ⏳ **Planned** | Empty file — not started |
-| Evaluation / Benchmarks | ⏳ **Planned** | Not started |
 
 ## Roadmap
 
 - [x] Complete data ingestion implementation (Pokepaste CSV → Qdrant)
 - [x] Complete rulebook ingestion (vgchistory.com regulations → Qdrant)
+- [ ] Complete tournament ingestion (vgchistory.com tournaments → Qdrant)
+- [ ] Complete strategy ingestion (strategies → Qdrant)
 - [x] Build vector database with Pokemon knowledge (Qdrant collection `vgc_champions`)
 - [ ] Implement retrieval with hybrid search (dense + sparse)
 - [ ] Implement the PyTorch deep learning move-reasoning model (`src/models/vgc_move_model.py`)
-- [ ] Train the deep model on `data/training/clean_turns.jsonl`
+- [ ] Train the deep model on `data/training/`
 - [ ] Wire the trained model into the RAG chatbot so it can call and retrieve model output
 - [ ] Create training dataset from battle logs + synthetic QA
 - [ ] Evaluate RAG vs. Deep Model vs. RAG+Deep Model performance
 - [ ] Add web UI / Discord bot interface
-- [ ] Integrate with `pikabot` for real-time battle assistance
 
 ## Related Projects
 
