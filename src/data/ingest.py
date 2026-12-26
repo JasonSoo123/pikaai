@@ -194,13 +194,69 @@ def _normalize_format(format_str: str) -> str:
     return regulation_mapping.get(normalized, normalized)
 
 def _normalize_event(value: Optional[str]) -> str:
-    """Normalize an event name: lowercase, strip, and replace runs of whitespace with hyphens.
+    """Normalize an event name for consistent Qdrant payload keys across collections.
 
-    Example: "Toronto Regional" -> "toronto-regional".
+    Rules:
+      - Lowercase, strip, replace spaces/hyphens with underscores
+      - Strip trailing _standing / _standings suffixes
+      - Regional: <location>_regional_<year> (singular "regional", location first)
+      - League: <location>_<pbl|mbl>_<year> (premier_ball_league -> pbl,
+        master_ball_league -> mbl)
+      - Worlds 2026: worlds_2026_sanfrancisco
     """
     if not value:
         return "unknown"
-    return re.sub(r"\s+", "-", str(value).strip().lower())
+
+    text = str(value).strip().lower()
+
+    # Special case: Worlds 2026
+    if "worlds" in text and "2026" in text:
+        return "worlds_2026_sanfrancisco"
+
+    # Replace spaces and hyphens with underscores, collapse repeats
+    text = re.sub(r"[\s\-]+", "_", text)
+    text = re.sub(r"_+", "_", text).strip("_")
+
+    # Strip trailing _standing / _standings
+    text = re.sub(r"_standings?$", "", text)
+
+    parts = text.split("_")
+
+    # Extract a 4-digit year if present
+    year = None
+    for p in parts:
+        if p.isdigit() and len(p) == 4:
+            year = p
+            break
+
+    # Regional events: <location>_regional_<year>
+    if "regional" in parts or "regionals" in parts:
+        parts = [p if p != "regionals" else "regional" for p in parts]
+        loc_parts = [p for p in parts if p != "regional" and p != year]
+        location = "_".join(loc_parts)
+        if year:
+            return f"{location}_regional_{year}"
+        return f"{location}_regional"
+
+    # League events: <location>_<pbl|mbl>_<year>
+    if "premier_ball_league" in text:
+        league = "pbl"
+        text = text.replace("premier_ball_league", "pbl")
+    elif "master_ball_league" in text:
+        league = "mbl"
+        text = text.replace("master_ball_league", "mbl")
+    else:
+        league = None
+
+    if league:
+        parts = text.split("_")
+        loc_parts = [p for p in parts if p != league and p != year]
+        location = "_".join(loc_parts)
+        if year:
+            return f"{location}_{league}_{year}"
+        return f"{location}_{league}"
+
+    return text
 
 def extract_rules(html_content: str) -> Dict[str, Any]:
     """Extract structured rulebook data from VGC History regulation page HTML.
@@ -842,7 +898,7 @@ def extract_tournaments(
                 row[output_field] = (raw_row[idx] or "").strip() if idx < len(raw_row) else ""
             if not any(row.values()):
                 continue
-            row["event"] = event
+            row["event"] = _normalize_event(event)
             rows.append(row)
     return rows
 

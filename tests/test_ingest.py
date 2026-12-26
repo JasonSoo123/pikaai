@@ -377,7 +377,7 @@ def test_extract_tournaments_multi_row(tmp_path):
     assert len(rows) == 3
     for row in rows:
         assert set(row.keys()) == {"place", "player", "country", "record", "team", "event"}
-        assert row["event"] == "Worlds 2026"
+        assert row["event"] == "worlds_2026_sanfrancisco"
 
     assert rows[0]["place"] == "1"
     assert rows[0]["player"] == "Takuma Yamazaki"
@@ -419,7 +419,7 @@ def test_extract_tournaments_missing_event_falls_back(tmp_path):
     ])
     rows = extract_tournaments(csv_path)
     assert len(rows) == 1
-    assert rows[0]["event"] is None
+    assert rows[0]["event"] == "unknown"
 
 
 def test_chunk_tournaments_preserves_event_and_all_fields(tmp_path):
@@ -438,8 +438,8 @@ def test_chunk_tournaments_preserves_event_and_all_fields(tmp_path):
         payload = chunk["payload"]
         assert payload["doc_type"] == "tournament"
         assert payload["chunk_type"] == "tournament_row"
-        # event keyed as `event` and normalized (lowercased, spaces -> hyphens)
-        assert payload["event"] == "worlds-2026"
+        # event keyed as `event` and normalized (lowercased, underscores)
+        assert payload["event"] == "worlds_2026_sanfrancisco"
         assert payload["place"] in ("1", "2")
         assert "team" in payload
         assert "place" in payload
@@ -455,11 +455,25 @@ def test_chunk_tournaments_preserves_event_and_all_fields(tmp_path):
     assert "Takuma" not in chunks[0]["text"]  # row isolation
 
 
-def test_normalize_event_lowercase_and_hyphens():
-    """Event values are lowercased with spaces replaced by hyphens."""
-    assert _normalize_event("Toronto Regional") == "toronto-regional"
-    assert _normalize_event("Worlds 2026") == "worlds-2026"
-    assert _normalize_event("Indonesia Premier Ball League 2027") == "indonesia-premier-ball-league-2027"
+def test_normalize_event():
+    """Event names are normalized consistently across tournament and rulebook ingestion."""
+    # Basic underscore normalization
+    assert _normalize_event("Toronto Regional") == "toronto_regional"
+
+    # Regional: location first, singular "regional", with year
+    assert _normalize_event("Indianapolis Regional 2026") == "indianapolis_regional_2026"
+    assert _normalize_event("regional-brisbane-2027-standing") == "brisbane_regional_2027"
+    assert _normalize_event("frankfurt-regionals-2027") == "frankfurt_regional_2027"
+
+    # League abbreviations: <location>_<pbl|mbl>_<year>
+    assert _normalize_event("thailand-master-ball-league-2026") == "thailand_mbl_2026"
+    assert _normalize_event("master-ball-league-malaysia-2026-standing") == "malaysia_mbl_2026"
+    assert _normalize_event("Philippines Premier Ball League 2026") == "philippines_pbl_2026"
+
+    # Worlds 2026
+    assert _normalize_event("Worlds 2026") == "worlds_2026_sanfrancisco"
+
+    # Empty / None
     assert _normalize_event("") == "unknown"
     assert _normalize_event(None) == "unknown"
 
@@ -480,8 +494,8 @@ def test_rulebook_chunk_event_keyed_as_event(regulation_m_b_html):
 
     # M-B events: "Indonesia Premier Ball League 2027" and "Worlds 2026"
     event_values = {c["payload"]["event"] for c in event_chunks}
-    assert "indonesia-premier-ball-league-2027" in event_values
-    assert "worlds-2026" in event_values
+    assert "indonesia_pbl_2027" in event_values
+    assert "worlds_2026_sanfrancisco" in event_values
 
 
 # --- Tests for item/roster extraction fixes ---
