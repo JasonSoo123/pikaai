@@ -1032,9 +1032,191 @@ def run_ingest_tournaments(client: QdrantClient, model: SentenceTransformer, con
 
     print(f"Done. Total new tournament chunks upserted: {total_upserted}.")
 
-def run_ingest_strategy_guides(_client: QdrantClient, _model: SentenceTransformer, _config: dict) -> None:
+def _extract_page_title(soup: BeautifulSoup) -> str:
+    """Extract the page title from an HTML soup."""
+    h1 = soup.find("h1")
+    if h1:
+        return h1.get_text(strip=True)
+    title_tag = soup.find("title")
+    if title_tag:
+        return title_tag.get_text(strip=True)
+    return "Unknown"
+
+
+def _extract_article_body(soup: BeautifulSoup) -> str:
+    """Extract the main article body text, stripping navigation/boilerplate HTML."""
+    for tag in soup(["script", "style", "nav", "header", "footer", "aside"]):
+        tag.decompose()
+
+    main = (
+        soup.find("article")
+        or soup.find("main")
+        or soup.find(class_=re.compile(r"content|article|post|entry", re.I))
+    )
+    if main:
+        text = main.get_text(separator="\n", strip=True)
+    else:
+        text = soup.get_text(separator="\n", strip=True)
+
+    lines = [line.strip() for line in text.splitlines() if line.strip()]
+    return "\n".join(lines)
+
+
+def extract_strategy_guides(
+    config: dict, urls: Optional[List[str]] = None
+) -> List[Dict[str, Any]]:
+    """Extract strategy guide content from vgcguide.com battling articles.
+
+    Returns a list of dicts, each with:
+      - source_url, title, source_type, text
+
+    When ``urls`` is given, only those article URLs are fetched instead of
+    the full list from config — used to skip already-ingested articles.
+    """
+    items: List[Dict[str, Any]] = []
+    strategy_cfg = config.get("ingestion", {}).get("strategy_guides", {})
+    article_urls = urls if urls is not None else strategy_cfg.get("article_urls", [])
+
+    with requests.Session() as session:
+        # vgcguide.com battling articles
+        for url in article_urls:
+            try:
+                response = session.get(url, timeout=30)
+                response.raise_for_status()
+            except requests.RequestException as exc:
+                print(f"Failed to fetch {url}: {exc}")
+                continue
+
+            soup = BeautifulSoup(response.text, "html.parser")
+            title = _extract_page_title(soup)
+            body_text = _extract_article_body(soup)
+            if not body_text:
+                print(f"No body text extracted from {url}")
+                continue
+
+            items.append({
+                "source_url": url,
+                "title": title,
+                "source_type": "article",
+                "text": body_text,
+            })
+
+
+    return items
+
+
+def chunk_strategy_guides(
+    extracted_items: List[Dict[str, Any]], meta: Optional[Dict[str, Any]] = None
+) -> List[Dict[str, Any]]:
+    """Turn extracted strategy guide items into Qdrant-ready chunks.
+
+    Each chunk carries ``doc_type`` = "strategy_guides" with
+    ``chunk_type`` = "General Battling Principles". Articles are split
+    into paragraph chunks and the paragraph text is stored in the
+    ``body_text`` payload key so each Qdrant point contains its body text.
+    """
+    chunks: List[Dict[str, Any]] = []
+    base_meta = dict(meta) if meta else {}
+
+    for item in extracted_items:
+        item_meta = {
+            **base_meta,
+            "source_url": item.get("source_url", ""),
+            "title": item.get("title", ""),
+            "event": item.get("event", "general"),
+        }
+
+        text = item.get("text", "")
+        if not text:
+            continue
+
+        chunk_type = "General Battling Principles"
+        paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
+        for para in paragraphs:
+            chunks.append({
+                "text": para,
+                "payload": {
+                    **item_meta,
+                    "doc_type": "strategy_guides",
+                    "chunk_type": chunk_type,
+                    "body_text": para,
+                },
+            })
+
+    return chunks
+
+
+def run_ingest_strategy_guides(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of strategy guide data into Qdrant."""
     print("Ingesting strategy guide data into Qdrant...")
+
+    strategy_cfg = config.get("ingestion", {}).get("strategy_guides", {})
+    article_urls = strategy_cfg.get("article_urls", [])
+
+    raw_state = (
+        INGESTED_FILES_PATH.read_text(encoding="utf-8").strip()
+        if INGESTED_FILES_PATH.exists()
+        else ""
+    )
+    ingested_files = set(json.loads(raw_state)) if raw_state else set()
+
+    new_urls = [url for url in article_urls if url not in ingested_files]
+    if not new_urls:
+        print("No new strategy guide articles to ingest. Skipping.")
+        return
+
+    extracted_items = extract_strategy_guides(config, urls=new_urls)
+    if not extracted_items:
+        print("No strategy guide content found. Skipping ingestion.")
+        return
+
+    chunks = chunk_strategy_guides(extracted_items)
+    if not chunks:
+        print("No chunks generated for strategy guides. Skipping.")
+        return
+
+    file_records: List[Dict[str, Any]] = []
+    for slot_index, chunk in enumerate(chunks):
+        point_id = make_point_id(
+            source_file=str(chunk["payload"].get("source_url", "strategy_guide")),
+            row_index=slot_index,
+            chunk_type=chunk["payload"]["chunk_type"],
+            slot_index=slot_index,
+        )
+        file_records.append({
+            "id": point_id,
+            "text": chunk["text"],
+            "payload": chunk["payload"],
+        })
+
+    embeddings = model.encode(
+        [record["text"] for record in file_records],
+        batch_size=config["embedding"]["batch_size"],
+        normalize_embeddings=config["embedding"].get("normalize_embeddings", True),
+        show_progress_bar=True,
+    )
+
+    points = [
+        PointStruct(
+            id=record["id"],
+            vector=vec.tolist(),
+            payload=record["payload"],
+        )
+        for record, vec in zip(file_records, embeddings)
+    ]
+
+    for start in range(0, len(points), config["vector_db"]["upsert_batch_size"]):
+        batch = points[start:start + config["vector_db"]["upsert_batch_size"]]
+        client.upsert(
+            collection_name=config["vector_db"]["collection_name"],
+            points=batch,
+        )
+
+    ingested_files.update(item["source_url"] for item in extracted_items)
+    INGESTED_FILES_PATH.parent.mkdir(parents=True, exist_ok=True)
+    INGESTED_FILES_PATH.write_text(json.dumps(sorted(ingested_files), indent=2), encoding="utf-8")
+
+    print(f"Successfully ingested {len(points)} strategy guide points.")
 
 def run_ingest_all(client: QdrantClient, model: SentenceTransformer, config: dict) -> None:
     """Run the ingestion of all data sources into Qdrant."""
